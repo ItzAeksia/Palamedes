@@ -13,7 +13,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | parkour game | running and climbing over obstacles; ask what view | [3D platformer](../games/action/3d-platformer.md) |
 | parser game | you type commands and the game reads them | [Text adventure](../games/story/text-adventure.md) |
 | party | the team of characters you lead | [Party-based RPG](../games/role-playing/party-based-rpg.md) |
-| Party royale, battle royale without guns | Last one standing, with silly challenges | Party minigames |
+| Party royale, battle royale without guns | Last one standing, with silly challenges | [Party minigames](../games/social-and-party/party-minigames.md) |
 | patience | the British name for one-player card games | [Solitaire](../games/cards-and-tabletop/solitaire.md) |
 | PBEM | play by email | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
 | PBP, play by post | role play written in turns on a forum or chat | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
@@ -22,7 +22,9 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Permadeath | One character stays dead: Tactical RPG. The whole run ends: a roguelike | [Tactical RPG](../games/role-playing/tactical-rpg.md) or [Traditional roguelike](../games/role-playing/traditional-roguelike.md) |
 | personality quiz | "which character are you?", with no right answers | [Trivia and quiz](../games/puzzle-and-quick-games/trivia-and-quiz.md) |
 | phase | a stage of a boss fight where its attacks change | [Boss rush](../games/action/boss-rush.md) |
+| photo safari | ride or walk about photographing creatures | [Photography game](../games/music-and-creative/photography-game.md) |
 | physics platformer | jumping where weight and pushing things solve puzzles | [Puzzle platformer](../games/action/puzzle-platformer.md) |
+| Pictionary-like | like the board game where you draw clues | [Drawing and art game](../games/music-and-creative/drawing-and-art-game.md) |
 | ping pong | table tennis | [Tennis and racket sports](../games/sport-and-fitness/tennis-and-racket-sports.md) |
 | Pirate game | sail a ship, fight and hunt treasure | [Naval and sailing](../games/vehicles/naval-and-sailing.md) |
 | pity | a promised rare after enough tries | [Hero collector](../games/role-playing/hero-collector.md) |
@@ -31,13 +33,18 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | platform hell | platform levels full of cruel traps | [Precision platformer](../games/action/precision-platformer.md) |
 | platform-adventure | old term for a jumping game with exploring | [Action-adventure](../games/action/action-adventure.md) |
 | Play money | chips with no real value | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |
+| playable ad | a tiny try-it game inside an advert | [Brand / promotional game](../games/learning-and-purpose/brand-promotional-game.md) |
 | points of interest | places on the map worth visiting | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
 | Pokies | Australian word for slot machines | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |
 | polsim | forum role-play of a government | [Political / government sim](../games/strategy/political-government-sim.md) |
 | Pong clone | a simple two-bat ball game like Pong | [Tennis and racket sports](../games/sport-and-fitness/tennis-and-racket-sports.md) |
 | powder game | tiny particles such as sand, water and fire | [Physics sandbox](../games/life-and-simulation/physics-sandbox.md) |
 | power creep | new things making old ones useless | [Hero collector](../games/role-playing/hero-collector.md) |
+| preschool game | a game for children too young for school | [Children's game](../games/learning-and-purpose/childrens-game.md) |
 | Prestige, rebirth, ascension | Starting over for a permanent bonus | [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
+| promote my shop, get my business known | a small game that advertises something real | [Brand / promotional game](../games/learning-and-purpose/brand-promotional-game.md) |
+| prop hunt | some players disguise as objects while others look for them | [One hunter against many](../games/horror/one-hunter-against-many.md) |
+| proximity chat horror | voices get quieter as friends move away | [Co-op ghost or monster hunt](../games/horror/co-op-ghost-or-monster-hunt.md) |
 | pub quiz | team quiz night, as in a pub | [Trivia and quiz](../games/puzzle-and-quick-games/trivia-and-quiz.md) |
 | pulls, summons | tries at getting a random character | [Hero collector](../games/role-playing/hero-collector.md) |
 | push your luck | risk points you have to get more | [Dice game](../games/cards-and-tabletop/dice-game.md) |
@@ -50,6 +57,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | real time with pause | time runs, but you can stop it to give orders | [Grand strategy](../games/strategy/grand-strategy.md) |
 | real-time with pause | fights run live but you can freeze to give orders | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | recovery | getting back to the stage after being knocked off | [Platform fighter](../games/action/platform-fighter.md) |
+| rehab game | makes recovery exercises more engaging | [Health and therapy game](../games/learning-and-purpose/health-and-therapy-game.md) |
 | reroll | restarting a new account until the first pulls are good | [Hero collector](../games/role-playing/hero-collector.md) |
 | Restaurant game, café game | Ask: make the food, or run the place? | [Cooking game](../games/life-and-simulation/cooking-game.md) or [Shop keeper](../games/building-and-management/shop-keeper.md) |
 | Restaurant rush | serve customers before they lose patience | [Time management](../games/building-and-management/time-management.md) |
@@ -67,5 +75,6 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | RTS, RTT | [Real-time strategy](../games/strategy/real-time-strategy.md), real-time tactics | |
 | Rubber banding | trailing drivers get hidden speed | [Arcade racing](../games/vehicles/arcade-racing.md) |
 | run 'n' gun | on-foot shooting through levels | [Run and gun](../games/shooters/run-and-gun.md) |
+| run and hide game | you can't fight what's hunting you | [Hide-and-escape horror](../games/horror/hide-and-escape-horror.md) |
 | Rush | attack very early before they are ready | [Real-time strategy](../games/strategy/real-time-strategy.md) |
 | Tower offence, reverse tower defence | You send the attackers | [Tower defence](../games/strategy/tower-defence.md) |

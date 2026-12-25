@@ -38,6 +38,8 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Caves of Qud | 2D tiles, from above | [Traditional roguelike](../games/role-playing/traditional-roguelike.md) |
 | Celeste | 2D pixel art, from the side | [2D platformer](../games/action/2d-platformer.md), precise and hard |
 | Chess | flat or 3D board from above | [Board game](../games/cards-and-tabletop/board-game.md) |
+| Chex Quest | 3D first-person, cereal promotion | [Brand / promotional game](../games/learning-and-purpose/brand-promotional-game.md) and [Retro shooter](../games/shooters/retro-shooter.md) |
+| Chicory: A Colorful Tale | 2D, from above, black and white until you paint it | [Drawing and art game](../games/music-and-creative/drawing-and-art-game.md) and [Action-adventure](../games/action/action-adventure.md) |
 | Cities: Skylines | 3D, from above | [City builder](../games/building-and-management/city-builder.md) |
 | Civilization | Map from above | [4X](../games/strategy/4x.md) |
 | Clash of Clans | 3D cartoon, from above | [Base building](../games/building-and-management/base-building.md) and [Real-time strategy](../games/strategy/real-time-strategy.md), online |
@@ -61,4 +63,4 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Cut the Rope | 2D cartoon, from the side | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | The Battle for Wesnoth | 2D hex map from above | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
 | The Binding of Isaac | 2D, from above | [Action roguelite](../games/role-playing/action-roguelite.md) |
-| The Case of the Golden Idol | 2D painted still scenes | [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) and Detective / mystery |
+| The Case of the Golden Idol | 2D painted still scenes | [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) and [Detective / mystery](../games/story/detective-mystery.md) |

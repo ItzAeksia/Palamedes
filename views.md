@@ -26,7 +26,7 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | Take turns firing across the land | [Artillery game](games/shooters/artillery-game.md) |
 | Make random runs and start again when you die | [Action roguelite](games/role-playing/action-roguelite.md) |
 | Sneak past guards | [Stealth](games/action/stealth.md) |
-| Move to the beat | Rhythm game |
+| Move to the beat | [Rhythm game](games/music-and-creative/rhythm-game.md) |
 
 ## Seen from above
 
@@ -66,7 +66,7 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 |---|---|
 | Shoot | [First-person shooter](games/shooters/first-person-shooter.md) |
 | Walk, look and listen to a story | [Walking simulator](games/story/walking-simulator.md) |
-| Hide from something | Hide-and-escape horror |
+| Hide from something | [Hide-and-escape horror](games/horror/hide-and-escape-horror.md) |
 | Gather, build and survive | [Survival crafting](games/survival-and-sandbox/survival-crafting.md) |
 | Solve puzzles | [Physics puzzle](games/puzzle-and-quick-games/physics-puzzle.md) or [Escape room](games/puzzle-and-quick-games/escape-room.md) |
 | Do a job | [Job simulator](games/life-and-simulation/job-simulator.md) |

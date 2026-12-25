@@ -7,27 +7,34 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Blobber, DRPG | A team moving as one through a maze, seen through their eyes | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
 | Bullet hell, danmaku | The enemy's bullets fill the screen | [Bullet hell](../games/shooters/bullet-hell.md) |
 | D&D, Dungeons & Dragons, TTRPG, tabletop RPG | People telling a story together with rules and dice. Ask: a shared table for friends, or a game where the computer runs the rules? | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) or [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
+| dance mat | a floor pad you step on to play | [Dance game](../games/music-and-creative/dance-game.md) |
 | darts, carrom | aiming at a board, turn by turn. This is the closest match | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
 | Dash game | serve a rush in the style of Diner Dash | [Time management](../games/building-and-management/time-management.md) |
 | daughter-raising sim | bringing up a child to a future job | [Raising sim](../games/life-and-simulation/raising-sim.md) |
 | DayZ-like | scavenge a big map where players can rob you | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |
+| DDR | short for Dance Dance Revolution, stepping on arrows | [Dance game](../games/music-and-creative/dance-game.md) |
 | deathmatch, free for all | everyone against everyone, most knockouts wins | [Arena shooter](../games/shooters/arena-shooter.md) |
 | deer hunting game | sneaking up on deer and other wild game | [Fishing and hunting](../games/sport-and-fitness/fishing-and-hunting.md) |
 | defusal | stopping the planted bomb | [Tactical shooter](../games/shooters/tactical-shooter.md) |
 | Delta-v | how much change of speed your fuel can give | [Space sim](../games/vehicles/space-sim.md) |
 | destructible terrain | ground that shots blow holes in | [Artillery game](../games/shooters/artillery-game.md) |
+| detective-like | a game built around working out what happened | [Detective / mystery](../games/story/detective-mystery.md) |
 | Dice builder | builds up dice instead of cards | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | dice placement | put rolled dice into slots for actions | [Dice game](../games/cards-and-tabletop/dice-game.md) |
+| digital therapeutic | software meant as treatment, often regulated | [Health and therapy game](../games/learning-and-purpose/health-and-therapy-game.md) |
+| digital toy | something to play with, with no winning | [Children's game](../games/learning-and-purpose/childrens-game.md) |
 | Docking | joining two spacecraft together | [Space sim](../games/vehicles/space-sim.md) |
 | dogfight | a close chase between aircraft | [Combat flight](../games/vehicles/combat-flight.md) |
 | dollmaker | make your own cartoon character from parts | [Dress-up / fashion game](../games/life-and-simulation/dress-up-fashion-game.md) |
 | door game | an old game played through a dial-up bulletin board | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
 | dot-eating game | Japanese name for eating dots in a maze | [Maze game](../games/action/maze-game.md) |
+| draw and guess | one draws, the others guess the word | [Drawing and art game](../games/music-and-creative/drawing-and-art-game.md) |
 | Drifting | sliding round a bend on purpose | [Arcade racing](../games/vehicles/arcade-racing.md) |
 | drop game | you parachute in and pick where to land | [Battle royale](../games/shooters/battle-royale.md) |
 | DTI | short name for Dress to Impress, a themed fashion show | [Dress-up / fashion game](../games/life-and-simulation/dress-up-fashion-game.md) |
 | dungeon (Zelda sense) | a self-contained puzzle area | [Action-adventure](../games/action/action-adventure.md) |
 | Economic sim | a game about markets, prices and profit | [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
+| edutainment | a game meant to teach and entertain | [Educational game](../games/learning-and-purpose/educational-game.md) |
 | eight-way aiming | shooting up, down, sideways and at slants | [Run and gun](../games/shooters/run-and-gun.md) |
 | Elite-like | a game in the style of Elite | [Space trading and combat](../games/vehicles/space-trading-and-combat.md) |
 | elixir | energy that refills and pays for cards | [Card battler](../games/cards-and-tabletop/card-battler.md) |
@@ -61,6 +68,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | frag | old word for a knockout | [Arena shooter](../games/shooters/arena-shooter.md) |
 | free roam | go where you like | [Open-world action](../games/action/open-world-action.md) |
 | free-for-all | everyone against everyone in a minigame | [Party board game](../games/cards-and-tabletop/party-board-game.md) |
+| friendslop | slang for cheap silly co-op games played with friends | [Co-op chaos game](../games/social-and-party/co-op-chaos-game.md) |
 | Fruit machine | British word for a slot machine | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |
 | full loot | you lose everything you carry when you die | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |
 | Fushigi no Dungeon | Japanese name of the Mystery Dungeon series | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |

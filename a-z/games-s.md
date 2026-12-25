@@ -6,6 +6,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 |---|---|---|
 | A Short Hike | chunky 3D, from above and behind | [Cosy game](../games/life-and-simulation/cosy-game.md) and [Collect-a-thon](../games/action/collect-a-thon.md) |
 | Cook, Serve, Delicious! | 2D | [Cooking game](../games/life-and-simulation/cooking-game.md) |
+| Sago Mini | 2D bright tap-and-explore scenes | [Children's game](../games/learning-and-purpose/childrens-game.md) |
 | Saints Row | 3D, behind the character | [Open-world action](../games/action/open-world-action.md) |
 | Salt and Sanctuary | 2D, from the side | [Soulslike](../games/action/soulslike.md) and [Metroidvania](../games/action/metroidvania.md) |
 | Samurai Warriors | 3D, behind the character | [Crowd battler](../games/action/crowd-battler.md) |
@@ -24,6 +25,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | ShellShock Live | 2D, from the side | [Artillery game](../games/shooters/artillery-game.md) |
 | Shiren the Wanderer | 2D or 3D, from above at an angle | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |
 | Silent Hill | Dark 3D | [Survival horror](../games/horror/survival-horror.md) |
+| Silent Hill 2 (remake) | 3D, from behind the character, foggy town | [Psychological horror](../games/horror/psychological-horror.md) and [Survival horror](../games/horror/survival-horror.md) |
 | SimCity | top or angled view of a city grid | [City builder](../games/building-and-management/city-builder.md) |
 | Skullgirls | 2D, from the side | [2D fighter](../games/action/2d-fighter.md) |
 | Sky Force | 3D art, from above, scrolling upwards | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
@@ -31,16 +33,20 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Slay the Spire | 2D cards | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | Slither.io | 2D, from above | [Io-style browser game](../games/puzzle-and-quick-games/io-style-browser-game.md) |
 | Smite | 3D from behind the character | [MOBA](../games/strategy/moba.md) |
+| Sneak King | 3D, sneak up and serve food | [Brand / promotional game](../games/learning-and-purpose/brand-promotional-game.md) |
 | SnowRunner | 3D trucks in mud, from behind | [Truck and driving sim](../games/vehicles/truck-and-driving-sim.md) |
 | Sokoban | 2D grid, from above | [Block-pushing puzzle](../games/puzzle-and-quick-games/block-pushing-puzzle.md) |
+| SOMA | 3D, through your eyes, underwater base | [Psychological horror](../games/horror/psychological-horror.md) |
 | Sonic the Hedgehog | 2D or 3D | [2D platformer](../games/action/2d-platformer.md) or [3D platformer](../games/action/3d-platformer.md) |
 | Soulcalibur | 3D with weapons, watched from the side | [3D fighter](../games/action/3d-fighter.md) |
 | SpaceChem | 2D grid of paths and atoms, from above | [Programming game](../games/puzzle-and-quick-games/programming-game.md) |
 | Spaceflight Simulator | 2D rockets, from the side | [Space sim](../games/vehicles/space-sim.md) |
+| SPARX | 3D fantasy quests that teach coping skills | [Health and therapy game](../games/learning-and-purpose/health-and-therapy-game.md) |
 | Spider Solitaire | 2D cards in ten columns | [Solitaire](../games/cards-and-tabletop/solitaire.md) |
 | Splatoon | 3D cartoon, behind the character | [Third-person shooter](../games/shooters/third-person-shooter.md) |
 | Splinter Cell | 3D, behind the character | [Stealth](../games/action/stealth.md) |
 | Splitgate | 3D, through the eyes, with portals | [Arena shooter](../games/shooters/arena-shooter.md) |
+| Sprunki | 2D cartoon characters in a row, fan-made | [Music-making game](../games/music-and-creative/music-making-game.md) |
 | Spyro the Dragon | 3D cartoon, behind the character | [Collect-a-thon](../games/action/collect-a-thon.md) |
 | Squad | 3D realistic, through the eyes | [Tactical shooter](../games/shooters/tactical-shooter.md) |
 | Star Fox 64 | 3D, behind the ship | [On-rails shooter](../games/shooters/on-rails-shooter.md) |

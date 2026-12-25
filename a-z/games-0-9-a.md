@@ -4,8 +4,9 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 
 | Game | Looks like | Plays as |
 |---|---|---|
+| 1-2-Switch | face each other and use the controllers | [Party minigames](../games/social-and-party/party-minigames.md) |
 | 2048 | plain numbered squares you slide | [Merge game](../games/puzzle-and-quick-games/merge-game.md) |
-| 3D Monster Maze | 3D maze, through the eyes | [Maze game](../games/action/maze-game.md) and Hide-and-escape horror |
+| 3D Monster Maze | 3D maze, through the eyes | [Maze game](../games/action/maze-game.md) and [Hide-and-escape horror](../games/horror/hide-and-escape-horror.md) |
 | 3D Pinball: Space Cadet | 3D table, from above at an angle | [Pinball](../games/action/pinball.md) |
 | 8 Ball Pool | 2D table from above | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
 | 80 Days | words and a map, picking options | [Choose-your-own-adventure](../games/story/choose-your-own-adventure.md) |
@@ -17,6 +18,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Agar.io | flat circles, from above | [Io-style browser game](../games/puzzle-and-quick-games/io-style-browser-game.md) |
 | Age of Empires | from above at an angle, historical | [Real-time strategy](../games/strategy/real-time-strategy.md) |
 | Age of Wonders | fantasy map from above | [4X](../games/strategy/4x.md) |
+| America's Army | 3D, first-person, made by an army | [Training and serious games](../games/learning-and-purpose/training-and-serious-games.md) and [Tactical shooter](../games/shooters/tactical-shooter.md) |
 | Among Us | Simple 2D, from above | [Social deduction](../games/social-and-party/social-deduction.md) |
 | Angry Birds | 2D, from the side | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | Animal Crossing | Cute 3D, from above | [Life sim](../games/life-and-simulation/life-sim.md) |

@@ -16,7 +16,10 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | screenmate | old word for a desktop pet | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
 | search action | another name for a Metroidvania | [Metroidvania](../games/action/metroidvania.md) |
 | search and destroy | one team plants a bomb, one stops it, no respawns | [Tactical shooter](../games/shooters/tactical-shooter.md) |
+| season pass | one payment for all the episodes of a season, so check the terms | [Episodic story game](../games/story/episodic-story-game.md) |
+| second screen | your phone shows your own private part | [Phone-as-controller game](../games/social-and-party/phone-as-controller-game.md) |
 | seek and find | searching a picture for things | [Hidden object](../games/puzzle-and-quick-games/hidden-object.md) |
+| serious game | a game with a practical job beyond fun | [Training and serious games](../games/learning-and-purpose/training-and-serious-games.md) |
 | set piece | a big staged event in a level | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | Shanghai | old name for pair-matching mahjong | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
 | shimeji | little character that climbs about your screen | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
@@ -30,6 +33,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | snackable game | something you play for a minute at a time | [Hyper-casual](../games/puzzle-and-quick-games/hyper-casual.md) |
 | snake io, snake game online | grow a snake among other players and make them crash into you | [Io-style browser game](../games/puzzle-and-quick-games/io-style-browser-game.md) |
 | snap | doubling the stakes mid-match | [Card battler](../games/cards-and-tabletop/card-battler.md) |
+| snap game | a game about taking pictures | [Photography game](../games/music-and-creative/photography-game.md) |
 | snapping | pieces jumping neatly into line | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) |
 | sneak-'em-up | stealth game | [Stealth](../games/action/stealth.md) |
 | snowballing | the leader keeps pulling further ahead | [4X](../games/strategy/4x.md) |
@@ -43,10 +47,13 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Soulsvania, Hollowlike | Metroidvania with careful, hard fights | [Metroidvania](../games/action/metroidvania.md) |
 | Sound novel | A story led by sound and text | [Visual novel](../games/story/visual-novel.md) |
 | Space trader | fly, buy low and sell high | [Space trading and combat](../games/vehicles/space-trading-and-combat.md) |
+| spaced repetition | showing things again after growing gaps | [Language learning](../games/learning-and-purpose/language-learning.md) |
 | Spectacle fighter, character action | Stylish combos in 3D | [Hack and slash](../games/action/hack-and-slash.md) |
 | spelling bee | spelling words said aloud, contest style | [Spelling and typing](../games/puzzle-and-quick-games/spelling-and-typing.md) |
+| spin the wheel | turn a wheel to see what you win | [Brand / promotional game](../games/learning-and-purpose/brand-promotional-game.md) |
 | Spire-like | a game in the style of Slay the Spire | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | split screen | two players sharing one screen | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
+| Sprunki | a fan-made version of Incredibox | [Music-making game](../games/music-and-creative/music-making-game.md) |
 | squads, duos, solos | team sizes of about four, two or one | [Battle royale](../games/shooters/battle-royale.md) |
 | SRPG, TRPG | Role-playing on a grid | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
 | stash | your store of items between trips | [Extraction shooter](../games/shooters/extraction-shooter.md) |

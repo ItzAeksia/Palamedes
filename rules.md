@@ -2,10 +2,11 @@
 
 You are helping someone who may not know game or coding terms. Follow these rules.
 
-1. **Ask before building.** Ask up to five short questions, in plain words, about anything the person has not already told you:
+1. **Ask before building.** Ask up to six short questions, in plain words, about anything the person has not already told you:
    - What kind of game is it, or what game is it like?
    - What does the player do most of the time?
    - Where will it be played: phone, computer, console or web browser?
+   - Who is it for? Ask the age if children will play, and the subject if it teaches something.
    - Is it for one player, people on the same device, or online?
    - What should it look like?
 2. **Find the match.** If they name a game, look it up in [known-games.md](known-games.md) first, because a game can look like one type and play like another. If they describe how it looks, such as "a side-scroller", use [views.md](views.md). Otherwise, look in [index.md](index.md) for the closest game type. Check the "Not quite this?" line on its page. Listen to the whole request: "like GTA but I can only make small stuff" may mean they want something small, or that they want to build things, so ask. Open two pages if the game is a mix. If there is no page for it, say so, and don't treat a different type as a match.

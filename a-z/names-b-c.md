@@ -11,6 +11,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | banner | a limited-time set of characters you can pull | [Hero collector](../games/role-playing/hero-collector.md) |
 | Battle map | shared grid map with pieces for fights | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) |
 | beach volleyball | volleyball on sand with small teams | [Cricket, rugby and volleyball](../games/sport-and-fitness/cricket-rugby-and-volleyball.md) |
+| beat maker | putting loops together to make a track | [Music-making game](../games/music-and-creative/music-making-game.md) |
 | Belt scroller, slash 'em up | Beat 'em up, or one with weapons | [Beat 'em up](../games/action/beat-em-up.md) |
 | benched | left out of the current team | [Party-based RPG](../games/role-playing/party-based-rpg.md) |
 | billiards, snooker | table games played with a cue | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
@@ -25,6 +26,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | booster pack | a sealed random bundle of cards | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | boss game | a game that is almost all boss fights | [Boss rush](../games/action/boss-rush.md) |
 | box-pushing game | a puzzle where you shove crates into spots | [Block-pushing puzzle](../games/puzzle-and-quick-games/block-pushing-puzzle.md) |
+| brain training | short puzzles sold as mind exercise | [Health and therapy game](../games/learning-and-purpose/health-and-therapy-game.md) |
 | branching story | the plot splits depending on what you pick | [Choose-your-own-adventure](../games/story/choose-your-own-adventure.md) |
 | bridge building game | design a bridge and test if it holds | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | Broadside | firing every cannon on one side | [Naval and sailing](../games/vehicles/naval-and-sailing.md) |
@@ -41,8 +43,11 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | CCG, TCG | Collectible or trading card game | |
 | Chaining | bonus for doing one kind of job in a row | [Time management](../games/building-and-management/time-management.md) |
 | champ man | old nickname for Championship Manager, a football manager game | [Sports manager](../games/sport-and-fitness/sports-manager.md) |
+| charting | placing the notes to fit a song | [Rhythm game](../games/music-and-creative/rhythm-game.md) |
+| chat plays | viewers type to control the game together | [Live-stream audience game](../games/social-and-party/live-stream-audience-game.md) |
 | cheesing | beating a fight with a cheap trick | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
 | chicken dinner | slang for winning a battle royale | [Battle royale](../games/shooters/battle-royale.md) |
+| chocolate-covered broccoli | a dull lesson dressed up as a game | [Educational game](../games/learning-and-purpose/educational-game.md) |
 | civ-like | a game in the style of Civilization | [4X](../games/strategy/4x.md) |
 | class shooter | pick a job such as medic or sniper | [Hero shooter](../games/shooters/hero-shooter.md) |
 | cleaning sim | a job game about making filthy things spotless | [Job simulator](../games/life-and-simulation/job-simulator.md) |
@@ -56,6 +61,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Conveyor belt game | machines and belts that move and make things | [Factory / automation](../games/building-and-management/factory-automation.md) |
 | cooldown | a wait before you can do something again | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
 | corridor shooter | old word for shooting through hallways | [Retro shooter](../games/shooters/retro-shooter.md) |
+| couch co-op | playing together on one screen | [Co-op chaos game](../games/social-and-party/co-op-chaos-game.md) |
 | cover shooter | shooting built around hiding behind things | [Third-person shooter](../games/shooters/third-person-shooter.md) |
 | crazy golf, putt-putt | mini golf with obstacles | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
 | creative mode | build freely with unlimited pieces and no danger | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) |
@@ -67,7 +73,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | cyber pet | old word for a pet on a screen or keyring | [Virtual pet](../games/life-and-simulation/virtual-pet.md) |
 | CYOA | short for choose your own adventure | [Choose-your-own-adventure](../games/story/choose-your-own-adventure.md) |
 | darts, carrom | aiming at a board, turn by turn. This is the closest match | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
-| Party royale, battle royale without guns | Last one standing, with silly challenges | Party minigames |
+| Party royale, battle royale without guns | Last one standing, with silly challenges | [Party minigames](../games/social-and-party/party-minigames.md) |
 | PvP, PvE, co-op | Players against each other, players against the game, players together | |
 | Restaurant game, café game | Ask: make the food, or run the place? | [Cooking game](../games/life-and-simulation/cooking-game.md) or [Shop keeper](../games/building-and-management/shop-keeper.md) |
 | RPG, JRPG, CRPG, ARPG | Role-playing game: general, Japanese-style, computer, action | |

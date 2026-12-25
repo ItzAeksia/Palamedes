@@ -5,11 +5,12 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Game | Looks like | Plays as |
 |---|---|---|
 | Cook, Serve, Delicious! | 2D | [Cooking game](../games/life-and-simulation/cooking-game.md) |
+| Dance Dance Revolution | arrows on screen, stepped on a mat | [Dance game](../games/music-and-creative/dance-game.md) |
 | Dark Souls, Elden Ring | 3D, behind the character | [Soulslike](../games/action/soulslike.md) |
 | Darkest Dungeon | 2D, from the side | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) and [Turn-based RPG](../games/role-playing/turn-based-rpg.md) |
 | Date Everything! | 3D house, through your eyes, with 2D characters | [Dating sim](../games/life-and-simulation/dating-sim.md) |
 | DayZ | realistic 3D, through the eyes | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |
-| Dead by Daylight | 3D | One hunter against many |
+| Dead by Daylight | 3D | [One hunter against many](../games/horror/one-hunter-against-many.md) |
 | Dead Cells | 2D pixel art, from the side | [Action roguelite](../games/role-playing/action-roguelite.md) |
 | Delicious | 2D cartoon cafe, one screen | [Time management](../games/building-and-management/time-management.md) |
 | Democracy | charts and policy icons | [Political / government sim](../games/strategy/political-government-sim.md) |
@@ -25,6 +26,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Diner Dash | 2D restaurant seen at an angle | [Time management](../games/building-and-management/time-management.md) |
 | Disco Elysium | painted 3D, from above at an angle | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | Disgaea | anime, grid, from above at an angle | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
+| Dispatch | animated cartoon scenes with choices | [Episodic story game](../games/story/episodic-story-game.md) |
 | Divinity: Original Sin | 3D, from above | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | DoDonPachi | 2D pixel art, from above | [Bullet hell](../games/shooters/bullet-hell.md) and [Shoot 'em up](../games/shooters/shoot-em-up.md) |
 | Doki Doki Literature Club | 2D anime | [Visual novel](../games/story/visual-novel.md) with horror |
@@ -39,12 +41,15 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Dragon Age: Origins | 3D, behind or above the team | [Party-based RPG](../games/role-playing/party-based-rpg.md) |
 | Dragon Ball Xenoverse | 3D anime, behind the character | [3D fighter](../games/action/3d-fighter.md) |
 | Dragon Quest | 2D or 3D anime | [Turn-based RPG](../games/role-playing/turn-based-rpg.md) |
+| DragonBox | 2D touch puzzles that teach algebra | [Educational game](../games/learning-and-purpose/educational-game.md) and [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) |
+| Draw Something | a blank page to draw on, on your phone | [Drawing and art game](../games/music-and-creative/drawing-and-art-game.md) |
 | Dream Daddy | 2D cartoon pictures and text | [Dating sim](../games/life-and-simulation/dating-sim.md) and [Visual novel](../games/story/visual-novel.md) |
 | Dredge | 3D, a small boat seen from behind and above | [Fishing and hunting](../games/sport-and-fitness/fishing-and-hunting.md) |
 | Dress to Impress | 3D, online catwalk | [Dress-up / fashion game](../games/life-and-simulation/dress-up-fashion-game.md) and [Social hangout world](../games/social-and-party/social-hangout-world.md) |
 | Duke Nukem 3D | 2.5D, through the eyes | [Retro shooter](../games/shooters/retro-shooter.md) |
 | Dungeon Fighter Online | 2D, from the side | [Side-scrolling action RPG](../games/role-playing/side-scrolling-action-rpg.md) |
 | Dungeon Keeper | 3D underground rooms, from above | [Base building](../games/building-and-management/base-building.md) |
+| Duolingo | 2D phone lessons with points and streaks | [Language learning](../games/learning-and-purpose/language-learning.md) |
 | Dusk | chunky 3D, through the eyes | [Retro shooter](../games/shooters/retro-shooter.md) |
 | Dwarf Fortress | from above, dig a fortress layer by layer | [Colony sim](../games/building-and-management/colony-sim.md) |
 | Dynasty Warriors | 3D, behind the character | [Crowd battler](../games/action/crowd-battler.md) |
@@ -62,8 +67,9 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Euro Truck Simulator 2 | 3D, from the cab or behind | [Truck and driving sim](../games/vehicles/truck-and-driving-sim.md) |
 | Europa Universalis | world map from above | [Grand strategy](../games/strategy/grand-strategy.md) |
 | EVE Online | 3D space, around your ship | [Space trading and combat](../games/vehicles/space-trading-and-combat.md) and [MMO](../games/role-playing/mmo.md) |
+| Evolve | 3D, hunters through their eyes, monster from behind | [One hunter against many](../games/horror/one-hunter-against-many.md) |
 | Factorio | 2D, from above | [Factory / automation](../games/building-and-management/factory-automation.md) |
-| Fall Guys | 3D cartoon | Party minigames, online |
+| Fall Guys | 3D cartoon | [Party minigames](../games/social-and-party/party-minigames.md), online |
 | Fallout 1 and 2 | 2D, from above at an angle | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | Fallout Shelter | cartoon 3D, cut open and seen from the side | [Base building](../games/building-and-management/base-building.md) |
 | Fallout: New Vegas | 3D, through the eyes or behind | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
@@ -79,7 +85,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Fire Emblem Warriors | 3D, behind the character | [Crowd battler](../games/action/crowd-battler.md) |
 | Fireboy and Watergirl | 2D, from the side, two characters | [Puzzle platformer](../games/action/puzzle-platformer.md) |
 | Firewatch | 3D, through the character's eyes | [Walking simulator](../games/story/walking-simulator.md) |
-| Five Nights at Freddy's | Fixed cameras | Hide-and-escape horror |
+| Five Nights at Freddy's | Fixed cameras | [Hide-and-escape horror](../games/horror/hide-and-escape-horror.md) |
 | Flappy Bird | 2D, from the side | [Hyper-casual](../games/puzzle-and-quick-games/hyper-casual.md) |
 | Football Manager | menus, tables and a simple match view | [Sports manager](../games/sport-and-fitness/sports-manager.md) |
 | Fortnite | 3D cartoon, behind the character | [Battle royale](../games/shooters/battle-royale.md), third-person shooter |
@@ -88,6 +94,8 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Forza Horizon | realistic-looking 3D open map | [Arcade racing](../games/vehicles/arcade-racing.md) and [Open-world action](../games/action/open-world-action.md) |
 | FreeCell | 2D cards, all face up | [Solitaire](../games/cards-and-tabletop/solitaire.md) |
 | Freelancer | 3D, behind the ship | [Space trading and combat](../games/vehicles/space-trading-and-combat.md) |
+| Friday Night Funkin' | 2D cartoon, arrows rising to match | [Rhythm game](../games/music-and-creative/rhythm-game.md) |
+| Friday the 13th: The Game | realistic 3D, from behind the character | [One hunter against many](../games/horror/one-hunter-against-many.md) |
 | From Dust | 3D, shaping land and water | [God game](../games/strategy/god-game.md) |
 | Frostpunk | dark 3D, ring-shaped city in snow | [City builder](../games/building-and-management/city-builder.md) |
 | Furi | 3D, from above at an angle | [Boss rush](../games/action/boss-rush.md) |

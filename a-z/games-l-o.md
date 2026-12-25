@@ -4,25 +4,30 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 
 | Game | Looks like | Plays as |
 |---|---|---|
+| L.A. Noire | realistic 3D, from behind the character | [Detective / mystery](../games/story/detective-mystery.md) |
 | Late Shift | filmed with real actors | [Interactive film](../games/story/interactive-film.md) |
 | League of Legends | 3D, from above | [MOBA](../games/strategy/moba.md) |
 | Legend of Grimrock | 3D, through the eyes, square steps | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
 | Legend of the Red Dragon | text on a bulletin board | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
 | LEGO Worlds | 3D toy bricks, behind the character | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) |
-| Lethal Company, Phasmophobia | 3D, through the eyes | Co-op ghost or monster hunt |
+| Lethal Company, Phasmophobia | 3D, through the eyes | [Co-op ghost or monster hunt](../games/horror/co-op-ghost-or-monster-hunt.md) |
 | Liar's Dice | hidden dice under cups | [Dice game](../games/cards-and-tabletop/dice-game.md) |
 | Lies of P | 3D, behind the character | [Soulslike](../games/action/soulslike.md) |
+| Life is Strange | 3D, from behind the character, painted look | [Episodic story game](../games/story/episodic-story-game.md) |
 | Limbo | 2D black and white, from the side | [Puzzle platformer](../games/action/puzzle-platformer.md) and Cinematic platformer |
 | Love Nikki | 2D anime style, flat doll | [Dress-up / fashion game](../games/life-and-simulation/dress-up-fashion-game.md) |
 | Luck Be a Landlord | 2D slot machine screen | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | Ludo | 2D board from above | [Board game](../games/cards-and-tabletop/board-game.md) |
+| Lumosity | 2D short mind puzzles | [Health and therapy game](../games/learning-and-purpose/health-and-therapy-game.md) and [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) |
 | Madden NFL | realistic 3D American football | [Team sports](../games/sport-and-fitness/team-sports.md) |
 | Magic: The Gathering | 2D cards on a table | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | Mahjong Soul | 2D and 3D table, anime characters | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
 | Mahjong Titans | 3D-looking tile pile from above | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
 | MapleStory | 2D, from the side, like a platformer | [Side-scrolling action RPG](../games/role-playing/side-scrolling-action-rpg.md). Also an [MMO](../games/role-playing/mmo.md), but only if they want it online |
+| Marbles on Stream | 3D marble races, viewers each get a marble | [Live-stream audience game](../games/social-and-party/live-stream-audience-game.md) |
 | Mario + Rabbids Kingdom Battle | cartoon 3D, grid, from above | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
 | Mario Kart | 3D cartoon | [Kart racing](../games/vehicles/kart-racing.md) |
+| Mario Party | 3D cartoon board with minigames | [Party board game](../games/cards-and-tabletop/party-board-game.md) and [Party minigames](../games/social-and-party/party-minigames.md) |
 | Mario Tennis | 3D cartoon, behind the player | [Tennis and racket sports](../games/sport-and-fitness/tennis-and-racket-sports.md) |
 | Mark of the Ninja | 2D, from the side | [Stealth](../games/action/stealth.md) |
 | Marvel Rivals | 3D, behind the character | [Hero shooter](../games/shooters/hero-shooter.md) |
@@ -47,10 +52,11 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Monster Train | 3D and 2D cards, lanes on floors | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | Mortal Kombat | from the side, 2D play | [2D fighter](../games/action/2d-fighter.md) |
 | Motorsport Manager | 3D track from above with menus | [Sports manager](../games/sport-and-fitness/sports-manager.md) |
+| Moving Out | 3D cartoon, from above, moving furniture | [Co-op chaos game](../games/social-and-party/co-op-chaos-game.md) |
 | Ms. Pac-Man | 2D maze, from above | [Maze game](../games/action/maze-game.md) |
 | MUD1 | text only, shared world | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
 | MultiVersus | 3D art, played from the side | [Platform fighter](../games/action/platform-fighter.md) |
-| Murder by Numbers | picture grid puzzles with a detective story | [Jigsaw, sudoku and nonogram](../games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md) and Detective / mystery |
+| Murder by Numbers | picture grid puzzles with a detective story | [Jigsaw, sudoku and nonogram](../games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md) and [Detective / mystery](../games/story/detective-mystery.md) |
 | Mushihimesama | 2D, from above | [Bullet hell](../games/shooters/bullet-hell.md) |
 | Mystery Case Files | 2D busy pictures | [Hidden object](../games/puzzle-and-quick-games/hidden-object.md) |
 | Myth: The Fallen Lords | 3D ground, sprite soldiers | [Real-time tactics](../games/strategy/real-time-tactics.md) |
@@ -69,9 +75,13 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Old School RuneScape | Simple 3D, from above | [MMO](../games/role-playing/mmo.md) |
 | OlliOlli | 2D, from the side | [Skateboarding and extreme sports](../games/sport-and-fitness/skateboarding-and-extreme-sports.md) |
 | OpenTTD | angled view of a map with trains and lorries | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) |
+| osu! | 2D, circles to click in time | [Rhythm game](../games/music-and-creative/rhythm-game.md) |
 | Out Run | scaled 2D road from behind | [Arcade racing](../games/vehicles/arcade-racing.md) |
-| Overcooked | 3D cartoon, from above | Co-op chaos game |
+| Outlast | 3D, through your eyes, night-vision camera | [Hide-and-escape horror](../games/horror/hide-and-escape-horror.md) |
+| Overcooked | 3D cartoon, from above | [Co-op chaos game](../games/social-and-party/co-op-chaos-game.md) |
 | Owlbear Rodeo | simple 2D map and dice in a browser | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) |
 | Oxygen Not Included | 2D, from the side, underground base | [Colony sim](../games/building-and-management/colony-sim.md) |
 | The Legend of Zelda | 3D, behind the character | [Action-adventure](../games/action/action-adventure.md) |
 | The Long Dark | painted-look 3D, snowy, through the eyes | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |
+| The Oregon Trail | text first, later 2D, a journey with choices | [Educational game](../games/learning-and-purpose/educational-game.md) |
+| The Outlast Trials | realistic 3D, through your eyes | [Co-op ghost or monster hunt](../games/horror/co-op-ghost-or-monster-hunt.md) |

@@ -43,12 +43,14 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Idle tycoon | a business that earns while you wait | [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
 | IF, interactive fiction | stories you take part in by reading and typing or choosing | [Text adventure](../games/story/text-adventure.md) |
 | IGAvania | Metroidvania with levels and gear | [Metroidvania](../games/action/metroidvania.md) |
+| immersion game | everything is in the language being learned | [Language learning](../games/learning-and-purpose/language-learning.md) |
 | Imsim | Many ways to solve each problem | Immersive sim |
 | Incremental | Numbers that grow and grow | [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
 | indirect control | you change the world, people decide what to do | [God game](../games/strategy/god-game.md) |
 | Infinity Engine game | 1990s style like the first Baldur's Gate | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | interactive movie | a film where you make the choices | [Interactive film](../games/story/interactive-film.md) |
 | item box | a pick-up that gives a random helper or trap | [Kart racing](../games/vehicles/kart-racing.md) |
+| Jackbox-style | join on your phone with a room code, play on the TV | [Phone-as-controller game](../games/social-and-party/phone-as-controller-game.md) |
 | Job system | swap a character's class to learn skills | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
 | juggle | hitting an opponent again while they are in the air | [3D fighter](../games/action/3d-fighter.md) |
 | juggling | keeping an enemy in the air with hits | [Hack and slash](../games/action/hack-and-slash.md) |
@@ -59,6 +61,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Kinetic novel | A visual novel with no choices | [Visual novel](../games/story/visual-novel.md) |
 | knock-back | how far a hit throws you | [Platform fighter](../games/action/platform-fighter.md) |
 | knock-down game | fire things to topple towers | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
+| promote my shop, get my business known | a small game that advertises something real | [Brand / promotional game](../games/learning-and-purpose/brand-promotional-game.md) |
 | RPG, JRPG, CRPG, ARPG | Role-playing game: general, Japanese-style, computer, action | |
 | Soulsvania, Hollowlike | Metroidvania with careful, hard fights | [Metroidvania](../games/action/metroidvania.md) |
 | tank, healer, support, DPS | the usual team jobs in hero games | [Hero shooter](../games/shooters/hero-shooter.md) |

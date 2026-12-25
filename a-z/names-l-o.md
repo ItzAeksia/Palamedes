@@ -28,17 +28,22 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | mana screw | losing because you drew no resources | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | manic shooter | old word for very bullet-heavy shooters | [Bullet hell](../games/shooters/bullet-hell.md) |
 | map painting | taking land so your colour spreads | [Grand strategy](../games/strategy/grand-strategy.md) |
+| mascot horror | scary versions of cheerful cartoon or toy characters | [Hide-and-escape horror](../games/horror/hide-and-escape-horror.md) |
 | mascot platformer | jumping game led by a cartoon hero | [3D platformer](../games/action/3d-platformer.md) |
 | mascot racer | racing with cartoon characters | [Kart racing](../games/vehicles/kart-racing.md) |
 | masocore | a game built to be brutally hard | [Precision platformer](../games/action/precision-platformer.md) |
+| maths game | a game that practises sums | [Educational game](../games/learning-and-purpose/educational-game.md) |
 | maze chase | eating or collecting in a maze while being chased | [Maze game](../games/action/maze-game.md) |
 | Maze TD | Tower defence where you build the maze | [Tower defence](../games/strategy/tower-defence.md) |
 | mech sim | slow, detailed robot piloting | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
 | mecha | giant piloted robots | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
 | merge-2 | join two the same on a board to upgrade | [Merge game](../games/puzzle-and-quick-games/merge-game.md) |
+| meta horror | the game seems to break or speak to you directly | [Psychological horror](../games/horror/psychological-horror.md) |
 | Metaverse | a loose word for shared online worlds | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
 | Micro and macro | controlling units finely, and running the economy | [Real-time strategy](../games/strategy/real-time-strategy.md) |
+| microgames | games only a few seconds long | [Party minigames](../games/social-and-party/party-minigames.md) |
 | Milsim | Very realistic military shooting | [Tactical shooter](../games/shooters/tactical-shooter.md) |
+| minigame collection | lots of tiny games in one | [Party minigames](../games/social-and-party/party-minigames.md) |
 | MMA | mixed martial arts, punching and grappling | [Boxing and wrestling](../games/sport-and-fitness/boxing-and-wrestling.md) |
 | MMO, MMORPG | Huge online world | |
 | MOBA | Team battle game, usually five against five | |

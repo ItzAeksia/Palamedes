@@ -1,6 +1,6 @@
 # Index
 
-151 of 190 game types are ready. Find the closest match, then open only that page.
+172 of 192 game types are ready. Find the closest match, then open only that page.
 
 If they named a game, look it up in [known-games.md](known-games.md). If they described how it looks, such as "a side-scroller", use [views.md](views.md).
 
@@ -56,7 +56,20 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 
 ## Horror
 
+- [Co-op ghost or monster hunt](games/horror/co-op-ghost-or-monster-hunt.md): co-op horror, ghost hunting game, multiplayer horror, co-op investigation horror, co-op scavenging horror, proximity chat horror, friendslop (slang, sometimes rude)
+- [Hide-and-escape horror](games/horror/hide-and-escape-horror.md): run-and-hide horror, hide-and-seek horror, defenceless horror, stealth horror, chase horror, escape horror
+- [One hunter against many](games/horror/one-hunter-against-many.md): asymmetrical horror, asymmetric multiplayer, 1v4, 4v1, killer versus survivors, asym, one against many
+- [Psychological horror](games/horror/psychological-horror.md): psych horror, mind horror, atmospheric horror, slow-burn horror, story horror
 - [Survival horror](games/horror/survival-horror.md): horror survival game, classic survival horror, resource-management horror, action horror
+
+## Learning and purpose
+
+- [Brand / promotional game](games/learning-and-purpose/brand-promotional-game.md): advergame, branded game, promotional game, promo game, marketing game, advertising game, ad game, sponsored game, gamified promotion
+- [Children's game](games/learning-and-purpose/childrens-game.md): kids' game, game for children, kids' app, preschool game, toddler game, family game for little ones, digital toy
+- [Educational game](games/learning-and-purpose/educational-game.md): learning game, edutainment, educational video game, edu game, edugame, teaching game, game-based learning, school game
+- [Health and therapy game](games/learning-and-purpose/health-and-therapy-game.md): health game, therapy game, game for health, therapeutic game, rehab game, mental health game, wellbeing game, brain training game, digital therapeutic
+- [Language learning](games/learning-and-purpose/language-learning.md): language learning game, vocabulary game, vocab game, vocabulary trainer, flashcard game, language app, immersion game
+- [Training and serious games](games/learning-and-purpose/training-and-serious-games.md): serious game, training game, applied game, training simulator, simulation training, game-based training, workplace training game, scenario training, gamified training, e-learning game
 
 ## Life and simulation
 
@@ -74,6 +87,14 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 - [Physics sandbox](games/life-and-simulation/physics-sandbox.md): sandbox physics game, physics playground, physics toy, ragdoll sandbox, falling sand game, powder game, particle sandbox, destruction sandbox
 - [Raising sim](games/life-and-simulation/raising-sim.md): raising game, raising simulation, parenting sim, daughter-raising sim, child-raising game, monster-raising sim, nurture sim, stat raiser
 - [Virtual pet](games/life-and-simulation/virtual-pet.md): digital pet, pet sim, pet game, artificial pet, cyber pet, pet-raising game, Tamagotchi-like, adoptables
+
+## Music and creative
+
+- [Dance game](games/music-and-creative/dance-game.md): dancing game, dance video game, dance mat game, dance pad game, motion dance game, dance-along game
+- [Drawing and art game](games/music-and-creative/drawing-and-art-game.md): drawing game, painting game, draw and guess game, sketching game, colouring game, art maker, painting simulator
+- [Music-making game](games/music-and-creative/music-making-game.md): music creation game, music maker, music toy, beat maker game, song maker, interactive music game, music sandbox
+- [Photography game](games/music-and-creative/photography-game.md): photo game, camera game, photo safari, snapshot game, photo hunt, photo adventure
+- [Rhythm game](games/music-and-creative/rhythm-game.md): music game, rhythm action, beat game, note highway game, VSRG (vertical scrolling rhythm game, where notes fall down the screen)
 
 ## Puzzle and quick games
 
@@ -134,6 +155,10 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 
 ## Social and party
 
+- [Co-op chaos game](games/social-and-party/co-op-chaos-game.md): chaotic co-op game, co-op party game, couch co-op chaos game, shouting game, physics co-op game, friendslop (slang, sometimes rude)
+- [Live-stream audience game](games/social-and-party/live-stream-audience-game.md): audience participation game, chat plays game, Twitch plays, stream interactive game, chat game, viewer interaction game, Twitch integration game, crowd play, community-controlled game
+- [Party minigames](games/social-and-party/party-minigames.md): party game, minigame collection, mini games, party video game, microgame collection, party royale
+- [Phone-as-controller game](games/social-and-party/phone-as-controller-game.md): phone controller party game, room code game, Jackbox-style game, second screen game, companion app game, couch party game
 - [Social deduction](games/social-and-party/social-deduction.md): hidden role game, hidden traitor game, impostor game
 - [Social hangout world](games/social-and-party/social-hangout-world.md): hangout game, virtual hangout, virtual world, social world, avatar chat, chat world, 3D chat room, social MMO, social VR, metaverse
 
@@ -154,6 +179,8 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 ## Story
 
 - [Choose-your-own-adventure](games/story/choose-your-own-adventure.md): CYOA, choice-based story, gamebook, interactive story, branching story, choice game, pick-a-path, interactive novel
+- [Detective / mystery](games/story/detective-mystery.md): detective game, mystery game, investigation game, crime-solving game, murder mystery game, whodunit (who did it), deduction mystery, sleuthing game, case-solving game
+- [Episodic story game](games/story/episodic-story-game.md): episodic game, episodic adventure, choice-driven narrative adventure, Telltale-style game, serialised game, story game in chapters
 - [Interactive film](games/story/interactive-film.md): interactive movie, FMV game (full-motion video, meaning filmed clips), interactive drama, movie game, choose-your-path film
 - [Point-and-click adventure](games/story/point-and-click-adventure.md): point and click game, graphic adventure, adventure game, classic adventure, point-and-tap adventure, inventory puzzle game
 - [Text adventure](games/story/text-adventure.md): interactive fiction (IF), text-based adventure, parser game, parser interactive fiction, text-only adventure
@@ -199,4 +226,4 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 
 ## Not written yet
 
-There's no page for these, so say so: Detective / mystery, Episodic story game, Psychological horror, Hide-and-escape horror, Co-op ghost or monster hunt, One hunter against many, Rhythm game, Dance game, Music-making game, Drawing and art game, Photography game, Party minigames, Co-op chaos game, Phone-as-controller game, Live-stream audience game, Educational game, Language learning, Children's game, Training and serious games, Health and therapy game, Brand / promotional game, Art game, Virtual reality, Augmented reality, Location-based game, Audio-only game, Smartwatch or tiny-screen game, Games played inside chat apps, Cinematic platformer, Immersive sim, Vertical jumper, Sorting puzzle, Bubble shooter, Rage game, First-person puzzle game, Alliance strategy, Tidying and decorating game, Athletics and multi-sport, Block-placing puzzle.
+There's no page for these, so say so: Art game, Virtual reality, Augmented reality, Location-based game, Audio-only game, Smartwatch or tiny-screen game, Games played inside chat apps, Cinematic platformer, Immersive sim, Vertical jumper, Sorting puzzle, Bubble shooter, Rage game, First-person puzzle game, Alliance strategy, Tidying and decorating game, Athletics and multi-sport, Block-placing puzzle, Prop hunt / hide and seek, Singing / karaoke game.

@@ -20,6 +20,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | TD | [Tower defence](../games/strategy/tower-defence.md) | |
 | tech tree | research that unlocks more research | [4X](../games/strategy/4x.md) |
 | telegraph | the warning a boss gives before attacking | [Boss rush](../games/action/boss-rush.md) |
+| Telltale-style | a story in parts where your choices are remembered | [Episodic story game](../games/story/episodic-story-game.md) |
 | terraforming | reshaping the land | [God game](../games/strategy/god-game.md) |
 | territory game, like Paper.io | draw loops to claim land while others try to cut you off | [Io-style browser game](../games/puzzle-and-quick-games/io-style-browser-game.md) |
 | Tetris clone | your own take on dropping shapes to fill rows | [Falling blocks](../games/puzzle-and-quick-games/falling-blocks.md) |
@@ -29,6 +30,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | tidying game | put things away and arrange a room | [Cosy game](../games/life-and-simulation/cosy-game.md) |
 | tilt | penalty for shaking the table too hard | [Pinball](../games/action/pinball.md) |
 | time-rewind platformer | you wind time back to solve rooms | [Puzzle platformer](../games/action/puzzle-platformer.md) |
+| toddler game | tap and see things react, for very young children | [Children's game](../games/learning-and-purpose/childrens-game.md) |
 | touch typing | typing without looking at the keys | [Spelling and typing](../games/puzzle-and-quick-games/spelling-and-typing.md) |
 | Tower offence, reverse tower defence | You send the attackers | [Tower defence](../games/strategy/tower-defence.md) |
 | Town builder | city builder on a smaller scale | [City builder](../games/building-and-management/city-builder.md) |
@@ -36,13 +38,16 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | TPP | third-person view, a word used in phone shooters | [Third-person shooter](../games/shooters/third-person-shooter.md) |
 | TPS | [Third-person shooter](../games/shooters/third-person-shooter.md) | |
 | Train tycoon | build a railway business | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) |
+| training sim | a practice world for a real task | [Training and serious games](../games/learning-and-purpose/training-and-serious-games.md) |
 | trajectory | the curved path a shot takes | [Artillery game](../games/shooters/artillery-game.md) |
 | trick game | score points by doing stunts | [Skateboarding and extreme sports](../games/sport-and-fitness/skateboarding-and-extreme-sports.md) |
 | tsumo | winning on a tile you drew yourself | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
 | TTS | short for Tabletop Simulator | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) |
 | tube shooter | ship circles the edge of a tunnel | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
+| tunnelling | the hunter keeps chasing the same player | [One hunter against many](../games/horror/one-hunter-against-many.md) |
 | turret | a gun that stays put and fires by itself | [Base building](../games/building-and-management/base-building.md) |
 | Turtling | hiding behind defences | [Real-time strategy](../games/strategy/real-time-strategy.md) |
+| Twitch integration | a game that reacts to stream chat | [Live-stream audience game](../games/social-and-party/live-stream-audience-game.md) |
 | twitch shooter | relies on very fast reactions | [Retro shooter](../games/shooters/retro-shooter.md) |
 | type 'em up | shooting by typing words | [Spelling and typing](../games/puzzle-and-quick-games/spelling-and-typing.md) |
 | UGC | things players make themselves | [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |
@@ -52,12 +57,15 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | vet game | being an animal doctor | [Medical sim](../games/life-and-simulation/medical-sim.md) |
 | view cone, vision cone | the wedge a guard can see | [Stealth](../games/action/stealth.md) |
 | VN | [Visual novel](../games/story/visual-novel.md) | |
+| vocab trainer | practises words until you remember them | [Language learning](../games/learning-and-purpose/language-learning.md) |
 | VR, AR | Virtual reality, augmented reality | |
+| VSRG | notes fall or rise in lanes and you press in time | [Rhythm game](../games/music-and-creative/rhythm-game.md) |
 | VTT | short for virtual tabletop | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) |
 | walking sim | short for walking simulator | [Walking simulator](../games/story/walking-simulator.md) |
 | wanted level | how hard the police chase you | [Open-world action](../games/action/open-world-action.md) |
 | watermelon game | drop fruit so matching ones join and grow | [Merge game](../games/puzzle-and-quick-games/merge-game.md) |
 | WeGo | both sides give orders, then they happen together | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
+| whodunit | a story where you work out who did it | [Detective / mystery](../games/story/detective-mystery.md) |
 | wholesome game | gentle, kind game | [Cosy game](../games/life-and-simulation/cosy-game.md) |
 | wide or tall | many small towns or a few big ones | [4X](../games/strategy/4x.md) |
 | wilderness survival | stay alive out in nature | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |

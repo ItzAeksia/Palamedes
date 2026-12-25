@@ -4,13 +4,15 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 
 | Game | Looks like | Plays as |
 |---|---|---|
-| Lethal Company, Phasmophobia | 3D, through the eyes | Co-op ghost or monster hunt |
+| Guitar Hero, Rock Band | coloured notes sliding towards you | [Rhythm game](../games/music-and-creative/rhythm-game.md) |
+| Lethal Company, Phasmophobia | 3D, through the eyes | [Co-op ghost or monster hunt](../games/horror/co-op-ghost-or-monster-hunt.md) |
 | Pac-Man | 2D maze, from above | [Maze game](../games/action/maze-game.md) |
 | Pac-Man Championship Edition | 2D neon maze, from above | [Arcade score-chaser](../games/action/arcade-score-chaser.md) and [Maze game](../games/action/maze-game.md) |
 | Paladins | 3D cartoon, through the eyes | [Hero shooter](../games/shooters/hero-shooter.md) |
 | Palworld | 3D cartoon, behind the character | [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) and [Creature collector](../games/role-playing/creature-collector.md) |
 | Panzer Dragoon | 3D, behind a dragon | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | Panzer General | hex map from above | [Wargame](../games/strategy/wargame.md) |
+| Passpartout | paint pictures and sell them to customers | [Drawing and art game](../games/music-and-creative/drawing-and-art-game.md) |
 | Path of Exile | Dark 3D, from above | [Action RPG](../games/role-playing/action-rpg.md) |
 | PC Building Simulator | 3D, through your eyes at a workbench | [Hobby sim](../games/life-and-simulation/hobby-sim.md) |
 | People Playground | 2D, from the side, floppy figures | [Physics sandbox](../games/life-and-simulation/physics-sandbox.md) |
@@ -25,10 +27,11 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Pokémon | 2D or 3D | [Creature collector](../games/role-playing/creature-collector.md) |
 | Pokémon GO | Map of the real world | Location-based game, creature collector |
 | Pokémon Mystery Dungeon | from above, grid, creatures | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |
-| Pokémon Snap | 3D, through the eyes, moves by itself | Photography game and [On-rails shooter](../games/shooters/on-rails-shooter.md) |
+| Pokémon Snap | 3D, through the eyes, moves by itself | [Photography game](../games/music-and-creative/photography-game.md) and [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | Pokémon Unite | bright 3D from above | [MOBA](../games/strategy/moba.md) |
 | Poly Bridge | simple 3D bridge seen from the side | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | Pong | 2D, two bats and a ball | [Tennis and racket sports](../games/sport-and-fitness/tennis-and-racket-sports.md) |
+| Poppy Playtime | 3D, through your eyes, toy factory | [Hide-and-escape horror](../games/horror/hide-and-escape-horror.md) |
 | Populous | pixel art, from above at an angle | [God game](../games/strategy/god-game.md) |
 | Portal | 3D, through the eyes | First-person puzzle game |
 | Power Stone | 3D, from above at an angle | [3D fighter](../games/action/3d-fighter.md) |
@@ -41,7 +44,9 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Puyo Puyo | 2D board, pairs of coloured blobs drop | [Falling blocks](../games/puzzle-and-quick-games/falling-blocks.md) |
 | Quake | 3D, through the eyes | [Retro shooter](../games/shooters/retro-shooter.md) and [Arena shooter](../games/shooters/arena-shooter.md) |
 | Quake III Arena | 3D, through the eyes | [Arena shooter](../games/shooters/arena-shooter.md) |
+| Quiplash | type funny answers on your phone, vote on a TV | [Phone-as-controller game](../games/social-and-party/phone-as-controller-game.md) |
 | R-Type | 2D, from the side | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
+| R.E.P.O. | 3D, through your eyes, carrying valuables past monsters | [Co-op ghost or monster hunt](../games/horror/co-op-ghost-or-monster-hunt.md) |
 | Raid: Shadow Legends | 3D fantasy heroes, turn-based | [Hero collector](../games/role-playing/hero-collector.md) |
 | Rainbow Six Siege | 3D realistic, through the eyes | [Tactical shooter](../games/shooters/tactical-shooter.md) and [Hero shooter](../games/shooters/hero-shooter.md) |
 | Ready or Not | 3D realistic, through the eyes | [Tactical shooter](../games/shooters/tactical-shooter.md) |
@@ -49,7 +54,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Reigns | flat cards, swipe left or right | [Political / government sim](../games/strategy/political-government-sim.md) |
 | Rematch | 3D, behind your own player | [Football](../games/sport-and-fitness/football.md) |
 | Resident Evil | Realistic 3D | [Survival horror](../games/horror/survival-horror.md) |
-| Return of the Obra Dinn | black and white 3D, through your eyes | [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) and Detective / mystery |
+| Return of the Obra Dinn | black and white 3D, through your eyes | [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) and [Detective / mystery](../games/story/detective-mystery.md) |
 | Ridge Racer | 3D, behind or from the car | [Arcade racing](../games/vehicles/arcade-racing.md) |
 | RimWorld | 2D, from above | [Colony sim](../games/building-and-management/colony-sim.md) |
 | Ring Fit Adventure | 3D cartoon, you move a ring and your legs | [Fitness game](../games/sport-and-fitness/fitness-game.md) |
