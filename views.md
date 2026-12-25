@@ -18,14 +18,14 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | Do that online with lots of people | [Side-scrolling action RPG](games/role-playing/side-scrolling-action-rpg.md) and [MMO](games/role-playing/mmo.md) |
 | Punch and kick through crowds | [Beat 'em up](games/action/beat-em-up.md) |
 | Run and shoot | Run and gun |
-| Fly a ship and shoot | Shoot 'em up |
-| Fight one other person | 2D fighter |
+| Fly a ship and shoot | [Shoot 'em up](games/shooters/shoot-em-up.md) |
+| Fight one other person | [2D fighter](games/action/2d-fighter.md) |
 | Knock people off a stage | Platform fighter |
 | Run without stopping | [Endless runner](games/action/endless-runner.md) |
 | Dig, build and survive | [Survival crafting](games/survival-and-sandbox/survival-crafting.md) or [Block / voxel sandbox](games/survival-and-sandbox/block-voxel-sandbox.md) |
 | Take turns firing across the land | Artillery game |
 | Make random runs and start again when you die | [Action roguelite](games/role-playing/action-roguelite.md) |
-| Sneak past guards | Stealth |
+| Sneak past guards | [Stealth](games/action/stealth.md) |
 | Move to the beat | Rhythm game |
 
 ## Seen from above
@@ -35,14 +35,15 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | If you mostly... | It's probably a... |
 |---|---|
 | Aim and shoot in any direction | [Top-down / twin-stick shooter](games/shooters/top-down-twin-stick-shooter.md) |
-| Fly upwards and dodge bullets | Shoot 'em up or Bullet hell |
+| Fly upwards and shoot waves of enemies | [Shoot 'em up](games/shooters/shoot-em-up.md) |
+| Fly through bullets that fill the screen | [Bullet hell](games/shooters/bullet-hell.md) |
 | Dodge crowds while weapons fire by themselves | [Survivors-like](games/shooters/survivors-like.md) |
-| Explore, solve puzzles and fight | Action-adventure |
+| Explore, solve puzzles and fight | [Action-adventure](games/action/action-adventure.md) |
 | Follow a story with battles in turns | [Turn-based RPG](games/role-playing/turn-based-rpg.md) |
 | Farm and make friends | [Farming sim](games/life-and-simulation/farming-sim.md) |
 | Place towers to stop enemies | [Tower defence](games/strategy/tower-defence.md) |
-| Command an army | Real-time strategy |
-| Run a town or business | City builder or Tycoon / business sim |
+| Command an army | [Real-time strategy](games/strategy/real-time-strategy.md) |
+| Run a town or business | [City builder](games/building-and-management/city-builder.md) or Tycoon / business sim |
 | Look after a group of people | Colony sim |
 
 ## Seen from above at an angle
@@ -53,9 +54,9 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 |---|---|
 | Fight crowds for loot | [Action RPG](games/role-playing/action-rpg.md) |
 | Talk, choose and explore a deep story | Classic computer RPG |
-| Move a team on a grid | Tactical RPG or Turn-based tactics |
-| Build and manage | City builder, Theme park / zoo builder or Tycoon / business sim |
-| Fight five against five | MOBA |
+| Move a team on a grid | [Tactical RPG](games/role-playing/tactical-rpg.md) or Turn-based tactics |
+| Build and manage | [City builder](games/building-and-management/city-builder.md), Theme park / zoo builder or Tycoon / business sim |
+| Fight five against five | [MOBA](games/strategy/moba.md) |
 
 ## Through the character's eyes
 
@@ -76,11 +77,11 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 
 | If you mostly... | It's probably a... |
 |---|---|
-| Shoot | Third-person shooter |
-| Explore, fight and solve puzzles | Action-adventure or Open-world action |
-| Fight hard enemies carefully | Soulslike |
-| Jump around | 3D platformer |
-| Drive | Arcade racing, Kart racing or Sim racing |
+| Shoot | [Third-person shooter](games/shooters/third-person-shooter.md) |
+| Explore, fight and solve puzzles | [Action-adventure](games/action/action-adventure.md) or [Open-world action](games/action/open-world-action.md) |
+| Fight hard enemies carefully | [Soulslike](games/action/soulslike.md) |
+| Jump around | [3D platformer](games/action/3d-platformer.md) |
+| Drive | [Arcade racing](games/vehicles/arcade-racing.md), Kart racing or Sim racing |
 
 ## Other words that describe the look
 

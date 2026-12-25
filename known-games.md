@@ -8,88 +8,176 @@ A type without a link doesn't have its own page yet.
 
 | Game | Looks like | Plays as |
 |---|---|---|
+| A Hat in Time | 3D, behind the character | [3D platformer](games/action/3d-platformer.md) and Collect-a-thon |
+| Against the Storm | 3D settlement from above | [City builder](games/building-and-management/city-builder.md) and [Action roguelite](games/role-playing/action-roguelite.md) |
+| Age of Empires | from above at an angle, historical | [Real-time strategy](games/strategy/real-time-strategy.md) |
 | Among Us | Simple 2D, from above | [Social deduction](games/social-and-party/social-deduction.md) |
 | Angry Birds | 2D, from the side | Physics puzzle |
 | Animal Crossing | Cute 3D, from above | [Life sim](games/life-and-simulation/life-sim.md) |
-| Balatro | 2D cards | Roguelike deck-builder |
+| Apex Legends | 3D, through the eyes | [Battle royale](games/shooters/battle-royale.md) and [Hero shooter](games/shooters/hero-shooter.md) |
+| Arma 3 | 3D realistic, through or behind the eyes | [Tactical shooter](games/shooters/tactical-shooter.md) |
+| Balatro | 2D cards | [Roguelike deck-builder](games/cards-and-tabletop/roguelike-deck-builder.md) |
 | Baldur's Gate 3 | Detailed 3D, from above | Classic computer RPG |
+| Banished | 3D village from above | [City builder](games/building-and-management/city-builder.md) |
+| Bayonetta | 3D, behind the character | [Hack and slash](games/action/hack-and-slash.md) |
 | BitLife | 2D text and buttons | [Life sim](games/life-and-simulation/life-sim.md), choice-based |
+| Bloodborne | 3D, behind the character | [Soulslike](games/action/soulslike.md) |
 | Bloons TD | 2D, from above | [Tower defence](games/strategy/tower-defence.md) |
 | Brawl Stars | 3D cartoon, from above | [Top-down / twin-stick shooter](games/shooters/top-down-twin-stick-shooter.md), online teams |
+| Burnout | fast 3D with crashes, from behind | [Arcade racing](games/vehicles/arcade-racing.md) |
 | Call of Duty | Realistic 3D, through the eyes | [First-person shooter](games/shooters/first-person-shooter.md) |
+| Call of Duty: Warzone | 3D realistic, through the eyes | [Battle royale](games/shooters/battle-royale.md) and [First-person shooter](games/shooters/first-person-shooter.md) |
 | Candy Crush | 2D board | [Match-3 and tile matching](games/puzzle-and-quick-games/match-3-and-tile-matching.md) |
 | Celeste | 2D pixel art, from the side | [2D platformer](games/action/2d-platformer.md), precise and hard |
-| Cities: Skylines | 3D, from above | City builder |
+| Cities: Skylines | 3D, from above | [City builder](games/building-and-management/city-builder.md) |
 | Civilization | Map from above | 4X |
-| Clash of Clans | 3D cartoon, from above | Base building and Real-time strategy, online |
+| Clash of Clans | 3D cartoon, from above | Base building and [Real-time strategy](games/strategy/real-time-strategy.md), online |
 | Clash Royale | 3D cartoon, from above | Card battler with real-time fights |
+| Club Penguin | 2D cartoon rooms | [Social hangout world](games/social-and-party/social-hangout-world.md) |
+| Command & Conquer | from above, modern war | [Real-time strategy](games/strategy/real-time-strategy.md) |
 | Cook, Serve, Delicious! | 2D | [Cooking game](games/life-and-simulation/cooking-game.md) |
 | Cookie Clicker | 2D page | [Idle / clicker](games/puzzle-and-quick-games/idle-clicker.md) |
 | Cooking Mama | 2D cartoon | [Cooking game](games/life-and-simulation/cooking-game.md) |
-| Counter-Strike | Realistic 3D, through the eyes | Tactical shooter |
+| Counter-Strike | Realistic 3D, through the eyes | [Tactical shooter](games/shooters/tactical-shooter.md) |
+| Crash Bandicoot | 3D, behind the character | [3D platformer](games/action/3d-platformer.md) |
 | Cuphead | 2D cartoon, from the side | Run and gun with lots of bosses |
-| Dark Souls, Elden Ring | 3D, behind the character | Soulslike |
+| Dark Souls, Elden Ring | 3D, behind the character | [Soulslike](games/action/soulslike.md) |
 | Dead by Daylight | 3D | One hunter against many |
 | Dead Cells | 2D pixel art, from the side | [Action roguelite](games/role-playing/action-roguelite.md) |
+| Devil May Cry | 3D, behind the character | [Hack and slash](games/action/hack-and-slash.md) |
 | Diablo | 3D, from above | [Action RPG](games/role-playing/action-rpg.md) |
+| Dicey Dungeons | bright 2D cartoon, dice and cards | [Roguelike deck-builder](games/cards-and-tabletop/roguelike-deck-builder.md) |
+| Disgaea | anime, grid, from above at an angle | [Tactical RPG](games/role-playing/tactical-rpg.md) |
+| DoDonPachi | 2D pixel art, from above | [Bullet hell](games/shooters/bullet-hell.md) and [Shoot 'em up](games/shooters/shoot-em-up.md) |
 | Doki Doki Literature Club | 2D anime | [Visual novel](games/story/visual-novel.md) with horror |
 | Doodle Jump | 2D, going upwards | Vertical jumper |
-| Doom | 3D, through the eyes | [First-person shooter](games/shooters/first-person-shooter.md), Retro shooter |
+| Doom | 3D, through the eyes | [First-person shooter](games/shooters/first-person-shooter.md), [Retro shooter](games/shooters/retro-shooter.md) |
+| Dota 2 | 3D from above at an angle | [MOBA](games/strategy/moba.md) |
 | Dragon Quest | 2D or 3D anime | [Turn-based RPG](games/role-playing/turn-based-rpg.md) |
+| Duke Nukem 3D | 2.5D, through the eyes | [Retro shooter](games/shooters/retro-shooter.md) |
 | Dungeon Fighter Online | 2D, from the side | [Side-scrolling action RPG](games/role-playing/side-scrolling-action-rpg.md) |
+| Dusk | chunky 3D, through the eyes | [Retro shooter](games/shooters/retro-shooter.md) |
 | EA Sports FC, FIFA | Realistic 3D | Football |
 | Factorio | 2D, from above | Factory / automation |
 | Fall Guys | 3D cartoon | Party minigames, online |
 | Final Fantasy | 2D or 3D anime | [Turn-based RPG](games/role-playing/turn-based-rpg.md) in the older ones, [Action RPG](games/role-playing/action-rpg.md) in newer ones |
-| Fire Emblem | 2D or 3D, on a grid | Tactical RPG |
+| Final Fantasy Tactics | 2D characters on a 3D grid, from above at an angle | [Tactical RPG](games/role-playing/tactical-rpg.md) |
+| Fire Emblem | 2D or 3D, on a grid | [Tactical RPG](games/role-playing/tactical-rpg.md) |
 | Five Nights at Freddy's | Fixed cameras | Hide-and-escape horror |
 | Flappy Bird | 2D, from the side | Hyper-casual |
-| Fortnite | 3D cartoon, behind the character | Battle royale, third-person shooter |
+| Fortnite | 3D cartoon, behind the character | [Battle royale](games/shooters/battle-royale.md), third-person shooter |
+| Forza Horizon | realistic-looking 3D open map | [Arcade racing](games/vehicles/arcade-racing.md) and [Open-world action](games/action/open-world-action.md) |
+| Frostpunk | dark 3D, ring-shaped city in snow | [City builder](games/building-and-management/city-builder.md) |
+| Galaga | 2D pixel art, from above | [Shoot 'em up](games/shooters/shoot-em-up.md) |
+| Gears of War | 3D, over the shoulder | [Third-person shooter](games/shooters/third-person-shooter.md) |
 | Genshin Impact | 3D anime, behind the character | Open-world RPG and Hero collector |
 | Geometry Dash | 2D, from the side | Precision platformer with a music beat |
+| God of War | 3D, behind the character | [Action-adventure](games/action/action-adventure.md) and [Hack and slash](games/action/hack-and-slash.md) |
 | Good Pizza, Great Pizza | 2D cartoon | [Cooking game](games/life-and-simulation/cooking-game.md) |
-| Grand Theft Auto | Realistic 3D | Open-world action |
+| Gradius | 2D, from the side | [Shoot 'em up](games/shooters/shoot-em-up.md) |
+| Grand Theft Auto | Realistic 3D | [Open-world action](games/action/open-world-action.md) |
+| Guilty Gear | anime art, from the side | [2D fighter](games/action/2d-fighter.md) |
+| Habbo Hotel | pixel art rooms, from above at an angle | [Social hangout world](games/social-and-party/social-hangout-world.md) |
 | Hades | 3D, from above | [Action roguelite](games/role-playing/action-roguelite.md) |
+| Hitman | 3D, behind the character | [Stealth](games/action/stealth.md) |
 | Hollow Knight | 2D, from the side | [Metroidvania](games/action/metroidvania.md), not a level-by-level platformer |
-| League of Legends | 3D, from above | MOBA |
+| Honor of Kings | 3D from above, on phones | [MOBA](games/strategy/moba.md) |
+| Ikaruga | 3D art, from above | [Bullet hell](games/shooters/bullet-hell.md) |
+| Inscryption | cards on a table, dark, through the eyes | [Roguelike deck-builder](games/cards-and-tabletop/roguelike-deck-builder.md) |
+| Into the Breach | pixel art, small grid, at an angle | Turn-based tactics |
+| Just Cause | 3D, behind the character | [Open-world action](games/action/open-world-action.md) |
+| League of Legends | 3D, from above | [MOBA](games/strategy/moba.md) |
 | Lethal Company, Phasmophobia | 3D, through the eyes | Co-op ghost or monster hunt |
+| Lies of P | 3D, behind the character | [Soulslike](games/action/soulslike.md) |
+| Luck Be a Landlord | 2D slot machine screen | [Roguelike deck-builder](games/cards-and-tabletop/roguelike-deck-builder.md) |
 | MapleStory | 2D, from the side, like a platformer | [Side-scrolling action RPG](games/role-playing/side-scrolling-action-rpg.md). Also an [MMO](games/role-playing/mmo.md), but only if they want it online |
 | Mario Kart | 3D cartoon | Kart racing |
+| Mark of the Ninja | 2D, from the side | [Stealth](games/action/stealth.md) |
+| Marvel Rivals | 3D, behind the character | [Hero shooter](games/shooters/hero-shooter.md) |
+| Marvel vs. Capcom | 2D play, from the side | [2D fighter](games/action/2d-fighter.md) |
+| Marvel's Spider-Man | 3D, behind the character | [Open-world action](games/action/open-world-action.md) |
+| Max Payne | 3D, behind the character | [Third-person shooter](games/shooters/third-person-shooter.md) |
+| Metal Gear Rising | 3D, behind the character | [Hack and slash](games/action/hack-and-slash.md) |
+| Metal Gear Solid | 3D, behind or above | [Stealth](games/action/stealth.md) |
 | Minecraft | Blocky 3D | [Block / voxel sandbox](games/survival-and-sandbox/block-voxel-sandbox.md) and [Survival crafting](games/survival-and-sandbox/survival-crafting.md) |
 | Monopoly Go, Ludo King | 2D or 3D board | Party board game |
+| Monster Train | 3D and 2D cards, lanes on floors | [Roguelike deck-builder](games/cards-and-tabletop/roguelike-deck-builder.md) |
+| Mortal Kombat | from the side, 2D play | [2D fighter](games/action/2d-fighter.md) |
+| Mushihimesama | 2D, from above | [Bullet hell](games/shooters/bullet-hell.md) |
+| Need for Speed | 3D cars from behind | [Arcade racing](games/vehicles/arcade-racing.md) |
+| Ninja Gaiden | 3D, behind, or 2D from the side in older ones | [Hack and slash](games/action/hack-and-slash.md) |
+| Nioh | 3D, behind the character | [Soulslike](games/action/soulslike.md) |
+| Okami | 3D, behind the character | [Action-adventure](games/action/action-adventure.md) |
 | Old School RuneScape | Simple 3D, from above | [MMO](games/role-playing/mmo.md) |
+| Out Run | scaled 2D road from behind | [Arcade racing](games/vehicles/arcade-racing.md) |
 | Overcooked | 3D cartoon, from above | Co-op chaos game |
+| Paladins | 3D cartoon, through the eyes | [Hero shooter](games/shooters/hero-shooter.md) |
 | Palworld | 3D cartoon, behind the character | [Survival crafting](games/survival-and-sandbox/survival-crafting.md) and [Creature collector](games/role-playing/creature-collector.md) |
 | Path of Exile | Dark 3D, from above | [Action RPG](games/role-playing/action-rpg.md) |
 | Plants vs. Zombies | 2D cartoon lanes | [Tower defence](games/strategy/tower-defence.md) |
 | Pokémon | 2D or 3D | [Creature collector](games/role-playing/creature-collector.md) |
 | Pokémon GO | Map of the real world | Location-based game, creature collector |
+| Pokémon Unite | bright 3D from above | [MOBA](games/strategy/moba.md) |
 | Portal | 3D, through the eyes | Physics puzzle, not a shooter |
+| PUBG: Battlegrounds | 3D realistic, behind or through the eyes | [Battle royale](games/shooters/battle-royale.md) |
+| Quake | 3D, through the eyes | [Retro shooter](games/shooters/retro-shooter.md) and Arena shooter |
+| R-Type | 2D, from the side | [Shoot 'em up](games/shooters/shoot-em-up.md) |
+| Rainbow Six Siege | 3D realistic, through the eyes | [Tactical shooter](games/shooters/tactical-shooter.md) and [Hero shooter](games/shooters/hero-shooter.md) |
+| Ready or Not | 3D realistic, through the eyes | [Tactical shooter](games/shooters/tactical-shooter.md) |
+| Red Dead Redemption 2 | 3D, behind the character | [Open-world action](games/action/open-world-action.md) |
 | Resident Evil | Realistic 3D | [Survival horror](games/horror/survival-horror.md) |
+| Ridge Racer | 3D, behind or from the car | [Arcade racing](games/vehicles/arcade-racing.md) |
 | RimWorld | 2D, from above | Colony sim |
 | Roblox | Blocky 3D | User-made games platform. Ask which Roblox game they mean |
 | Rocket League | 3D cars | Team sports, not racing |
 | Royal Match | 2D board | [Match-3 and tile matching](games/puzzle-and-quick-games/match-3-and-tile-matching.md) |
 | Rust | Realistic 3D, through the eyes | [Survival crafting](games/survival-and-sandbox/survival-crafting.md), online |
+| Saints Row | 3D, behind the character | [Open-world action](games/action/open-world-action.md) |
+| Salt and Sanctuary | 2D, from the side | [Soulslike](games/action/soulslike.md) and [Metroidvania](games/action/metroidvania.md) |
+| Second Life | 3D, from behind the character | [Social hangout world](games/social-and-party/social-hangout-world.md) and User-made games platform |
+| Sekiro | 3D, behind the character | [Soulslike](games/action/soulslike.md) |
 | Silent Hill | Dark 3D | [Survival horror](games/horror/survival-horror.md) |
-| Slay the Spire | 2D cards | Roguelike deck-builder |
-| Sonic the Hedgehog | 2D or 3D | [2D platformer](games/action/2d-platformer.md) or 3D platformer |
+| SimCity | top or angled view of a city grid | [City builder](games/building-and-management/city-builder.md) |
+| Skullgirls | 2D, from the side | [2D fighter](games/action/2d-fighter.md) |
+| Sky Force | 3D art, from above, scrolling upwards | [Shoot 'em up](games/shooters/shoot-em-up.md) |
+| Slay the Spire | 2D cards | [Roguelike deck-builder](games/cards-and-tabletop/roguelike-deck-builder.md) |
+| Smite | 3D from behind the character | [MOBA](games/strategy/moba.md) |
+| Sonic the Hedgehog | 2D or 3D | [2D platformer](games/action/2d-platformer.md) or [3D platformer](games/action/3d-platformer.md) |
+| Splatoon | 3D cartoon, behind the character | [Third-person shooter](games/shooters/third-person-shooter.md) |
+| Splinter Cell | 3D, behind the character | [Stealth](games/action/stealth.md) |
+| Squad | 3D realistic, through the eyes | [Tactical shooter](games/shooters/tactical-shooter.md) |
+| StarCraft | from above at an angle, space armies | [Real-time strategy](games/strategy/real-time-strategy.md) |
 | Stardew Valley | 2D pixel art, from above | [Farming sim](games/life-and-simulation/farming-sim.md) |
-| Street Fighter | 2D, from the side | 2D fighter |
+| Street Fighter | 2D, from the side | [2D fighter](games/action/2d-fighter.md) |
 | Streets of Rage | 2D, from the side | [Beat 'em up](games/action/beat-em-up.md) |
 | Subway Surfers | 3D cartoon, behind the character | [Endless runner](games/action/endless-runner.md) |
+| Super Mario 3D World | 3D, from above at an angle | [3D platformer](games/action/3d-platformer.md) |
 | Super Mario Bros. | 2D, from the side | [2D platformer](games/action/2d-platformer.md) |
+| Super Mario Odyssey | 3D, behind the character | [3D platformer](games/action/3d-platformer.md) and Collect-a-thon |
 | Super Smash Bros. | 2D, from the side | Platform fighter |
 | Supermarket Simulator | 3D, through the eyes | [Shop keeper](games/building-and-management/shop-keeper.md) |
+| Team Fortress 2 | 3D cartoon, through the eyes | [Hero shooter](games/shooters/hero-shooter.md) |
 | Teamfight Tactics | 3D board | Auto-battler |
 | Temple Run | 3D, behind the character | [Endless runner](games/action/endless-runner.md) |
 | Terraria | 2D, from the side, like a platformer | [Block / voxel sandbox](games/survival-and-sandbox/block-voxel-sandbox.md) and [Survival crafting](games/survival-and-sandbox/survival-crafting.md) |
 | Tetris | 2D blocks | Falling blocks |
+| Tetris 99 | 2D falling blocks | Falling blocks and [Battle royale](games/shooters/battle-royale.md) |
 | The Binding of Isaac | 2D, from above | [Action roguelite](games/role-playing/action-roguelite.md) |
-| The Legend of Zelda | 3D, behind the character | Action-adventure |
+| The Legend of Zelda | 3D, behind the character | [Action-adventure](games/action/action-adventure.md) |
 | The Sims | 3D, from above | [Life sim](games/life-and-simulation/life-sim.md) |
+| Thief | 3D, through the eyes | [Stealth](games/action/stealth.md) and Immersive sim |
+| Tomb Raider | 3D, behind the character | [Action-adventure](games/action/action-adventure.md) |
+| Touhou Project | 2D anime, from above, scrolling upwards | [Bullet hell](games/shooters/bullet-hell.md) |
+| Townscaper | soft 3D island town, click to build | [City builder](games/building-and-management/city-builder.md) |
+| Triangle Strategy | pixel art in 3D scenery, at an angle | [Tactical RPG](games/role-playing/tactical-rpg.md) |
+| Tunic | 3D, from above at an angle | [Action-adventure](games/action/action-adventure.md) and [Soulslike](games/action/soulslike.md) |
+| Ultrakill | chunky 3D, through the eyes | [Retro shooter](games/shooters/retro-shooter.md) |
 | Undertale | 2D pixel art, from above | [Turn-based RPG](games/role-playing/turn-based-rpg.md) with bullet-dodging |
 | Valheim | 3D, behind the character | [Survival crafting](games/survival-and-sandbox/survival-crafting.md) |
+| Valorant | 3D, through the eyes | [Tactical shooter](games/shooters/tactical-shooter.md) and [Hero shooter](games/shooters/hero-shooter.md) |
 | Vampire Survivors | 2D pixel art, from above | [Survivors-like](games/shooters/survivors-like.md) |
+| VRChat | 3D, through the eyes, often with a headset | [Social hangout world](games/social-and-party/social-hangout-world.md) |
+| Warcraft III | 3D fantasy from above | [Real-time strategy](games/strategy/real-time-strategy.md) |
+| Warframe | 3D, behind the character | [Third-person shooter](games/shooters/third-person-shooter.md) and Looter shooter |
 | Wordle | 2D letters | Word game |
 | World of Warcraft | 3D cartoon, behind the character | [MMO](games/role-playing/mmo.md) |
