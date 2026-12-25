@@ -1,0 +1,115 @@
+# "I want a side-scroller" and other ways a game can look
+
+Words like **side-scroller**, **top-down** and **first-person** describe **where the camera is**. They don't say what you do in the game. MapleStory, Super Mario Bros., Street Fighter and Terraria are all seen from the side, but they are four very different games to build.
+
+**For the AI:** when someone uses one of these words, find the view, then ask one question, such as: *"What do you mostly do: jump through levels, fight, shoot, explore, build or level up?"* Use the answer to choose the type. Don't assume a side-scroller is a platformer.
+
+## Seen from the side
+
+**Also called:** side-scroller, side-scrolling game, side-view, side-on, 2D scroller, horizontal scroller, "2D like the old games"
+
+| If you mostly... | It's probably a... |
+|---|---|
+| Jump through levels | [2D platformer](games/action/2d-platformer.md), or Precision platformer if it's very hard |
+| Solve rooms by jumping | Puzzle platformer |
+| Move slowly and realistically, with a story | Cinematic platformer |
+| Explore one connected map and unlock new moves | [Metroidvania](games/action/metroidvania.md) |
+| Level up, with skills and gear | [Side-scrolling action RPG](games/role-playing/side-scrolling-action-rpg.md) |
+| Do that online with lots of people | [Side-scrolling action RPG](games/role-playing/side-scrolling-action-rpg.md) and [MMO](games/role-playing/mmo.md) |
+| Punch and kick through crowds | [Beat 'em up](games/action/beat-em-up.md) |
+| Run and shoot | Run and gun |
+| Fly a ship and shoot | Shoot 'em up |
+| Fight one other person | 2D fighter |
+| Knock people off a stage | Platform fighter |
+| Run without stopping | [Endless runner](games/action/endless-runner.md) |
+| Dig, build and survive | [Survival crafting](games/survival-and-sandbox/survival-crafting.md) or [Block / voxel sandbox](games/survival-and-sandbox/block-voxel-sandbox.md) |
+| Take turns firing across the land | Artillery game |
+| Make random runs and start again when you die | [Action roguelite](games/role-playing/action-roguelite.md) |
+| Sneak past guards | Stealth |
+| Move to the beat | Rhythm game |
+
+## Seen from above
+
+**Also called:** top-down, overhead, bird's-eye view, god view, vertical scroller if the screen moves upwards
+
+| If you mostly... | It's probably a... |
+|---|---|
+| Aim and shoot in any direction | [Top-down / twin-stick shooter](games/shooters/top-down-twin-stick-shooter.md) |
+| Fly upwards and dodge bullets | Shoot 'em up or Bullet hell |
+| Dodge crowds while weapons fire by themselves | [Survivors-like](games/shooters/survivors-like.md) |
+| Explore, solve puzzles and fight | Action-adventure |
+| Follow a story with battles in turns | [Turn-based RPG](games/role-playing/turn-based-rpg.md) |
+| Farm and make friends | [Farming sim](games/life-and-simulation/farming-sim.md) |
+| Place towers to stop enemies | [Tower defence](games/strategy/tower-defence.md) |
+| Command an army | Real-time strategy |
+| Run a town or business | City builder or Tycoon / business sim |
+| Look after a group of people | Colony sim |
+
+## Seen from above at an angle
+
+**Also called:** isometric, three-quarter view, 3/4 view, tilted view, diagonal view, sometimes 2.5D
+
+| If you mostly... | It's probably a... |
+|---|---|
+| Fight crowds for loot | [Action RPG](games/role-playing/action-rpg.md) |
+| Talk, choose and explore a deep story | Classic computer RPG |
+| Move a team on a grid | Tactical RPG or Turn-based tactics |
+| Build and manage | City builder, Theme park / zoo builder or Tycoon / business sim |
+| Fight five against five | MOBA |
+
+## Through the character's eyes
+
+**Also called:** first-person, FPP, "FPS view". An FPS is a shooting game, but plenty of first-person games have no guns.
+
+| If you mostly... | It's probably a... |
+|---|---|
+| Shoot | [First-person shooter](games/shooters/first-person-shooter.md) |
+| Walk, look and listen to a story | Walking simulator |
+| Hide from something | Hide-and-escape horror |
+| Gather, build and survive | [Survival crafting](games/survival-and-sandbox/survival-crafting.md) |
+| Solve puzzles | Physics puzzle or Escape room |
+| Do a job | Job simulator |
+
+## From behind the character
+
+**Also called:** third-person, TPP, over the shoulder, behind view, chase camera
+
+| If you mostly... | It's probably a... |
+|---|---|
+| Shoot | Third-person shooter |
+| Explore, fight and solve puzzles | Action-adventure or Open-world action |
+| Fight hard enemies carefully | Soulslike |
+| Jump around | 3D platformer |
+| Drive | Arcade racing, Kart racing or Sim racing |
+
+## Other words that describe the look
+
+| They say | What it means | Still need to ask |
+|---|---|---|
+| "2.5D" | 3D art but you only move in 2D, or 2D art that looks deep | Which one, and what you do |
+| "Pixel art", "8-bit", "16-bit", "retro" | How the art is drawn | What you do |
+| "Anime style", "chibi", "cartoon", "realistic" | The art style | What you do |
+| "Fixed camera" | The camera stays put in each room, as in older horror games | What you do |
+| "Single screen" or "flip-screen" | The whole room fits on screen, then changes to the next | What you do |
+| "Auto-scroller" | The screen moves by itself | Whether you shoot, run or jump |
+| "Open world" | You can go anywhere early on | What you do there |
+| "Text-based" | Words instead of pictures | Text adventure, Choose-your-own-adventure, or Text or chat-bot RPG |
+
+## Choosing a view for a new game
+
+| View | Good for | Harder part |
+|---|---|---|
+| Side | Jumping, clear fights, small teams | Showing depth |
+| Above | Crowds, planning, simple controls on a phone | Showing height, and faces are tiny |
+| Tilted | Pretty worlds and tactics | Things hide behind other things |
+| Through the eyes | Feeling like you're there | Needs 3D, and can cause motion sickness |
+| Behind | Showing off your character | Needs 3D and a good camera |
+
+Settle this early. Changing the view later usually means redoing the art, levels and controls.
+
+## Sources
+
+- [Side-scrolling video game, Wikipedia](https://en.wikipedia.org/wiki/Side-scrolling_video_game)
+- [2D game perspectives, Unity manual](https://docs.unity3d.com/Manual/Quickstart2DPerspective.html)
+- [The curse of the camera, Game Developer](https://gamedeveloper.com/design/the-curse-of-the-camera)
+- [Defining the platformer genre](https://kelleherbros.squarespace.com/blog/2024/3/4/defining-the-platformer-genre)

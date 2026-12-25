@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Check every game page and rebuild index.md. Needs only Python 3."""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+LABELS = ["Also called", "You might say", "Games like this", "Not quite this?"]
+MUST = ["**In one sentence:**", "**How hard for one person:**", "## What the player keeps doing",
+        "## What it needs", "**Must have**", "**Add later**", "**Skip at first**",
+        "## Things people will ask for", '## If they say "make it better"', "## What usually goes wrong", "## Art, sound and technical needs",
+        "## The smallest version worth making", "## Mixes well with", "## Copy and paste this", "## Sources"]
+
+
+def label(text, name):
+    found = re.search(r"^> \*\*" + re.escape(name) + r":?\*\* ?(.+)$", text, re.M)
+    return found.group(1).strip() if found else ""
+
+
+def main():
+    problems, groups = [], {}
+    types = json.loads((ROOT / "tools/types.json").read_text(encoding="utf-8"))
+    names = {t["title"]: t["page"] for t in types}
+    for page in sorted((ROOT / "games").glob("*/*.md")):
+        text, where = page.read_text(encoding="utf-8"), page.relative_to(ROOT).as_posix()
+        problems += [f"{where}: missing {m}" for m in MUST if m not in text]
+        problems += [f"{where}: missing the '{n}' line" for n in LABELS if not label(text, n)]
+        words = len(text.split())
+        if not 550 <= words <= 1100:
+            problems.append(f"{where}: {words} words, aim for 650 to 1,000")
+        title = text.splitlines()[0].lstrip("# ").strip()
+        if names.get(title) != where:
+            problems.append(f"{where}: title or file name doesn't match tools/types.json")
+        mixes = re.search(r"## Mixes well with\n\n(.+)", text)
+        used = [m.strip() for m in mixes.group(1).split(",")] if mixes else []
+        used += re.findall(r"\*([^*]+)\*", label(text, LABELS[3]))
+        problems += [f"{where}: '{u}' isn't a name in tools/types.json" for u in used if u not in names]
+        if text.split("## Sources")[-1].count("](http") < 3:
+            problems.append(f"{where}: needs at least 3 sources")
+        if label(text, LABELS[0]).count(",") < 2:
+            problems.append(f"{where}: needs at least 3 other names")
+        groups.setdefault(page.parent.name, []).append(
+            (title, where, label(text, LABELS[0]), label(text, LABELS[1]), label(text, LABELS[2])))
+
+    total = sum(len(g) for g in groups.values())
+    out = ["# Index", "", f"{total} of {len(types)} game types are ready. Find the closest match, then open only that page.", "",
+           "If they named a game, use [known-games.md](known-games.md). If they described how it looks, "
+           "such as \"a side-scroller\", use [views.md](views.md).", ""]
+    for group, pages in groups.items():
+        out += [f"## {group.replace('-', ' ').capitalize()}", ""]
+        out += [f"- [{title}]({where}): {also}" for title, where, also, _, _ in pages] + [""]
+    waiting = [t["title"] for t in types if not (ROOT / t["page"]).exists()]
+    if waiting:
+        out += ["## Not written yet", "", "There's no page for these, so say so: " + ", ".join(waiting) + ".", ""]
+    if "--no-index" not in sys.argv:
+        (ROOT / "index.md").write_text("\n".join(out), encoding="utf-8")
+
+    # In the lookup pages, turn the name of every finished type into a link.
+    ready = sorted((n for n, p in names.items() if (ROOT / p).exists()), key=len, reverse=True)
+    pattern = re.compile(r"\[[^\]]*\]\([^)]*\)|(?<![\w-])(" + "|".join(map(re.escape, ready)) + r")(?![\w-])")
+    for lookup in ("known-games.md", "views.md", "names.md"):
+        path, lines = ROOT / lookup, []
+        for line in path.read_text(encoding="utf-8").split("\n"):
+            cells = line.split("|")
+            if line.startswith("| ") and len(cells) > 3:
+                cells[-2] = pattern.sub(
+                    lambda m: f"[{m.group(1)}]({names[m.group(1)]})" if m.group(1) else m.group(0), cells[-2])
+                line = "|".join(cells)
+            lines.append(line)
+        if "--no-index" not in sys.argv:
+            path.write_text("\n".join(lines), encoding="utf-8")
+    readme = ROOT / "README.md"
+    if "--no-index" not in sys.argv:
+        readme.write_text(re.sub(r"\d+ of \d+ game types", f"{total} of {len(types)} game types",
+                                 readme.read_text(encoding="utf-8")), encoding="utf-8")
+
+    for md in ROOT.rglob("*.md"):
+        for link in re.findall(r"\]\((?!https?://|#)([^)#]+)", md.read_text(encoding="utf-8")):
+            if not (md.parent / link).exists():
+                problems.append(f"{md.relative_to(ROOT)}: broken link {link}")
+    print("\n".join(problems) or f"All {total} pages are fine.")
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

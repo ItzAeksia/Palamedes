@@ -1,0 +1,738 @@
+[
+{
+"title": "2D platformer",
+"page": "games/action/2d-platformer.md"
+},
+{
+"title": "3D platformer",
+"page": "games/action/3d-platformer.md"
+},
+{
+"title": "Precision platformer",
+"page": "games/action/precision-platformer.md"
+},
+{
+"title": "Puzzle platformer",
+"page": "games/action/puzzle-platformer.md"
+},
+{
+"title": "Collect-a-thon",
+"page": "games/action/collect-a-thon.md"
+},
+{
+"title": "Metroidvania",
+"page": "games/action/metroidvania.md"
+},
+{
+"title": "Endless runner",
+"page": "games/action/endless-runner.md"
+},
+{
+"title": "Beat 'em up",
+"page": "games/action/beat-em-up.md"
+},
+{
+"title": "Hack and slash",
+"page": "games/action/hack-and-slash.md"
+},
+{
+"title": "Crowd battler",
+"page": "games/action/crowd-battler.md"
+},
+{
+"title": "2D fighter",
+"page": "games/action/2d-fighter.md"
+},
+{
+"title": "3D fighter",
+"page": "games/action/3d-fighter.md"
+},
+{
+"title": "Platform fighter",
+"page": "games/action/platform-fighter.md"
+},
+{
+"title": "Soulslike",
+"page": "games/action/soulslike.md"
+},
+{
+"title": "Boss rush",
+"page": "games/action/boss-rush.md"
+},
+{
+"title": "Stealth",
+"page": "games/action/stealth.md"
+},
+{
+"title": "Action-adventure",
+"page": "games/action/action-adventure.md"
+},
+{
+"title": "Open-world action",
+"page": "games/action/open-world-action.md"
+},
+{
+"title": "Arcade score-chaser",
+"page": "games/action/arcade-score-chaser.md"
+},
+{
+"title": "Maze game",
+"page": "games/action/maze-game.md"
+},
+{
+"title": "Pinball",
+"page": "games/action/pinball.md"
+},
+{
+"title": "Brick breaker",
+"page": "games/action/brick-breaker.md"
+},
+{
+"title": "First-person shooter",
+"page": "games/shooters/first-person-shooter.md"
+},
+{
+"title": "Retro shooter",
+"page": "games/shooters/retro-shooter.md"
+},
+{
+"title": "Arena shooter",
+"page": "games/shooters/arena-shooter.md"
+},
+{
+"title": "Hero shooter",
+"page": "games/shooters/hero-shooter.md"
+},
+{
+"title": "Tactical shooter",
+"page": "games/shooters/tactical-shooter.md"
+},
+{
+"title": "Third-person shooter",
+"page": "games/shooters/third-person-shooter.md"
+},
+{
+"title": "Looter shooter",
+"page": "games/shooters/looter-shooter.md"
+},
+{
+"title": "Extraction shooter",
+"page": "games/shooters/extraction-shooter.md"
+},
+{
+"title": "Battle royale",
+"page": "games/shooters/battle-royale.md"
+},
+{
+"title": "Top-down / twin-stick shooter",
+"page": "games/shooters/top-down-twin-stick-shooter.md"
+},
+{
+"title": "Shoot 'em up",
+"page": "games/shooters/shoot-em-up.md"
+},
+{
+"title": "Bullet hell",
+"page": "games/shooters/bullet-hell.md"
+},
+{
+"title": "Survivors-like",
+"page": "games/shooters/survivors-like.md"
+},
+{
+"title": "Run and gun",
+"page": "games/shooters/run-and-gun.md"
+},
+{
+"title": "On-rails shooter",
+"page": "games/shooters/on-rails-shooter.md"
+},
+{
+"title": "Artillery game",
+"page": "games/shooters/artillery-game.md"
+},
+{
+"title": "Vehicle and mech combat",
+"page": "games/shooters/vehicle-and-mech-combat.md"
+},
+{
+"title": "Turn-based RPG",
+"page": "games/role-playing/turn-based-rpg.md"
+},
+{
+"title": "Classic computer RPG",
+"page": "games/role-playing/classic-computer-rpg.md"
+},
+{
+"title": "Action RPG",
+"page": "games/role-playing/action-rpg.md"
+},
+{
+"title": "Side-scrolling action RPG",
+"page": "games/role-playing/side-scrolling-action-rpg.md"
+},
+{
+"title": "Party-based RPG",
+"page": "games/role-playing/party-based-rpg.md"
+},
+{
+"title": "Tactical RPG",
+"page": "games/role-playing/tactical-rpg.md"
+},
+{
+"title": "Open-world RPG",
+"page": "games/role-playing/open-world-rpg.md"
+},
+{
+"title": "Dungeon crawler",
+"page": "games/role-playing/dungeon-crawler.md"
+},
+{
+"title": "Traditional roguelike",
+"page": "games/role-playing/traditional-roguelike.md"
+},
+{
+"title": "Action roguelite",
+"page": "games/role-playing/action-roguelite.md"
+},
+{
+"title": "Mystery dungeon",
+"page": "games/role-playing/mystery-dungeon.md"
+},
+{
+"title": "Creature collector",
+"page": "games/role-playing/creature-collector.md"
+},
+{
+"title": "MMO",
+"page": "games/role-playing/mmo.md"
+},
+{
+"title": "Hero collector",
+"page": "games/role-playing/hero-collector.md"
+},
+{
+"title": "Text or chat-bot RPG",
+"page": "games/role-playing/text-or-chat-bot-rpg.md"
+},
+{
+"title": "Real-time strategy",
+"page": "games/strategy/real-time-strategy.md"
+},
+{
+"title": "Real-time tactics",
+"page": "games/strategy/real-time-tactics.md"
+},
+{
+"title": "Turn-based strategy",
+"page": "games/strategy/turn-based-strategy.md"
+},
+{
+"title": "Turn-based tactics",
+"page": "games/strategy/turn-based-tactics.md"
+},
+{
+"title": "4X",
+"page": "games/strategy/4x.md"
+},
+{
+"title": "Grand strategy",
+"page": "games/strategy/grand-strategy.md"
+},
+{
+"title": "Wargame",
+"page": "games/strategy/wargame.md"
+},
+{
+"title": "Tower defence",
+"page": "games/strategy/tower-defence.md"
+},
+{
+"title": "MOBA",
+"page": "games/strategy/moba.md"
+},
+{
+"title": "Auto-battler",
+"page": "games/strategy/auto-battler.md"
+},
+{
+"title": "God game",
+"page": "games/strategy/god-game.md"
+},
+{
+"title": "Political / government sim",
+"page": "games/strategy/political-government-sim.md"
+},
+{
+"title": "Roguelike deck-builder",
+"page": "games/cards-and-tabletop/roguelike-deck-builder.md"
+},
+{
+"title": "Trading card game",
+"page": "games/cards-and-tabletop/trading-card-game.md"
+},
+{
+"title": "Card battler",
+"page": "games/cards-and-tabletop/card-battler.md"
+},
+{
+"title": "Solitaire",
+"page": "games/cards-and-tabletop/solitaire.md"
+},
+{
+"title": "Mahjong",
+"page": "games/cards-and-tabletop/mahjong.md"
+},
+{
+"title": "Board game",
+"page": "games/cards-and-tabletop/board-game.md"
+},
+{
+"title": "Dice game",
+"page": "games/cards-and-tabletop/dice-game.md"
+},
+{
+"title": "Party board game",
+"page": "games/cards-and-tabletop/party-board-game.md"
+},
+{
+"title": "Virtual tabletop",
+"page": "games/cards-and-tabletop/virtual-tabletop.md"
+},
+{
+"title": "Casino-style games",
+"page": "games/cards-and-tabletop/casino-style-games.md"
+},
+{
+"title": "City builder",
+"page": "games/building-and-management/city-builder.md"
+},
+{
+"title": "Colony sim",
+"page": "games/building-and-management/colony-sim.md"
+},
+{
+"title": "Factory / automation",
+"page": "games/building-and-management/factory-automation.md"
+},
+{
+"title": "Tycoon / business sim",
+"page": "games/building-and-management/tycoon-business-sim.md"
+},
+{
+"title": "Shop keeper",
+"page": "games/building-and-management/shop-keeper.md"
+},
+{
+"title": "Time management",
+"page": "games/building-and-management/time-management.md"
+},
+{
+"title": "Transport and logistics",
+"page": "games/building-and-management/transport-and-logistics.md"
+},
+{
+"title": "Theme park / zoo builder",
+"page": "games/building-and-management/theme-park-zoo-builder.md"
+},
+{
+"title": "Base building",
+"page": "games/building-and-management/base-building.md"
+},
+{
+"title": "Farming sim",
+"page": "games/life-and-simulation/farming-sim.md"
+},
+{
+"title": "Life sim",
+"page": "games/life-and-simulation/life-sim.md"
+},
+{
+"title": "Virtual pet",
+"page": "games/life-and-simulation/virtual-pet.md"
+},
+{
+"title": "Raising sim",
+"page": "games/life-and-simulation/raising-sim.md"
+},
+{
+"title": "Dating sim",
+"page": "games/life-and-simulation/dating-sim.md"
+},
+{
+"title": "Hobby sim",
+"page": "games/life-and-simulation/hobby-sim.md"
+},
+{
+"title": "Job simulator",
+"page": "games/life-and-simulation/job-simulator.md"
+},
+{
+"title": "Medical sim",
+"page": "games/life-and-simulation/medical-sim.md"
+},
+{
+"title": "Cooking game",
+"page": "games/life-and-simulation/cooking-game.md"
+},
+{
+"title": "Dress-up / fashion game",
+"page": "games/life-and-simulation/dress-up-fashion-game.md"
+},
+{
+"title": "Outbreak / ecosystem sim",
+"page": "games/life-and-simulation/outbreak-ecosystem-sim.md"
+},
+{
+"title": "Physics sandbox",
+"page": "games/life-and-simulation/physics-sandbox.md"
+},
+{
+"title": "Desktop companion",
+"page": "games/life-and-simulation/desktop-companion.md"
+},
+{
+"title": "Cosy game",
+"page": "games/life-and-simulation/cosy-game.md"
+},
+{
+"title": "Survival crafting",
+"page": "games/survival-and-sandbox/survival-crafting.md"
+},
+{
+"title": "Open-world survival",
+"page": "games/survival-and-sandbox/open-world-survival.md"
+},
+{
+"title": "Block / voxel sandbox",
+"page": "games/survival-and-sandbox/block-voxel-sandbox.md"
+},
+{
+"title": "Creative / building sandbox",
+"page": "games/survival-and-sandbox/creative-building-sandbox.md"
+},
+{
+"title": "User-made games platform",
+"page": "games/survival-and-sandbox/user-made-games-platform.md"
+},
+{
+"title": "Arcade racing",
+"page": "games/vehicles/arcade-racing.md"
+},
+{
+"title": "Kart racing",
+"page": "games/vehicles/kart-racing.md"
+},
+{
+"title": "Sim racing",
+"page": "games/vehicles/sim-racing.md"
+},
+{
+"title": "Combat racing",
+"page": "games/vehicles/combat-racing.md"
+},
+{
+"title": "Flight sim",
+"page": "games/vehicles/flight-sim.md"
+},
+{
+"title": "Combat flight",
+"page": "games/vehicles/combat-flight.md"
+},
+{
+"title": "Space sim",
+"page": "games/vehicles/space-sim.md"
+},
+{
+"title": "Space trading and combat",
+"page": "games/vehicles/space-trading-and-combat.md"
+},
+{
+"title": "Naval and sailing",
+"page": "games/vehicles/naval-and-sailing.md"
+},
+{
+"title": "Train sim",
+"page": "games/vehicles/train-sim.md"
+},
+{
+"title": "Truck and driving sim",
+"page": "games/vehicles/truck-and-driving-sim.md"
+},
+{
+"title": "Team sports",
+"page": "games/sport-and-fitness/team-sports.md"
+},
+{
+"title": "Football",
+"page": "games/sport-and-fitness/football.md"
+},
+{
+"title": "Basketball",
+"page": "games/sport-and-fitness/basketball.md"
+},
+{
+"title": "Cricket, rugby and volleyball",
+"page": "games/sport-and-fitness/cricket-rugby-and-volleyball.md"
+},
+{
+"title": "Golf, pool and bowling",
+"page": "games/sport-and-fitness/golf-pool-and-bowling.md"
+},
+{
+"title": "Tennis and racket sports",
+"page": "games/sport-and-fitness/tennis-and-racket-sports.md"
+},
+{
+"title": "Boxing and wrestling",
+"page": "games/sport-and-fitness/boxing-and-wrestling.md"
+},
+{
+"title": "Skateboarding and extreme sports",
+"page": "games/sport-and-fitness/skateboarding-and-extreme-sports.md"
+},
+{
+"title": "Sports manager",
+"page": "games/sport-and-fitness/sports-manager.md"
+},
+{
+"title": "Fishing and hunting",
+"page": "games/sport-and-fitness/fishing-and-hunting.md"
+},
+{
+"title": "Fitness game",
+"page": "games/sport-and-fitness/fitness-game.md"
+},
+{
+"title": "Logic puzzle",
+"page": "games/puzzle-and-quick-games/logic-puzzle.md"
+},
+{
+"title": "Block-pushing puzzle",
+"page": "games/puzzle-and-quick-games/block-pushing-puzzle.md"
+},
+{
+"title": "Falling blocks",
+"page": "games/puzzle-and-quick-games/falling-blocks.md"
+},
+{
+"title": "Match-3 and tile matching",
+"page": "games/puzzle-and-quick-games/match-3-and-tile-matching.md"
+},
+{
+"title": "Merge game",
+"page": "games/puzzle-and-quick-games/merge-game.md"
+},
+{
+"title": "Physics puzzle",
+"page": "games/puzzle-and-quick-games/physics-puzzle.md"
+},
+{
+"title": "Hidden object",
+"page": "games/puzzle-and-quick-games/hidden-object.md"
+},
+{
+"title": "Escape room",
+"page": "games/puzzle-and-quick-games/escape-room.md"
+},
+{
+"title": "Word game",
+"page": "games/puzzle-and-quick-games/word-game.md"
+},
+{
+"title": "Spelling and typing",
+"page": "games/puzzle-and-quick-games/spelling-and-typing.md"
+},
+{
+"title": "Trivia and quiz",
+"page": "games/puzzle-and-quick-games/trivia-and-quiz.md"
+},
+{
+"title": "Jigsaw, sudoku and nonogram",
+"page": "games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md"
+},
+{
+"title": "Programming game",
+"page": "games/puzzle-and-quick-games/programming-game.md"
+},
+{
+"title": "Idle / clicker",
+"page": "games/puzzle-and-quick-games/idle-clicker.md"
+},
+{
+"title": "Hyper-casual",
+"page": "games/puzzle-and-quick-games/hyper-casual.md"
+},
+{
+"title": "Io-style browser game",
+"page": "games/puzzle-and-quick-games/io-style-browser-game.md"
+},
+{
+"title": "Visual novel",
+"page": "games/story/visual-novel.md"
+},
+{
+"title": "Text adventure",
+"page": "games/story/text-adventure.md"
+},
+{
+"title": "Choose-your-own-adventure",
+"page": "games/story/choose-your-own-adventure.md"
+},
+{
+"title": "Point-and-click adventure",
+"page": "games/story/point-and-click-adventure.md"
+},
+{
+"title": "Interactive film",
+"page": "games/story/interactive-film.md"
+},
+{
+"title": "Walking simulator",
+"page": "games/story/walking-simulator.md"
+},
+{
+"title": "Detective / mystery",
+"page": "games/story/detective-mystery.md"
+},
+{
+"title": "Episodic story game",
+"page": "games/story/episodic-story-game.md"
+},
+{
+"title": "Survival horror",
+"page": "games/horror/survival-horror.md"
+},
+{
+"title": "Psychological horror",
+"page": "games/horror/psychological-horror.md"
+},
+{
+"title": "Hide-and-escape horror",
+"page": "games/horror/hide-and-escape-horror.md"
+},
+{
+"title": "Co-op ghost or monster hunt",
+"page": "games/horror/co-op-ghost-or-monster-hunt.md"
+},
+{
+"title": "One hunter against many",
+"page": "games/horror/one-hunter-against-many.md"
+},
+{
+"title": "Rhythm game",
+"page": "games/music-and-creative/rhythm-game.md"
+},
+{
+"title": "Dance game",
+"page": "games/music-and-creative/dance-game.md"
+},
+{
+"title": "Music-making game",
+"page": "games/music-and-creative/music-making-game.md"
+},
+{
+"title": "Drawing and art game",
+"page": "games/music-and-creative/drawing-and-art-game.md"
+},
+{
+"title": "Photography game",
+"page": "games/music-and-creative/photography-game.md"
+},
+{
+"title": "Party minigames",
+"page": "games/social-and-party/party-minigames.md"
+},
+{
+"title": "Social deduction",
+"page": "games/social-and-party/social-deduction.md"
+},
+{
+"title": "Co-op chaos game",
+"page": "games/social-and-party/co-op-chaos-game.md"
+},
+{
+"title": "Phone-as-controller game",
+"page": "games/social-and-party/phone-as-controller-game.md"
+},
+{
+"title": "Social hangout world",
+"page": "games/social-and-party/social-hangout-world.md"
+},
+{
+"title": "Live-stream audience game",
+"page": "games/social-and-party/live-stream-audience-game.md"
+},
+{
+"title": "Educational game",
+"page": "games/learning-and-purpose/educational-game.md"
+},
+{
+"title": "Language learning",
+"page": "games/learning-and-purpose/language-learning.md"
+},
+{
+"title": "Children's game",
+"page": "games/learning-and-purpose/childrens-game.md"
+},
+{
+"title": "Training and serious games",
+"page": "games/learning-and-purpose/training-and-serious-games.md"
+},
+{
+"title": "Health and therapy game",
+"page": "games/learning-and-purpose/health-and-therapy-game.md"
+},
+{
+"title": "Brand / promotional game",
+"page": "games/learning-and-purpose/brand-promotional-game.md"
+},
+{
+"title": "Art game",
+"page": "games/learning-and-purpose/art-game.md"
+},
+{
+"title": "Virtual reality",
+"page": "games/special-technology/virtual-reality.md"
+},
+{
+"title": "Augmented reality",
+"page": "games/special-technology/augmented-reality.md"
+},
+{
+"title": "Location-based game",
+"page": "games/special-technology/location-based-game.md"
+},
+{
+"title": "Audio-only game",
+"page": "games/special-technology/audio-only-game.md"
+},
+{
+"title": "Smartwatch or tiny-screen game",
+"page": "games/special-technology/smartwatch-or-tiny-screen-game.md"
+},
+{
+"title": "Games played inside chat apps",
+"page": "games/special-technology/games-played-inside-chat-apps.md"
+},
+{
+"title": "Cinematic platformer",
+"page": "games/action/cinematic-platformer.md"
+},
+{
+"title": "Immersive sim",
+"page": "games/action/immersive-sim.md"
+},
+{
+"title": "Vertical jumper",
+"page": "games/puzzle-and-quick-games/vertical-jumper.md"
+},
+{
+"title": "Sorting puzzle",
+"page": "games/puzzle-and-quick-games/sorting-puzzle.md"
+},
+{
+"title": "Bubble shooter",
+"page": "games/puzzle-and-quick-games/bubble-shooter.md"
+}
+]
