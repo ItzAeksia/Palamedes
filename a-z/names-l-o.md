@@ -11,10 +11,11 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | lane battler | fights split into side-by-side strips | [Card battler](../games/cards-and-tabletop/card-battler.md) |
 | launcher | a hit that throws an enemy into the air | [Hack and slash](../games/action/hack-and-slash.md) |
 | LCD game | old handheld with fixed black shapes that light up | [Smartwatch or tiny-screen game](../games/special-technology/smartwatch-or-tiny-screen-game.md) |
+| Lemmings-like | little walkers you save by giving them jobs | [Crowd-guiding puzzle](../games/puzzle-and-quick-games/crowd-guiding-puzzle.md) |
 | level editor, level maker | a tool for building your own stages | [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |
 | level scaling | enemies growing as you do | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
 | light gun game | shooting by pointing a toy gun at the screen | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
-| liminal horror, like The Exit 8 | wandering eerie empty corridors and rooms | [Walking simulator](../games/story/walking-simulator.md) |
+| liminal horror, like The Exit 8 | wandering eerie empty corridors and rooms | [Anomaly-spotting game](../games/horror/anomaly-spotting-game.md) |
 | Line drawing game | draw transit lines to carry passengers | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) |
 | living card game | cards sold in fixed groups, no random packs | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | location test | trying an arcade machine on real players before release | [Run and gun](../games/shooters/run-and-gun.md) |
@@ -29,6 +30,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | mana screw | losing because you drew no resources | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | manic shooter | old word for very bullet-heavy shooters | [Bullet hell](../games/shooters/bullet-hell.md) |
 | map painting | taking land so your colour spreads | [Grand strategy](../games/strategy/grand-strategy.md) |
+| marble maze | tip a board so a marble reaches the end | [Rolling ball game](../games/action/rolling-ball-game.md) |
 | marble shooter, Zuma-like | shoot coloured balls into a moving line to make matches | [Bubble shooter](../games/puzzle-and-quick-games/bubble-shooter.md) |
 | mascot horror | scary versions of cheerful cartoon or toy characters | [Hide-and-escape horror](../games/horror/hide-and-escape-horror.md) |
 | mascot platformer | jumping game led by a cartoon hero | [3D platformer](../games/action/3d-platformer.md) |
@@ -65,8 +67,10 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Myst-like, puzzle adventure | explore a strange place and work out its machines | [First-person puzzle game](../games/puzzle-and-quick-games/first-person-puzzle-game.md) |
 | netdecking | copying a strong deck from the internet | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | notgame | an interactive piece that skips goals and winning | [Art game](../games/learning-and-purpose/art-game.md) |
+| noughts and crosses, tic-tac-toe, battleships, dominoes, connect four | simple games for two on a board or grid | [Board game](../games/cards-and-tabletop/board-game.md) |
 | NPC | A character the computer controls | |
 | obby | obstacle course game, common on Roblox | [3D platformer](../games/action/3d-platformer.md) |
+| observation duty game | watching camera views for things that change | [Anomaly-spotting game](../games/horror/anomaly-spotting-game.md) |
 | officer | a named, tougher enemy among ordinary soldiers | [Crowd battler](../games/action/crowd-battler.md) |
 | offline raiding | attacking someone's base while they are away | [Base building](../games/building-and-management/base-building.md) |
 | Olympic game | lots of sporting events for medals | [Athletics and multi-sport](../games/sport-and-fitness/athletics-and-multi-sport.md) |
@@ -75,8 +79,12 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Open world survival craft, OWSC | Gather, build and survive in a big world | [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) |
 | open-air | Nintendo's word for go-anywhere design | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
 | Orbital mechanics | how gravity bends a path round a planet | [Space sim](../games/vehicles/space-sim.md) |
+| ore | rock with something valuable in it | [Digging and mining game](../games/survival-and-sandbox/digging-and-mining-game.md) |
 | Otome game | Romance story aimed at women, usually with a female lead | [Visual novel](../games/story/visual-novel.md) or [Dating sim](../games/life-and-simulation/dating-sim.md) |
 | overwatch | a fighter waits and shoots whoever moves | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
+| pairs, matching pairs, find the pair | turn cards over and remember where they were | [Memory and reaction game](../games/puzzle-and-quick-games/memory-and-reaction-game.md) |
 | screw puzzle, nuts and bolts sort | unscrew and group coloured screws | [Sorting puzzle](../games/puzzle-and-quick-games/sorting-puzzle.md) |
+| skiing, snowboarding, BMX, motocross | tricks and downhill racing | [Skateboarding and extreme sports](../games/sport-and-fitness/skateboarding-and-extreme-sports.md) |
+| Switch, Last Card, Mau-Mau | close relatives of Crazy Eights | [Classic card games](../games/cards-and-tabletop/classic-card-games.md) |
 | territory game, like Paper.io | draw loops to claim land while others try to cut you off | [Io-style browser game](../games/puzzle-and-quick-games/io-style-browser-game.md) |
 | XP, HP, MP | Experience, health, magic points | |

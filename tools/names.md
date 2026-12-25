@@ -11,12 +11,16 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | 451 game | nickname, after a door code many of these games reuse | [Immersive sim](../games/action/immersive-sim.md) |
 | 4X | Explore, expand, exploit, exterminate | [4X](../games/strategy/4x.md) |
 | 7DRL | a roguelike made in a seven day challenge | [Traditional roguelike](../games/role-playing/traditional-roguelike.md) |
+| 8-like | a game copying The Exit 8's notice-or-turn-back idea | [Anomaly-spotting game](../games/horror/anomaly-spotting-game.md) |
 | abstract strategy | no theme, no luck, pure planning | [Board game](../games/cards-and-tabletop/board-game.md) |
 | Activity | a game window that opens inside a Discord chat | [Games played inside chat apps](../games/special-technology/games-played-inside-chat-apps.md) |
 | adoptables | pets you adopt on a website and show off | [Virtual pet](../games/life-and-simulation/virtual-pet.md) |
 | ADS | aiming down the gun's sights | [Tactical shooter](../games/shooters/tactical-shooter.md) |
 | Advance Wars-like | small grid battles with units and capturing towns | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
 | advergame | a game that advertises something | [Brand / promotional game](../games/learning-and-purpose/brand-promotional-game.md) |
+| air hockey, Pong-like | bounce a puck or ball past the other player | [Tennis and racket sports](../games/sport-and-fitness/tennis-and-racket-sports.md) |
+| airport game, hotel game, prison game | running a place full of people | [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
+| alchemy game | mix two things to discover a new one | [Combining and discovery game](../games/puzzle-and-quick-games/combining-and-discovery-game.md) |
 | altgame | small personal games outside the usual styles | [Art game](../games/learning-and-purpose/art-game.md) |
 | alts | extra accounts owned by one person | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
 | American football, NFL | throwing and running plays with helmets and pads, not soccer | [Team sports](../games/sport-and-fitness/team-sports.md) |
@@ -24,16 +28,19 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | analog horror | scares that look like old tapes and TV broadcasts | [Psychological horror](../games/horror/psychological-horror.md) |
 | angling game | a game about fishing with a rod | [Fishing and hunting](../games/sport-and-fitness/fishing-and-hunting.md) |
 | anime fighter, air dasher | fast, one-on-one anime-style fighting with mid-air dashes. If they want teams or levelling up, ask first | [2D fighter](../games/action/2d-fighter.md) |
+| anomaly hunting | looking for things that have changed or gone wrong | [Anomaly-spotting game](../games/horror/anomaly-spotting-game.md) |
 | Ant farm game | watch little workers live and give them jobs | [Colony sim](../games/building-and-management/colony-sim.md) |
 | anti-gravity combat racer | floating craft racing with weapons | [Combat racing](../games/vehicles/combat-racing.md) |
 | Anti-gravity racer | hovering futuristic racing craft | [Arcade racing](../games/vehicles/arcade-racing.md) |
+| antistress | an app of small things to tap and squish | [Fidget and antistress toy](../games/puzzle-and-quick-games/fidget-and-antistress-toy.md) |
 | APG | short for audience participation game | [Live-stream audience game](../games/social-and-party/live-stream-audience-game.md) |
 | applied game | another name for a serious game | [Training and serious games](../games/learning-and-purpose/training-and-serious-games.md) |
 | approval rating | how many people back you | [Political / government sim](../games/strategy/political-government-sim.md) |
 | arcade idle | walk about collecting and building while money piles up | [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
 | Arcade sports | quick, exaggerated sport with few rules | [Team sports](../games/sport-and-fitness/team-sports.md) |
+| archery, target shooting | aim at a target for points | [Athletics and multi-sport](../games/sport-and-fitness/athletics-and-multi-sport.md) |
 | arena fighter | free-moving 3D fighter, often anime | [3D fighter](../games/action/3d-fighter.md) |
-| ARG, alternate reality game | a story puzzle played through real places and websites | [Location-based game](../games/special-technology/location-based-game.md) |
+| ARG, alternate reality game | a story puzzle played through real places and websites | [Alternate reality game](../games/special-technology/alternate-reality-game.md) |
 | ARTS | another name for MOBA | [MOBA](../games/strategy/moba.md) |
 | Asymmetrical, 1v4 | One strong player against a group | [One hunter against many](../games/horror/one-hunter-against-many.md) |
 | async play | taking turns hours apart | [Board game](../games/cards-and-tabletop/board-game.md) |
@@ -54,6 +61,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | benched | left out of the current team | [Party-based RPG](../games/role-playing/party-based-rpg.md) |
 | billiards, snooker | table games played with a cue | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
 | binaural | headphone sound that seems to come from around you | [Audio-only game](../games/special-technology/audio-only-game.md) |
+| bingo | mark off numbers as they are called. For fun only, with no money | [Party minigames](../games/social-and-party/party-minigames.md) |
 | Blobber, DRPG | A team moving as one through a maze, seen through their eyes | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
 | blobbing | one country swallowing its neighbours | [Grand strategy](../games/strategy/grand-strategy.md) |
 | block kuzushi | Japanese name, meaning block breaking | [Brick breaker](../games/action/brick-breaker.md) |
@@ -65,7 +73,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | booster pack | a sealed random bundle of cards | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | boss game | a game that is almost all boss fights | [Boss rush](../games/action/boss-rush.md) |
 | box-pushing game | a puzzle where you shove crates into spots | [Block-pushing puzzle](../games/puzzle-and-quick-games/block-pushing-puzzle.md) |
-| brain training | short puzzles sold as mind exercise | [Health and therapy game](../games/learning-and-purpose/health-and-therapy-game.md) |
+| brain training | short puzzles sold as mind exercise | [Memory and reaction game](../games/puzzle-and-quick-games/memory-and-reaction-game.md) |
 | branching story | the plot splits depending on what you pick | [Choose-your-own-adventure](../games/story/choose-your-own-adventure.md) |
 | bridge building game | design a bridge and test if it holds | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | Broadside | firing every cannon on one side | [Naval and sailing](../games/vehicles/naval-and-sailing.md) |
@@ -91,6 +99,9 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | civ-like | a game in the style of Civilization | [4X](../games/strategy/4x.md) |
 | class shooter | pick a job such as medic or sniper | [Hero shooter](../games/shooters/hero-shooter.md) |
 | cleaning sim | a job game about making filthy things spotless | [Job simulator](../games/life-and-simulation/job-simulator.md) |
+| climbing game | getting up a wall or mountain, minding your grip | [Vertical jumper](../games/puzzle-and-quick-games/vertical-jumper.md) and [Rage game](../games/action/rage-game.md) |
+| co-op campaign | play the story with a friend | [Two-player co-op adventure](../games/action/two-player-co-op-adventure.md) |
+| co-op only | a game that can't be played alone | [Two-player co-op adventure](../games/action/two-player-co-op-adventure.md) |
 | co-op puzzle platformer | two characters who need each other to get through | [Puzzle platformer](../games/action/puzzle-platformer.md) |
 | coaster builder | designing rollercoaster tracks | [Theme park / zoo builder](../games/building-and-management/theme-park-zoo-builder.md) |
 | coffee break roguelike | a roguelike short enough for one sitting | [Traditional roguelike](../games/role-playing/traditional-roguelike.md) |
@@ -111,6 +122,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | cuhrayzee | fan slang for very stylish combo games | [Hack and slash](../games/action/hack-and-slash.md) |
 | cute 'em up | bright, silly-looking shmup | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
 | cyber pet | old word for a pet on a screen or keyring | [Virtual pet](../games/life-and-simulation/virtual-pet.md) |
+| cycling game | racing on a bicycle | [Athletics and multi-sport](../games/sport-and-fitness/athletics-and-multi-sport.md) |
 | CYOA | short for choose your own adventure | [Choose-your-own-adventure](../games/story/choose-your-own-adventure.md) |
 | D&D, Dungeons & Dragons, TTRPG, tabletop RPG | People telling a story together with rules and dice. Ask: a shared table for friends, or a game where the computer runs the rules? | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) or [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | dance mat | a floor pad you step on to play | [Dance game](../games/music-and-creative/dance-game.md) |
@@ -128,6 +140,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | detective-like | a game built around working out what happened | [Detective / mystery](../games/story/detective-mystery.md) |
 | Dice builder | builds up dice instead of cards | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | dice placement | put rolled dice into slots for actions | [Dice game](../games/cards-and-tabletop/dice-game.md) |
+| dig and upgrade | dig, sell, buy better tools, dig deeper | [Digging and mining game](../games/survival-and-sandbox/digging-and-mining-game.md) |
 | digital therapeutic | software meant as treatment, often regulated | [Health and therapy game](../games/learning-and-purpose/health-and-therapy-game.md) |
 | digital toy | something to play with, with no winning | [Children's game](../games/learning-and-purpose/childrens-game.md) |
 | Docking | joining two spacecraft together | [Space sim](../games/vehicles/space-sim.md) |
@@ -138,17 +151,20 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | dot-eating game | Japanese name for eating dots in a maze | [Maze game](../games/action/maze-game.md) |
 | draw and guess | one draws, the others guess the word | [Drawing and art game](../games/music-and-creative/drawing-and-art-game.md) |
 | Drifting | sliding round a bend on purpose | [Arcade racing](../games/vehicles/arcade-racing.md) |
+| drill game | digging down and upgrading the drill | [Digging and mining game](../games/survival-and-sandbox/digging-and-mining-game.md) |
 | drop game | you parachute in and pick where to land | [Battle royale](../games/shooters/battle-royale.md) |
 | DTI | short name for Dress to Impress, a themed fashion show | [Dress-up / fashion game](../games/life-and-simulation/dress-up-fashion-game.md) |
 | dungeon (Zelda sense) | a self-contained puzzle area | [Action-adventure](../games/action/action-adventure.md) |
 | Economic sim | a game about markets, prices and profit | [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
 | edutainment | a game meant to teach and entertain | [Educational game](../games/learning-and-purpose/educational-game.md) |
 | eight-way aiming | shooting up, down, sideways and at slants | [Run and gun](../games/shooters/run-and-gun.md) |
+| element game | start with fire and water and make everything | [Combining and discovery game](../games/puzzle-and-quick-games/combining-and-discovery-game.md) |
 | Elite-like | a game in the style of Elite | [Space trading and combat](../games/vehicles/space-trading-and-combat.md) |
 | elixir | energy that refills and pays for cards | [Card battler](../games/cards-and-tabletop/card-battler.md) |
 | Emote | a character action such as waving | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
 | empathy game | a game mainly about understanding someone's life or feelings | [Walking simulator](../games/story/walking-simulator.md) |
 | Endless jumper | Bounce upwards for as long as you can | [Vertical jumper](../games/puzzle-and-quick-games/vertical-jumper.md) |
+| equestrian | to do with horse riding | [Horse and riding game](../games/life-and-simulation/horse-and-riding-game.md) |
 | escape the room | locked in and must solve your way out | [Escape room](../games/puzzle-and-quick-games/escape-room.md) |
 | eurogame | resource and building board game with little luck | [Board game](../games/cards-and-tabletop/board-game.md) |
 | euroshmup | European style, often with health bars and shops | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
@@ -183,6 +199,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Fushigi no Dungeon | Japanese name of the Mystery Dungeon series | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |
 | Futsal | indoor small-sided football | [Football](../games/sport-and-fitness/football.md) |
 | Gacha | Collect characters by chance | [Hero collector](../games/role-playing/hero-collector.md) |
+| gaits | the ways a horse moves, such as walk, trot and gallop | [Horse and riding game](../games/life-and-simulation/horse-and-riding-game.md) |
 | galge | Japanese word for romance games with female love interests | [Dating sim](../games/life-and-simulation/dating-sim.md) |
 | gambit | a simple if-this-then-that order for a team-mate | [Party-based RPG](../games/role-playing/party-based-rpg.md) |
 | game poem | a tiny game made to work like a poem | [Art game](../games/learning-and-purpose/art-game.md) |
@@ -208,19 +225,25 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | guess the verb | stuck because the game only accepts one wording | [Text adventure](../games/story/text-adventure.md) |
 | gully cricket | informal street cricket | [Cricket, rugby and volleyball](../games/sport-and-fitness/cricket-rugby-and-volleyball.md) |
 | hack and slay, HnS | hack and slash | [Hack and slash](../games/action/hack-and-slash.md) |
+| hacking game | pretend to break into computers by typing or solving puzzles | [Programming game](../games/puzzle-and-quick-games/programming-game.md) |
 | hangman | guess a word letter by letter | [Word game](../games/puzzle-and-quick-games/word-game.md) |
 | Haulage | moving goods by road for pay | [Truck and driving sim](../games/vehicles/truck-and-driving-sim.md) |
 | hex and counter | unit tokens on a map of six-sided spaces | [Wargame](../games/strategy/wargame.md) |
 | hex, hexes | six-sided map squares | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
 | hiders and seekers | one side hides, the other looks | [Prop hunt / hide and seek](../games/social-and-party/prop-hunt-hide-and-seek.md) |
+| hill climb | driving over bumpy hills without tipping | [Stunt and balance driving](../games/vehicles/stunt-and-balance-driving.md) |
 | HOG | short for hidden object game | [Hidden object](../games/puzzle-and-quick-games/hidden-object.md) |
+| hole game | a hole that grows as it swallows things | [Io-style browser game](../games/puzzle-and-quick-games/io-style-browser-game.md) and [Rolling ball game](../games/action/rolling-ball-game.md) |
 | hoops | basketball | [Basketball](../games/sport-and-fitness/basketball.md) |
 | HOPA | hidden object game with a story and puzzles | [Hidden object](../games/puzzle-and-quick-games/hidden-object.md) |
+| horde mode, wave survival, zombies mode | enemies come in waves and you hold out with friends | [Co-op horde shooter](../games/shooters/co-op-horde-shooter.md) |
 | hospital tycoon | building and running a hospital for money | [Medical sim](../games/life-and-simulation/medical-sim.md) |
 | Hot seat, pass and play | Sharing one device and taking turns | [Board game](../games/cards-and-tabletop/board-game.md) or [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
 | hub world | a central area that leads to all the others | [Collect-a-thon](../games/action/collect-a-thon.md) |
 | Hunger Games mode | last one standing, as in old Minecraft servers | [Battle royale](../games/shooters/battle-royale.md) |
+| hunting action | fighting giant creatures and making gear from them | [Monster hunting action](../games/action/monster-hunting-action.md) |
 | Hybrid-casual | Simple play with long-term upgrades | [Hyper-casual](../games/puzzle-and-quick-games/hyper-casual.md) |
+| ice hockey, baseball, handball | real team sports without their own page | [Team sports](../games/sport-and-fitness/team-sports.md) |
 | Idle RPG, AFK RPG | Heroes who fight by themselves | [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
 | Idle tycoon | a business that earns while you wait | [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
 | IF, interactive fiction | stories you take part in by reading and typing or choosing | [Text adventure](../games/story/text-adventure.md) |
@@ -229,6 +252,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | immsim | short for immersive sim | [Immersive sim](../games/action/immersive-sim.md) |
 | Imsim | Many ways to solve each problem | [Immersive sim](../games/action/immersive-sim.md) |
 | Incremental | Numbers that grow and grow | [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
+| incremental game | numbers go up, slowly then quickly | [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
 | indirect control | you change the world, people decide what to do | [God game](../games/strategy/god-game.md) |
 | Infinity Engine game | 1990s style like the first Baldur's Gate | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | instant game | a small game that opens inside a chat app | [Games played inside chat apps](../games/special-technology/games-played-inside-chat-apps.md) |
@@ -252,10 +276,11 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | lane battler | fights split into side-by-side strips | [Card battler](../games/cards-and-tabletop/card-battler.md) |
 | launcher | a hit that throws an enemy into the air | [Hack and slash](../games/action/hack-and-slash.md) |
 | LCD game | old handheld with fixed black shapes that light up | [Smartwatch or tiny-screen game](../games/special-technology/smartwatch-or-tiny-screen-game.md) |
+| Lemmings-like | little walkers you save by giving them jobs | [Crowd-guiding puzzle](../games/puzzle-and-quick-games/crowd-guiding-puzzle.md) |
 | level editor, level maker | a tool for building your own stages | [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |
 | level scaling | enemies growing as you do | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
 | light gun game | shooting by pointing a toy gun at the screen | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
-| liminal horror, like The Exit 8 | wandering eerie empty corridors and rooms | [Walking simulator](../games/story/walking-simulator.md) |
+| liminal horror, like The Exit 8 | wandering eerie empty corridors and rooms | [Anomaly-spotting game](../games/horror/anomaly-spotting-game.md) |
 | Line drawing game | draw transit lines to carry passengers | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) |
 | living card game | cards sold in fixed groups, no random packs | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | location test | trying an arcade machine on real players before release | [Run and gun](../games/shooters/run-and-gun.md) |
@@ -270,6 +295,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | mana screw | losing because you drew no resources | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | manic shooter | old word for very bullet-heavy shooters | [Bullet hell](../games/shooters/bullet-hell.md) |
 | map painting | taking land so your colour spreads | [Grand strategy](../games/strategy/grand-strategy.md) |
+| marble maze | tip a board so a marble reaches the end | [Rolling ball game](../games/action/rolling-ball-game.md) |
 | marble shooter, Zuma-like | shoot coloured balls into a moving line to make matches | [Bubble shooter](../games/puzzle-and-quick-games/bubble-shooter.md) |
 | mascot horror | scary versions of cheerful cartoon or toy characters | [Hide-and-escape horror](../games/horror/hide-and-escape-horror.md) |
 | mascot platformer | jumping game led by a cartoon hero | [3D platformer](../games/action/3d-platformer.md) |
@@ -304,7 +330,9 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Myst-like, puzzle adventure | explore a strange place and work out its machines | [First-person puzzle game](../games/puzzle-and-quick-games/first-person-puzzle-game.md) |
 | netdecking | copying a strong deck from the internet | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | notgame | an interactive piece that skips goals and winning | [Art game](../games/learning-and-purpose/art-game.md) |
+| noughts and crosses, tic-tac-toe, battleships, dominoes, connect four | simple games for two on a board or grid | [Board game](../games/cards-and-tabletop/board-game.md) |
 | obby | obstacle course game, common on Roblox | [3D platformer](../games/action/3d-platformer.md) |
+| observation duty game | watching camera views for things that change | [Anomaly-spotting game](../games/horror/anomaly-spotting-game.md) |
 | officer | a named, tougher enemy among ordinary soldiers | [Crowd battler](../games/action/crowd-battler.md) |
 | offline raiding | attacking someone's base while they are away | [Base building](../games/building-and-management/base-building.md) |
 | Olympic game | lots of sporting events for medals | [Athletics and multi-sport](../games/sport-and-fitness/athletics-and-multi-sport.md) |
@@ -313,13 +341,16 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Open world survival craft, OWSC | Gather, build and survive in a big world | [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) |
 | open-air | Nintendo's word for go-anywhere design | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
 | Orbital mechanics | how gravity bends a path round a planet | [Space sim](../games/vehicles/space-sim.md) |
+| ore | rock with something valuable in it | [Digging and mining game](../games/survival-and-sandbox/digging-and-mining-game.md) |
 | Otome game | Romance story aimed at women, usually with a female lead | [Visual novel](../games/story/visual-novel.md) or [Dating sim](../games/life-and-simulation/dating-sim.md) |
 | overwatch | a fighter waits and shoots whoever moves | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
 | paddle | the bat you slide to hit the ball | [Brick breaker](../games/action/brick-breaker.md) |
 | paint by numbers | filling squares from number clues to make a picture | [Jigsaw, sudoku and nonogram](../games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md) |
+| pairs, matching pairs, find the pair | turn cards over and remember where they were | [Memory and reaction game](../games/puzzle-and-quick-games/memory-and-reaction-game.md) |
 | park tycoon | building a park to make money | [Theme park / zoo builder](../games/building-and-management/theme-park-zoo-builder.md) |
 | parkour game | running and climbing over obstacles; ask what view | [3D platformer](../games/action/3d-platformer.md) |
 | parser game | you type commands and the game reads them | [Text adventure](../games/story/text-adventure.md) |
+| part breaking | damaging one piece of a monster until it breaks | [Monster hunting action](../games/action/monster-hunting-action.md) |
 | party | the team of characters you lead | [Party-based RPG](../games/role-playing/party-based-rpg.md) |
 | Party royale, battle royale without guns | Last one standing, with silly challenges | [Party minigames](../games/social-and-party/party-minigames.md) |
 | passthrough | a headset showing your real room through cameras | [Augmented reality](../games/special-technology/augmented-reality.md) |
@@ -329,12 +360,15 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | PCVR | a headset run by a computer | [Virtual reality](../games/special-technology/virtual-reality.md) |
 | peeker's advantage | the one stepping out sees first, due to delay | [Tactical shooter](../games/shooters/tactical-shooter.md) |
 | peeking | looking round a corner before shooting | [Third-person shooter](../games/shooters/third-person-shooter.md) |
+| Peggle-like | aim a ball and clear pegs as it bounces | [Peg and ball-drop game](../games/puzzle-and-quick-games/peg-and-ball-drop-game.md) |
+| Pelmanism, Pexeso | other names for the matching pairs game | [Memory and reaction game](../games/puzzle-and-quick-games/memory-and-reaction-game.md) |
 | Permadeath | One character stays dead: Tactical RPG. The whole run ends: a roguelike | [Tactical RPG](../games/role-playing/tactical-rpg.md) or [Traditional roguelike](../games/role-playing/traditional-roguelike.md) |
 | personality quiz | "which character are you?", with no right answers | [Trivia and quiz](../games/puzzle-and-quick-games/trivia-and-quiz.md) |
 | phase | a stage of a boss fight where its attacks change | [Boss rush](../games/action/boss-rush.md) |
 | photo safari | ride or walk about photographing creatures | [Photography game](../games/music-and-creative/photography-game.md) |
 | physics platformer | jumping where weight and pushing things solve puzzles | [Puzzle platformer](../games/action/puzzle-platformer.md) |
 | Pictionary-like | like the board game where you draw clues | [Drawing and art game](../games/music-and-creative/drawing-and-art-game.md) |
+| Pikmin-like | lead tiny helpers who carry and fight for you | [Crowd-guiding puzzle](../games/puzzle-and-quick-games/crowd-guiding-puzzle.md) |
 | ping pong | table tennis | [Tennis and racket sports](../games/sport-and-fitness/tennis-and-racket-sports.md) |
 | Pirate game | sail a ship, fight and hunt treasure | [Naval and sailing](../games/vehicles/naval-and-sailing.md) |
 | pitch detection | the game working out which note you sing | [Singing / karaoke game](../games/music-and-creative/singing-karaoke-game.md) |
@@ -345,10 +379,12 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | platform-adventure | old term for a jumping game with exploring | [Action-adventure](../games/action/action-adventure.md) |
 | Play money | chips with no real value | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |
 | playable ad | a tiny try-it game inside an advert | [Brand / promotional game](../games/learning-and-purpose/brand-promotional-game.md) |
+| Plinko | drop a disc or ball down a board of pegs, without money here | [Peg and ball-drop game](../games/puzzle-and-quick-games/peg-and-ball-drop-game.md) |
 | points of interest | places on the map worth visiting | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
 | Pokies | Australian word for slot machines | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |
 | polsim | forum role-play of a government | [Political / government sim](../games/strategy/political-government-sim.md) |
 | Pong clone | a simple two-bat ball game like Pong | [Tennis and racket sports](../games/sport-and-fitness/tennis-and-racket-sports.md) |
+| pop it | a sheet of soft bubbles you push in and flip over | [Fidget and antistress toy](../games/puzzle-and-quick-games/fidget-and-antistress-toy.md) |
 | Portal-like | test rooms solved with one clever tool | [First-person puzzle game](../games/puzzle-and-quick-games/first-person-puzzle-game.md) |
 | powder game | tiny particles such as sand, water and fire | [Physics sandbox](../games/life-and-simulation/physics-sandbox.md) |
 | power creep | new things making old ones useless | [Hero collector](../games/role-playing/hero-collector.md) |
@@ -359,8 +395,10 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | proximity chat horror | voices get quieter as friends move away | [Co-op ghost or monster hunt](../games/horror/co-op-ghost-or-monster-hunt.md) |
 | pub quiz | team quiz night, as in a pub | [Trivia and quiz](../games/puzzle-and-quick-games/trivia-and-quiz.md) |
 | pulls, summons | tries at getting a random character | [Hero collector](../games/role-playing/hero-collector.md) |
+| puppetmaster | the person secretly running the story | [Alternate reality game](../games/special-technology/alternate-reality-game.md) |
 | push your luck | risk points you have to get more | [Dice game](../games/cards-and-tabletop/dice-game.md) |
 | puzzle box game | turning and opening a mysterious box | [Escape room](../games/puzzle-and-quick-games/escape-room.md) |
+| rabbit hole | the first clue that pulls players into the story | [Alternate reality game](../games/special-technology/alternate-reality-game.md) |
 | ragdoll game | throw floppy figures about | [Physics sandbox](../games/life-and-simulation/physics-sandbox.md) |
 | rage game | so frustrating that people want to quit, on purpose | [Rage game](../games/action/rage-game.md) |
 | rail shooter | the game moves you, you aim | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
@@ -368,6 +406,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | real time with pause | time runs, but you can stop it to give orders | [Grand strategy](../games/strategy/grand-strategy.md) |
 | real-time with pause | fights run live but you can freeze to give orders | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | recovery | getting back to the stage after being knocked off | [Platform fighter](../games/action/platform-fighter.md) |
+| reflex game | you tap as soon as something happens | [Memory and reaction game](../games/puzzle-and-quick-games/memory-and-reaction-game.md) |
 | rehab game | makes recovery exercises more engaging | [Health and therapy game](../games/learning-and-purpose/health-and-therapy-game.md) |
 | reroll | restarting a new account until the first pulls are good | [Hero collector](../games/role-playing/hero-collector.md) |
 | Restaurant game, café game | Ask: make the food, or run the place? | [Cooking game](../games/life-and-simulation/cooking-game.md) or [Shop keeper](../games/building-and-management/shop-keeper.md) |
@@ -380,12 +419,15 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Roguevania | Metroidvania-style action with random runs | [Action roguelite](../games/role-playing/action-roguelite.md) |
 | roll and move | roll a die and move that many spaces | [Board game](../games/cards-and-tabletop/board-game.md) |
 | roll-and-write | roll dice and mark a score sheet | [Dice game](../games/cards-and-tabletop/dice-game.md) |
+| roll-up game | roll over things so they stick and you grow | [Rolling ball game](../games/action/rolling-ball-game.md) |
 | rollback | netcode that hides delay by guessing inputs | [2D fighter](../games/action/2d-fighter.md) |
 | romance route | the story path for one love interest | [Dating sim](../games/life-and-simulation/dating-sim.md) |
 | room makeover | redoing a room how you like | [Tidying and decorating game](../games/life-and-simulation/tidying-and-decorating-game.md) |
 | room-scale | VR where you walk about in your real room | [Virtual reality](../games/special-technology/virtual-reality.md) |
 | rotoscoped platformer | animation traced from film of real people | [Cinematic platformer](../games/action/cinematic-platformer.md) |
+| RP server, roleplay game | act as a character with others, such as police or shopkeepers | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
 | Rubber banding | trailing drivers get hidden speed | [Arcade racing](../games/vehicles/arcade-racing.md) |
+| rummy, hearts, spades, bridge, go fish | ordinary card games with a normal pack | [Classic card games](../games/cards-and-tabletop/classic-card-games.md) |
 | run 'n' gun | on-foot shooting through levels | [Run and gun](../games/shooters/run-and-gun.md) |
 | run and hide game | you can't fight what's hunting you | [Hide-and-escape horror](../games/horror/hide-and-escape-horror.md) |
 | Rush | attack very early before they are ready | [Real-time strategy](../games/strategy/real-time-strategy.md) |
@@ -405,6 +447,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | serious game | a game with a practical job beyond fun | [Training and serious games](../games/learning-and-purpose/training-and-serious-games.md) |
 | set piece | a big staged event in a level | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | Shanghai | old name for pair-matching mahjong | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
+| shedding game | a card game where you try to get rid of all your cards | [Classic card games](../games/cards-and-tabletop/classic-card-games.md) |
 | shimeji | little character that climbs about your screen | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
 | sidestep | moving toward or away from the screen to dodge | [3D fighter](../games/action/3d-fighter.md) |
 | Signal box game | setting signals and points for trains | [Train sim](../games/vehicles/train-sim.md) |
@@ -412,16 +455,19 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | simpit | a home-built pretend cockpit | [Flight sim](../games/vehicles/flight-sim.md) |
 | Simulation RPG | Japanese name for tactical RPG | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
 | sing-along | singing with the words on screen | [Singing / karaoke game](../games/music-and-creative/singing-karaoke-game.md) |
+| skiing, snowboarding, BMX, motocross | tricks and downhill racing | [Skateboarding and extreme sports](../games/sport-and-fitness/skateboarding-and-extreme-sports.md) |
 | slash command | a command you pick after typing a slash | [Games played inside chat apps](../games/special-technology/games-played-inside-chat-apps.md) |
 | SLG | phone war strategy where you join an alliance | [Alliance strategy](../games/strategy/alliance-strategy.md) |
 | Smash clone | a game like Super Smash Bros. | [Platform fighter](../games/action/platform-fighter.md) |
 | Smash-like | friendlier form of Smash clone | [Platform fighter](../games/action/platform-fighter.md) |
 | snackable game | something you play for a minute at a time | [Hyper-casual](../games/puzzle-and-quick-games/hyper-casual.md) |
+| snake game | a line that grows as it eats | [Arcade score-chaser](../games/action/arcade-score-chaser.md) |
 | snake io, snake game online | grow a snake among other players and make them crash into you | [Io-style browser game](../games/puzzle-and-quick-games/io-style-browser-game.md) |
 | snap | doubling the stakes mid-match | [Card battler](../games/cards-and-tabletop/card-battler.md) |
 | snap game | a game about taking pictures | [Photography game](../games/music-and-creative/photography-game.md) |
 | snapping | pieces jumping neatly into line | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) |
 | sneak-'em-up | stealth game | [Stealth](../games/action/stealth.md) |
+| sniper game | aim from far away, one careful shot | [Tactical shooter](../games/shooters/tactical-shooter.md) |
 | snowballing | the leader keeps pulling further ahead | [4X](../games/strategy/4x.md) |
 | Social casino | casino games played with pretend chips | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |
 | social stealth | hiding by blending into crowds or in disguise | [Stealth](../games/action/stealth.md) |
@@ -434,14 +480,17 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Sound novel | A story led by sound and text | [Visual novel](../games/story/visual-novel.md) |
 | Space trader | fly, buy low and sell high | [Space trading and combat](../games/vehicles/space-trading-and-combat.md) |
 | spaced repetition | showing things again after growing gaps | [Language learning](../games/learning-and-purpose/language-learning.md) |
+| special infected | unusual zombies that each do a different nasty thing | [Co-op horde shooter](../games/shooters/co-op-horde-shooter.md) |
 | Spectacle fighter, character action | Stylish combos in 3D | [Hack and slash](../games/action/hack-and-slash.md) |
 | spelling bee | spelling words said aloud, contest style | [Spelling and typing](../games/puzzle-and-quick-games/spelling-and-typing.md) |
 | spin the wheel | turn a wheel to see what you win | [Brand / promotional game](../games/learning-and-purpose/brand-promotional-game.md) |
 | Spire-like | a game in the style of Slay the Spire | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | split screen | two players sharing one screen | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
+| spot the difference | find what changed between two pictures | [Anomaly-spotting game](../games/horror/anomaly-spotting-game.md) and [Hidden object](../games/puzzle-and-quick-games/hidden-object.md) |
 | Sprunki | a fan-made version of Incredibox | [Music-making game](../games/music-and-creative/music-making-game.md) |
 | squads, duos, solos | team sizes of about four, two or one | [Battle royale](../games/shooters/battle-royale.md) |
 | SRPG, TRPG | Role-playing on a grid | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
+| stacking game | drop pieces to build the tallest tower | [Hyper-casual](../games/puzzle-and-quick-games/hyper-casual.md) and [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | stash | your store of items between trips | [Extraction shooter](../games/shooters/extraction-shooter.md) |
 | stat raiser | you plan activities to push numbers up | [Raising sim](../games/life-and-simulation/raising-sim.md) |
 | step dungeon crawler | moving one square at a time through a maze | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
@@ -449,14 +498,17 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Stranded or island game | Survive after a crash or shipwreck | [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) |
 | streetball | street basketball with few rules and flashy moves | [Basketball](../games/sport-and-fitness/basketball.md) |
 | study sim | very detailed sim where you learn every switch | [Flight sim](../games/vehicles/flight-sim.md) |
+| submarine game | steer or crew a boat underwater | [Naval and sailing](../games/vehicles/naval-and-sailing.md) |
 | Subsim | a submarine simulator | [Naval and sailing](../games/vehicles/naval-and-sailing.md) |
 | superhero game | a theme, so ask what they mostly do | [Open-world action](../games/action/open-world-action.md) |
 | Supply chain game | plan how goods get from place to place | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) |
 | surgery sim | doing operations step by step | [Medical sim](../games/life-and-simulation/medical-sim.md) |
 | Survival city builder | keep a town alive through cold or hunger | [City builder](../games/building-and-management/city-builder.md) |
 | swipe choices | left or right to answer each request | [Political / government sim](../games/strategy/political-government-sim.md) |
+| Switch, Last Card, Mau-Mau | close relatives of Crazy Eights | [Classic card games](../games/cards-and-tabletop/classic-card-games.md) |
 | synergy | a bonus for matching fighters | [Auto-battler](../games/strategy/auto-battler.md) |
 | tableau | the main spread of cards on the table | [Solitaire](../games/cards-and-tabletop/solitaire.md) |
+| tack | saddles, bridles and other riding kit | [Horse and riding game](../games/life-and-simulation/horse-and-riding-game.md) |
 | tactical pause | stop the action to give orders | [Real-time tactics](../games/strategy/real-time-tactics.md) |
 | takedown | wrecking a rival by ramming them | [Combat racing](../games/vehicles/combat-racing.md) |
 | tank and healer | one who soaks hits and one who restores health | [Party-based RPG](../games/role-playing/party-based-rpg.md) |
@@ -477,6 +529,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | thinky game | a game mainly about working things out | [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) |
 | tidying game | put things away and arrange a room | [Tidying and decorating game](../games/life-and-simulation/tidying-and-decorating-game.md) |
 | tilt | penalty for shaking the table too hard | [Pinball](../games/action/pinball.md) |
+| time loop game | the same day repeats and only what you know carries over | [First-person puzzle game](../games/puzzle-and-quick-games/first-person-puzzle-game.md) and [Detective / mystery](../games/story/detective-mystery.md) |
 | time-rewind platformer | you wind time back to solve rooms | [Puzzle platformer](../games/action/puzzle-platformer.md) |
 | toddler game | tap and see things react, for very young children | [Children's game](../games/learning-and-purpose/childrens-game.md) |
 | touch typing | typing without looking at the keys | [Spelling and typing](../games/puzzle-and-quick-games/spelling-and-typing.md) |
@@ -488,7 +541,9 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Train tycoon | build a railway business | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) |
 | training sim | a practice world for a real task | [Training and serious games](../games/learning-and-purpose/training-and-serious-games.md) |
 | trajectory | the curved path a shot takes | [Artillery game](../games/shooters/artillery-game.md) |
+| trials | riding over obstacles without falling, not a court case or a free trial | [Stunt and balance driving](../games/vehicles/stunt-and-balance-driving.md) |
 | trick game | score points by doing stunts | [Skateboarding and extreme sports](../games/sport-and-fitness/skateboarding-and-extreme-sports.md) |
+| trick-taking game | each plays one card and the best card wins that pile | [Classic card games](../games/cards-and-tabletop/classic-card-games.md) |
 | troll game | trick traps meant to catch you out | [Rage game](../games/action/rage-game.md) |
 | tsumo | winning on a tile you drew yourself | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
 | TTS | short for Tabletop Simulator | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) |
@@ -501,6 +556,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | type 'em up | shooting by typing words | [Spelling and typing](../games/puzzle-and-quick-games/spelling-and-typing.md) |
 | UGC | things players make themselves | [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |
 | ult, ultimate | big power that charges up | [Hero shooter](../games/shooters/hero-shooter.md) |
+| unfiction | a fan word for these real-world story puzzles | [Alternate reality game](../games/special-technology/alternate-reality-game.md) |
 | versus fighter | one-on-one fighting game | [2D fighter](../games/action/2d-fighter.md) |
 | vet game | being an animal doctor | [Medical sim](../games/life-and-simulation/medical-sim.md) |
 | view cone, vision cone | the wedge a guard can see | [Stealth](../games/action/stealth.md) |
@@ -513,7 +569,9 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | wave shooter | stand still and shoot groups that keep coming | [Virtual reality](../games/special-technology/virtual-reality.md) |
 | wearable game | a game for something you wear, such as a watch | [Smartwatch or tiny-screen game](../games/special-technology/smartwatch-or-tiny-screen-game.md) |
 | WeGo | both sides give orders, then they happen together | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
+| whack-a-mole, Simon says game | tap quickly, or repeat a pattern | [Memory and reaction game](../games/puzzle-and-quick-games/memory-and-reaction-game.md) |
 | whale | someone who spends very large sums | [Alliance strategy](../games/strategy/alliance-strategy.md) |
+| wheelie | riding on the back wheel only | [Stunt and balance driving](../games/vehicles/stunt-and-balance-driving.md) |
 | whodunit | a story where you work out who did it | [Detective / mystery](../games/story/detective-mystery.md) |
 | wholesome game | gentle, kind game | [Cosy game](../games/life-and-simulation/cosy-game.md) |
 | wide or tall | many small towns or a few big ones | [4X](../games/strategy/4x.md) |

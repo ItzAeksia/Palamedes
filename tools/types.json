@@ -766,5 +766,65 @@
 {
 "title": "Singing / karaoke game",
 "page": "games/music-and-creative/singing-karaoke-game.md"
+},
+{
+"title": "Co-op horde shooter",
+"page": "games/shooters/co-op-horde-shooter.md"
+},
+{
+"title": "Monster hunting action",
+"page": "games/action/monster-hunting-action.md"
+},
+{
+"title": "Two-player co-op adventure",
+"page": "games/action/two-player-co-op-adventure.md"
+},
+{
+"title": "Horse and riding game",
+"page": "games/life-and-simulation/horse-and-riding-game.md"
+},
+{
+"title": "Rolling ball game",
+"page": "games/action/rolling-ball-game.md"
+},
+{
+"title": "Crowd-guiding puzzle",
+"page": "games/puzzle-and-quick-games/crowd-guiding-puzzle.md"
+},
+{
+"title": "Peg and ball-drop game",
+"page": "games/puzzle-and-quick-games/peg-and-ball-drop-game.md"
+},
+{
+"title": "Combining and discovery game",
+"page": "games/puzzle-and-quick-games/combining-and-discovery-game.md"
+},
+{
+"title": "Fidget and antistress toy",
+"page": "games/puzzle-and-quick-games/fidget-and-antistress-toy.md"
+},
+{
+"title": "Alternate reality game",
+"page": "games/special-technology/alternate-reality-game.md"
+},
+{
+"title": "Anomaly-spotting game",
+"page": "games/horror/anomaly-spotting-game.md"
+},
+{
+"title": "Digging and mining game",
+"page": "games/survival-and-sandbox/digging-and-mining-game.md"
+},
+{
+"title": "Stunt and balance driving",
+"page": "games/vehicles/stunt-and-balance-driving.md"
+},
+{
+"title": "Classic card games",
+"page": "games/cards-and-tabletop/classic-card-games.md"
+},
+{
+"title": "Memory and reaction game",
+"page": "games/puzzle-and-quick-games/memory-and-reaction-game.md"
 }
 ]

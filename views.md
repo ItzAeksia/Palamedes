@@ -102,6 +102,12 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | "Open world" | You can go anywhere early on | What you do there |
 | "Text-based" | Words instead of pictures | [Text adventure](games/story/text-adventure.md), [Choose-your-own-adventure](games/story/choose-your-own-adventure.md), or [Text or chat-bot RPG](games/role-playing/text-or-chat-bot-rpg.md) |
 
+## When they only name a theme
+
+**Zombies, pirates, dinosaurs, robots, superheroes, police, space, school, vampires:** these say what the game is **about**, not what you do. Nearly any type can use them, so don't pick one from the theme alone.
+
+Ask: *"In your zombie game, do you mostly shoot them, hide from them, build a base against them, or survive with friends?"* Then use the answer. For zombies those are a [first-person shooter](games/shooters/first-person-shooter.md), [hide-and-escape horror](games/horror/hide-and-escape-horror.md), [base building](games/building-and-management/base-building.md) and a [co-op horde shooter](games/shooters/co-op-horde-shooter.md). Swap in words that suit their theme.
+
 ## Choosing a view for a new game
 
 | View | Good for | Harder part |

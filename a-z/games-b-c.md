@@ -14,6 +14,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Bayonetta | 3D, behind the character | [Hack and slash](../games/action/hack-and-slash.md) |
 | Beat Saber | VR, slashing blocks to music | [Virtual reality](../games/special-technology/virtual-reality.md) and [Rhythm game](../games/music-and-creative/rhythm-game.md) |
 | Berzerk | 2D maze, from above, shooting | [Maze game](../games/action/maze-game.md) |
+| Bike Race | 2D, from the side, motorbike | [Stunt and balance driving](../games/vehicles/stunt-and-balance-driving.md) |
 | BitLife | 2D text and buttons | [Life sim](../games/life-and-simulation/life-sim.md), choice-based |
 | Black & White | 3D, a hand over the land | [God game](../games/strategy/god-game.md) |
 | Black Mirror: Bandersnatch | filmed with real actors | [Interactive film](../games/story/interactive-film.md) |
@@ -21,18 +22,22 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Block Blast | flat 2D grid, coloured blocks | [Block-placing puzzle](../games/puzzle-and-quick-games/block-placing-puzzle.md) |
 | Bloodborne | 3D, behind the character | [Soulslike](../games/action/soulslike.md) |
 | Bloons TD | 2D, from above | [Tower defence](../games/strategy/tower-defence.md) |
+| Blox Fruits | blocky 3D islands | [Action RPG](../games/role-playing/action-rpg.md) and [MMO](../games/role-playing/mmo.md) |
 | Blue Archive | 3D anime squads | [Hero collector](../games/role-playing/hero-collector.md) |
 | Boggle | grid of letter dice | [Word game](../games/puzzle-and-quick-games/word-game.md) |
+| Bomberman | 2D grid from above | [Maze game](../games/action/maze-game.md) and [Party minigames](../games/social-and-party/party-minigames.md) |
 | BonziBuddy | a talking purple gorilla on the desktop | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
 | Bop It | a handheld toy that shouts commands to follow | [Audio-only game](../games/special-technology/audio-only-game.md) |
 | Borderlands | 3D cartoon-outlined, through the eyes | [Looter shooter](../games/shooters/looter-shooter.md) and [First-person shooter](../games/shooters/first-person-shooter.md) |
 | Boyfriend Dungeon | 3D fighting from above, 2D portraits | [Dating sim](../games/life-and-simulation/dating-sim.md) and [Action RPG](../games/role-playing/action-rpg.md) |
 | Braid | 2D painted, from the side | [Puzzle platformer](../games/action/puzzle-platformer.md) |
+| Brain Age (Brain Training) | quick sums and tests, by touch | [Memory and reaction game](../games/puzzle-and-quick-games/memory-and-reaction-game.md) and [Educational game](../games/learning-and-purpose/educational-game.md) |
 | Brawl Stars | 3D cartoon, from above | [Top-down / twin-stick shooter](../games/shooters/top-down-twin-stick-shooter.md), online teams |
 | Brawlhalla | 2D, from the side | [Platform fighter](../games/action/platform-fighter.md) |
 | Breakout | 2D, single screen | [Brick breaker](../games/action/brick-breaker.md) |
 | Brogue | coloured letters, from above | [Traditional roguelike](../games/role-playing/traditional-roguelike.md) |
 | Broken Sword | 2D cartoon, from the side | [Point-and-click adventure](../games/story/point-and-click-adventure.md) |
+| Brookhaven RP | blocky 3D town | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
 | Burnout | fast 3D with crashes, from behind | [Arcade racing](../games/vehicles/arcade-racing.md) |
 | Call of Duty | Realistic 3D, through the eyes | [First-person shooter](../games/shooters/first-person-shooter.md) |
 | Call of Duty: Warzone | 3D realistic, through the eyes | [Battle royale](../games/shooters/battle-royale.md) and [First-person shooter](../games/shooters/first-person-shooter.md) |
@@ -40,6 +45,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Catan | hexagon map from above | [Board game](../games/cards-and-tabletop/board-game.md) |
 | Caves of Qud | 2D tiles, from above | [Traditional roguelike](../games/role-playing/traditional-roguelike.md) |
 | Celeste | 2D pixel art, from the side | [2D platformer](../games/action/2d-platformer.md), precise and hard |
+| Chained Together | 3D, players tied together, climbing | [Rage game](../games/action/rage-game.md) and [Co-op chaos game](../games/social-and-party/co-op-chaos-game.md) |
 | Chess | flat or 3D board from above | [Board game](../games/cards-and-tabletop/board-game.md) |
 | Chex Quest | 3D first-person, cereal promotion | [Brand / promotional game](../games/learning-and-purpose/brand-promotional-game.md) and [Retro shooter](../games/shooters/retro-shooter.md) |
 | Chicory: A Colorful Tale | 2D, from above, black and white until you paint it | [Drawing and art game](../games/music-and-creative/drawing-and-art-game.md) and [Action-adventure](../games/action/action-adventure.md) |
@@ -65,5 +71,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Cuphead | 2D cartoon, from the side | [Run and gun](../games/shooters/run-and-gun.md) and [Boss rush](../games/action/boss-rush.md) |
 | Cut the Rope | 2D cartoon, from the side | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | The Battle for Wesnoth | 2D hex map from above | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
+| The Beast | websites, emails and phone messages | [Alternate reality game](../games/special-technology/alternate-reality-game.md) |
 | The Binding of Isaac | 2D, from above | [Action roguelite](../games/role-playing/action-roguelite.md) |
+| The Cabin Factory | 3D haunted cabins, through the eyes | [Anomaly-spotting game](../games/horror/anomaly-spotting-game.md) |
 | The Case of the Golden Idol | 2D painted still scenes | [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) and [Detective / mystery](../games/story/detective-mystery.md) |

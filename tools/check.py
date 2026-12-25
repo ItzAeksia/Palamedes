@@ -85,7 +85,7 @@ def main():
             (title, where, label(text, LABELS[0]), label(text, LABELS[1]), label(text, LABELS[2])))
 
     total = sum(len(g) for g in groups.values())
-    out = ["# Index", "", f"{total} of {len(types)} game types are ready. Find the closest match, then open only that page.", "",
+    out = ["# Index", "", f"{total} types of game. Find the closest match, then open only that page.", "",
            "If they named a game, look it up in [known-games.md](known-games.md). If they described how it looks, "
            "such as \"a side-scroller\", use [views.md](views.md).", ""]
     for group, pages in groups.items():
@@ -116,7 +116,7 @@ def main():
         split_by_letter("names.md", "names", "Less common names", "| If they say | They mean | Page |")
     readme = ROOT / "README.md"
     if "--no-index" not in sys.argv:
-        readme.write_text(re.sub(r"\d+ of \d+ game types", f"{total} of {len(types)} game types",
+        readme.write_text(re.sub(r"\d+ types of game", f"{total} types of game",
                                  readme.read_text(encoding="utf-8")), encoding="utf-8")
 
     for md in ROOT.rglob("*.md"):

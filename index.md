@@ -1,6 +1,6 @@
 # Index
 
-192 of 192 game types are ready. Find the closest match, then open only that page.
+207 types of game. Find the closest match, then open only that page.
 
 If they named a game, look it up in [known-games.md](known-games.md). If they described how it looks, such as "a side-scroller", use [views.md](views.md).
 
@@ -23,14 +23,17 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 - [Immersive sim](games/action/immersive-sim.md): immersive simulation, imsim, immsim, "451 game"
 - [Maze game](games/action/maze-game.md): maze chase game, maze video game, labyrinth game, Pac-Man-like, dot-eating game (Japan), maze shooter
 - [Metroidvania](games/action/metroidvania.md): search action, exploration platformer, platform adventure, Metroid-like, Castleroid, Castletroid, exploraction
+- [Monster hunting action](games/action/monster-hunting-action.md): hunting action game, hunting game, hunting action RPG, monster hunting game, Monster Hunter-like
 - [Open-world action](games/action/open-world-action.md): open world game, GTA clone, GTA-like, free-roam game, crime sandbox, sandbox action game, open-world action-adventure
 - [Pinball](games/action/pinball.md): video pinball, digital pinball, virtual pinball, pinball simulator, flipper (the usual name in many languages)
 - [Platform fighter](games/action/platform-fighter.md): platform fighting game, Smash-like, Smash clone
 - [Precision platformer](games/action/precision-platformer.md): precision platform game, hardcore platformer, masocore platformer, rage platformer, kaizo (very hard fan-made style), platform hell
 - [Puzzle platformer](games/action/puzzle-platformer.md): puzzle platform game, platform puzzle game, puzzle-platform game
 - [Rage game](games/action/rage-game.md): Foddian game, rage climbing game, frustration game, rage-bait game, troll game (the trick-trap kind), masocore game
+- [Rolling ball game](games/action/rolling-ball-game.md): marble game, ball rolling game, marble roller, marble platformer, marble maze, tilt maze, labyrinth game, roll-up game, Katamari-like
 - [Soulslike](games/action/soulslike.md): Souls-like, Souls like, Dark Souls-like, Soulsborne-like, soulslike RPG, soulslite (a gentler one)
 - [Stealth](games/action/stealth.md): stealth game, stealth action, sneaking game, sneak-'em-up, espionage game, infiltration game
+- [Two-player co-op adventure](games/action/two-player-co-op-adventure.md): co-op adventure, co-op story game, co-op action-adventure, two-player story game, couch co-op adventure, split-screen adventure, co-op only game
 
 ## Building and management
 
@@ -49,6 +52,7 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 - [Board game](games/cards-and-tabletop/board-game.md): digital board game, tabletop game, online board game, board game adaptation, strategy board game, abstract strategy game, eurogame, race game
 - [Card battler](games/cards-and-tabletop/card-battler.md): card battle game, card battling game, card strategy game, lane battler, lane card game, deck battler, card fighting game
 - [Casino-style games](games/cards-and-tabletop/casino-style-games.md): social casino games, pretend-chip games, play-money casino games, free casino games, play-money poker, simulated gambling games, free slots
+- [Classic card games](games/cards-and-tabletop/classic-card-games.md): card games, traditional card games, playing card games, card table games
 - [Dice game](games/cards-and-tabletop/dice-game.md): dice-rolling game, dice roller game, push-your-luck game, roll-and-write, roll and keep, dice poker, collectible dice game, Yacht or Yatzy style game
 - [Mahjong](games/cards-and-tabletop/mahjong.md): mah-jong, mah-jongg, mah jongg, riichi mahjong, Japanese mahjong, Hong Kong mahjong, American mahjong, mahjong solitaire, Shanghai, Taipei
 - [Party board game](games/cards-and-tabletop/party-board-game.md): board game with minigames, party game, virtual board game party, Mario Party-style game, Mario Party-like, party board
@@ -59,6 +63,7 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 
 ## Horror
 
+- [Anomaly-spotting game](games/horror/anomaly-spotting-game.md): anomaly game, anomaly hunting game, Exit 8-like, 8-like, spot-the-difference horror, spot the difference, find the differences
 - [Co-op ghost or monster hunt](games/horror/co-op-ghost-or-monster-hunt.md): co-op horror, ghost hunting game, multiplayer horror, co-op investigation horror, co-op scavenging horror, proximity chat horror, friendslop (slang, sometimes rude)
 - [Hide-and-escape horror](games/horror/hide-and-escape-horror.md): run-and-hide horror, hide-and-seek horror, defenceless horror, stealth horror, chase horror, escape horror
 - [One hunter against many](games/horror/one-hunter-against-many.md): asymmetrical horror, asymmetric multiplayer, 1v4, 4v1, killer versus survivors, asym, one against many
@@ -84,6 +89,7 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 - [Dress-up / fashion game](games/life-and-simulation/dress-up-fashion-game.md): dress-up game, fashion game, dress up, styling game, makeover game, avatar maker, doll maker, paper doll game, dollmaker
 - [Farming sim](games/life-and-simulation/farming-sim.md): farm game, farm life game, cosy farming game
 - [Hobby sim](games/life-and-simulation/hobby-sim.md): hobby simulator, pastime sim, hobby game, craft sim, making sim, tinkering game, collection and display game
+- [Horse and riding game](games/life-and-simulation/horse-and-riding-game.md): horse game, horse riding game, equestrian game, horse sim, pony game, horse care game, horse breeding game, horse racing game
 - [Job simulator](games/life-and-simulation/job-simulator.md): job sim, work sim, work simulator, working game, career game, chore game, occupation sim
 - [Life sim](games/life-and-simulation/life-sim.md): life simulator, life simulation game, social sim, people sim, virtual life game, virtual dollhouse, Sims-like
 - [Medical sim](games/life-and-simulation/medical-sim.md): medical simulator, medical game, doctor game, surgery simulator, hospital sim, operation game, surgery game, hospital management game
@@ -107,8 +113,11 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 - [Block-placing puzzle](games/puzzle-and-quick-games/block-placing-puzzle.md): block puzzle, block fitting puzzle, grid block puzzle, wood block puzzle, 1010-style puzzle
 - [Block-pushing puzzle](games/puzzle-and-quick-games/block-pushing-puzzle.md): Sokoban, Sokoban-like, box-pushing puzzle, crate-pushing puzzle, push puzzle, warehouse puzzle
 - [Bubble shooter](games/puzzle-and-quick-games/bubble-shooter.md): bubble popper, bubble pop game, Puzzle Bobble style game, Bust-a-Move style game
+- [Combining and discovery game](games/puzzle-and-quick-games/combining-and-discovery-game.md): alchemy game, element combining game, crafting puzzle, mix-and-discover game, Little Alchemy-like, discovery game, god alchemy game
+- [Crowd-guiding puzzle](games/puzzle-and-quick-games/crowd-guiding-puzzle.md): Lemmings-like, Pikmin-like, save-them-all puzzle, crowd control puzzle, crowd puzzle, indirect control puzzle, swarm puzzle
 - [Escape room](games/puzzle-and-quick-games/escape-room.md): escape game, room escape, escape the room, escape room video game, digital escape room
 - [Falling blocks](games/puzzle-and-quick-games/falling-blocks.md): falling block puzzle, Tetris-like, Tetris clone, block stacker, stacking puzzle, falling-piece puzzle, drop puzzle
+- [Fidget and antistress toy](games/puzzle-and-quick-games/fidget-and-antistress-toy.md): fidget game, fidget toy app, antistress game, pop-it game, satisfying game, sensory toy, relaxing toy app, digital toy
 - [First-person puzzle game](games/puzzle-and-quick-games/first-person-puzzle-game.md): first-person puzzler, Portal-like, Myst-like, puzzle adventure, test chamber game, 3D puzzle game
 - [Hidden object](games/puzzle-and-quick-games/hidden-object.md): hidden object game, HOG, hidden object puzzle adventure, HOPA, hidden picture game, seek and find
 - [Hyper-casual](games/puzzle-and-quick-games/hyper-casual.md): hypercasual game, one-tap game, one-button game, one-thumb game, instant game, snackable game, time-killer
@@ -117,7 +126,9 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 - [Jigsaw, sudoku and nonogram](games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md): jigsaw puzzle, sudoku, nonogram, Picross, griddlers, hanjie, paint by numbers, picture cross, number puzzle, number place
 - [Logic puzzle](games/puzzle-and-quick-games/logic-puzzle.md): logic game, deduction puzzle, deduction game, brain teaser, logic grid puzzle, pencil puzzle, thinky game, brain game
 - [Match-3 and tile matching](games/puzzle-and-quick-games/match-3-and-tile-matching.md): match-three, match 3, tile-matching puzzle, swap puzzle, gem matching game, tap-to-blast or collapse game, triple tile game
+- [Memory and reaction game](games/puzzle-and-quick-games/memory-and-reaction-game.md): memory game, matching pairs, pairs, memory match, Concentration, Pelmanism, Pexeso, reaction game, reflex game, repeat-the-pattern game, brain training game
 - [Merge game](games/puzzle-and-quick-games/merge-game.md): merge puzzle, merging game, merger game, merge-2, merge-3, fusion game, combine game, 2048-like, watermelon game
+- [Peg and ball-drop game](games/puzzle-and-quick-games/peg-and-ball-drop-game.md): peg game, Peggle-like, ball drop game, pachinko-style game, Plinko-style game, peg shooter, pachinko roguelike
 - [Physics puzzle](games/puzzle-and-quick-games/physics-puzzle.md): physics-based puzzle game, physics game, gravity puzzle, bridge-building puzzle, rope-cutting puzzle, demolition puzzle, draw-to-solve game
 - [Programming game](games/puzzle-and-quick-games/programming-game.md): coding game, programming puzzle game, Zachlike, automation puzzle, learn to code game, code battle game, bot programming game
 - [Sorting puzzle](games/puzzle-and-quick-games/sorting-puzzle.md): sort puzzle, colour sort, water sort, ball sort, liquid sort, tube sorting game
@@ -150,6 +161,7 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 - [Artillery game](games/shooters/artillery-game.md): artillery shooter, turn-based artillery, tank duel, tank game, Worms-like, angle and power game
 - [Battle royale](games/shooters/battle-royale.md): BR, last man standing shooter, last one standing game, survival shooter, chicken dinner game (slang)
 - [Bullet hell](games/shooters/bullet-hell.md): danmaku (Japanese for "bullet curtain"), manic shooter, curtain fire shooter, barrage shooter
+- [Co-op horde shooter](games/shooters/co-op-horde-shooter.md): horde shooter, wave survival game, horde mode game, wave shooter, PvE co-op shooter, zombie co-op shooter, Left 4 Dead-like
 - [Extraction shooter](games/shooters/extraction-shooter.md): extraction looter shooter, extraction game, loot and extract game, PvPvE shooter, Tarkov-like
 - [First-person shooter](games/shooters/first-person-shooter.md): FPS, first-person shooting game, FPS game, first-person action game, FPP shooter, gun game, Doom clone (old term)
 - [Hero shooter](games/shooters/hero-shooter.md): hero-based shooter, class-based shooter, character-based shooter, team hero shooter
@@ -176,6 +188,7 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 
 ## Special technology
 
+- [Alternate reality game](games/special-technology/alternate-reality-game.md): ARG, alternative reality game, unfiction, transmedia game, internet mystery game
 - [Audio-only game](games/special-technology/audio-only-game.md): audio game, audiogame, sound-only game, audio-based game, games for the blind, blind-accessible game
 - [Augmented reality](games/special-technology/augmented-reality.md): AR game, AR, mixed reality game, camera game, passthrough game (headsets that show the room through cameras)
 - [Games played inside chat apps](games/special-technology/games-played-inside-chat-apps.md): chat game, chat app game, messaging app game, bot game, in-chat game, Discord game, Telegram game, iMessage game
@@ -229,6 +242,7 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 
 - [Block / voxel sandbox](games/survival-and-sandbox/block-voxel-sandbox.md): voxel sandbox, block building game, Minecraft-like, Minecraft clone, mining and building game, voxel game, 2D block sandbox
 - [Creative / building sandbox](games/survival-and-sandbox/creative-building-sandbox.md): building game, creative sandbox, creative building game, sandbox builder, creative mode game, cosy building game, building toy, software toy
+- [Digging and mining game](games/survival-and-sandbox/digging-and-mining-game.md): mining game, digging game, dig and upgrade game, drilling game, mining platformer
 - [Open-world survival](games/survival-and-sandbox/open-world-survival.md): open-world survival game, wilderness survival game, survival sim, hardcore survival, survival sandbox, DayZ-like
 - [Survival crafting](games/survival-and-sandbox/survival-crafting.md): survival craft, open world survival craft, crafting survival game, survival sandbox, survival game, base-building survival
 - [User-made games platform](games/survival-and-sandbox/user-made-games-platform.md): UGC platform (user-generated content, meaning things players make), game creation platform, creator platform, game-making game, Roblox-like, level maker game, metaverse platform
@@ -244,5 +258,6 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 - [Sim racing](games/vehicles/sim-racing.md): racing sim, racing simulator, simulation racing, sim racer, motorsport sim, rally sim (the off-road, timed kind), realistic car racing
 - [Space sim](games/vehicles/space-sim.md): space simulator, space simulation, space flight sim, space flight simulator, spaceflight game, rocket building game, rocket game, space program game, astronaut sim, orbital flight sim
 - [Space trading and combat](games/vehicles/space-trading-and-combat.md): space trading game, space trader, space combat sim, space trading and combat sim, open-world space game, space sandbox, Elite-like (or Elite clone), starfighter game
+- [Stunt and balance driving](games/vehicles/stunt-and-balance-driving.md): physics driving game, hill climb game, trials game, bike stunt game, stunt racing game, trials-like
 - [Train sim](games/vehicles/train-sim.md): train simulator, train driving game, railway simulator, rail sim, train game, loco sim (short for locomotive, the engine), cab ride game, subway or metro driving sim, tram sim
 - [Truck and driving sim](games/vehicles/truck-and-driving-sim.md): truck simulator, truck sim, trucking game, lorry driving game, driving simulator, driving sim, bus simulator, delivery driving game, off-road driving sim, mud trucking game, driving school game, taxi sim

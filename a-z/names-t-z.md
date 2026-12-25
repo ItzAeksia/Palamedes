@@ -4,12 +4,16 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 
 | If they say | They mean | Page |
 |---|---|---|
+| archery, target shooting | aim at a target for points | [Athletics and multi-sport](../games/sport-and-fitness/athletics-and-multi-sport.md) |
 | CCG, TCG | [Trading card game](../games/cards-and-tabletop/trading-card-game.md), also called a collectible card game | |
 | D&D, Dungeons & Dragons, TTRPG, tabletop RPG | People telling a story together with rules and dice. Ask: a shared table for friends, or a game where the computer runs the rules? | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) or [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
+| horde mode, wave survival, zombies mode | enemies come in waves and you hold out with friends | [Co-op horde shooter](../games/shooters/co-op-horde-shooter.md) |
 | marble shooter, Zuma-like | shoot coloured balls into a moving line to make matches | [Bubble shooter](../games/puzzle-and-quick-games/bubble-shooter.md) |
 | Musou, Warriors-like, 1 vs 1000 | One hero against huge crowds | [Crowd battler](../games/action/crowd-battler.md) |
+| noughts and crosses, tic-tac-toe, battleships, dominoes, connect four | simple games for two on a board or grid | [Board game](../games/cards-and-tabletop/board-game.md) |
 | SRPG, TRPG | Role-playing on a grid | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
 | tableau | the main spread of cards on the table | [Solitaire](../games/cards-and-tabletop/solitaire.md) |
+| tack | saddles, bridles and other riding kit | [Horse and riding game](../games/life-and-simulation/horse-and-riding-game.md) |
 | tactical pause | stop the action to give orders | [Real-time tactics](../games/strategy/real-time-tactics.md) |
 | takedown | wrecking a rival by ramming them | [Combat racing](../games/vehicles/combat-racing.md) |
 | tank and healer | one who soaks hits and one who restores health | [Party-based RPG](../games/role-playing/party-based-rpg.md) |
@@ -32,6 +36,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | thinky game | a game mainly about working things out | [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) |
 | tidying game | put things away and arrange a room | [Tidying and decorating game](../games/life-and-simulation/tidying-and-decorating-game.md) |
 | tilt | penalty for shaking the table too hard | [Pinball](../games/action/pinball.md) |
+| time loop game | the same day repeats and only what you know carries over | [First-person puzzle game](../games/puzzle-and-quick-games/first-person-puzzle-game.md) and [Detective / mystery](../games/story/detective-mystery.md) |
 | time-rewind platformer | you wind time back to solve rooms | [Puzzle platformer](../games/action/puzzle-platformer.md) |
 | toddler game | tap and see things react, for very young children | [Children's game](../games/learning-and-purpose/childrens-game.md) |
 | touch typing | typing without looking at the keys | [Spelling and typing](../games/puzzle-and-quick-games/spelling-and-typing.md) |
@@ -44,7 +49,9 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Train tycoon | build a railway business | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) |
 | training sim | a practice world for a real task | [Training and serious games](../games/learning-and-purpose/training-and-serious-games.md) |
 | trajectory | the curved path a shot takes | [Artillery game](../games/shooters/artillery-game.md) |
+| trials | riding over obstacles without falling, not a court case or a free trial | [Stunt and balance driving](../games/vehicles/stunt-and-balance-driving.md) |
 | trick game | score points by doing stunts | [Skateboarding and extreme sports](../games/sport-and-fitness/skateboarding-and-extreme-sports.md) |
+| trick-taking game | each plays one card and the best card wins that pile | [Classic card games](../games/cards-and-tabletop/classic-card-games.md) |
 | troll game | trick traps meant to catch you out | [Rage game](../games/action/rage-game.md) |
 | tsumo | winning on a tile you drew yourself | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
 | TTS | short for Tabletop Simulator | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) |
@@ -58,6 +65,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | UGC | things players make themselves | [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |
 | UI, HUD | Menus and screens, the information shown while playing | |
 | ult, ultimate | big power that charges up | [Hero shooter](../games/shooters/hero-shooter.md) |
+| unfiction | a fan word for these real-world story puzzles | [Alternate reality game](../games/special-technology/alternate-reality-game.md) |
 | versus fighter | one-on-one fighting game | [2D fighter](../games/action/2d-fighter.md) |
 | vet game | being an animal doctor | [Medical sim](../games/life-and-simulation/medical-sim.md) |
 | view cone, vision cone | the wedge a guard can see | [Stealth](../games/action/stealth.md) |
@@ -72,7 +80,9 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | wave shooter | stand still and shoot groups that keep coming | [Virtual reality](../games/special-technology/virtual-reality.md) |
 | wearable game | a game for something you wear, such as a watch | [Smartwatch or tiny-screen game](../games/special-technology/smartwatch-or-tiny-screen-game.md) |
 | WeGo | both sides give orders, then they happen together | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
+| whack-a-mole, Simon says game | tap quickly, or repeat a pattern | [Memory and reaction game](../games/puzzle-and-quick-games/memory-and-reaction-game.md) |
 | whale | someone who spends very large sums | [Alliance strategy](../games/strategy/alliance-strategy.md) |
+| wheelie | riding on the back wheel only | [Stunt and balance driving](../games/vehicles/stunt-and-balance-driving.md) |
 | whodunit | a story where you work out who did it | [Detective / mystery](../games/story/detective-mystery.md) |
 | wholesome game | gentle, kind game | [Cosy game](../games/life-and-simulation/cosy-game.md) |
 | wide or tall | many small towns or a few big ones | [4X](../games/strategy/4x.md) |

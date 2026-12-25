@@ -13,17 +13,22 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Panzer Dragoon | 3D, behind a dragon | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | Panzer General | hex map from above | [Wargame](../games/strategy/wargame.md) |
 | Papa Sangre | sound only, you walk through a dark world by ear | [Audio-only game](../games/special-technology/audio-only-game.md) |
+| Papers, Please | flat pixel art, one desk | [Job simulator](../games/life-and-simulation/job-simulator.md) and [Political / government sim](../games/strategy/political-government-sim.md) |
 | Passage | 2D pixel art strip, seen from the side and above | [Art game](../games/learning-and-purpose/art-game.md) |
 | Passpartout | paint pictures and sell them to customers | [Drawing and art game](../games/music-and-creative/drawing-and-art-game.md) |
 | Path of Exile | Dark 3D, from above | [Action RPG](../games/role-playing/action-rpg.md) |
 | PC Building Simulator | 3D, through your eyes at a workbench | [Hobby sim](../games/life-and-simulation/hobby-sim.md) |
+| Peggle | 2D, balls dropping onto pegs | [Peg and ball-drop game](../games/puzzle-and-quick-games/peg-and-ball-drop-game.md) |
+| Peglin | 2D pixel art, pegs and battles | [Peg and ball-drop game](../games/puzzle-and-quick-games/peg-and-ball-drop-game.md) and [Action roguelite](../games/role-playing/action-roguelite.md) |
 | People Playground | 2D, from the side, floppy figures | [Physics sandbox](../games/life-and-simulation/physics-sandbox.md) |
 | Picross | 2D grid with number clues | [Jigsaw, sudoku and nonogram](../games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md) |
+| Pikmin | 3D, from above and behind | [Crowd-guiding puzzle](../games/puzzle-and-quick-games/crowd-guiding-puzzle.md) and [Action-adventure](../games/action/action-adventure.md) |
 | Pikmin Bloom | a walking game on a real map | [Location-based game](../games/special-technology/location-based-game.md) and [Fitness game](../games/sport-and-fitness/fitness-game.md) |
 | Pillars of Eternity | painted scenery, from above at an angle | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | Pinball FX | 3D tables, from above at an angle | [Pinball](../games/action/pinball.md) |
 | Plague Inc. | flat world map | [Outbreak / ecosystem sim](../games/life-and-simulation/outbreak-ecosystem-sim.md) |
 | Planet Zoo | realistic 3D, free camera | [Theme park / zoo builder](../games/building-and-management/theme-park-zoo-builder.md) |
+| PlanetSide 2 | 3D, through the eyes, huge battles | [First-person shooter](../games/shooters/first-person-shooter.md) and [MMO](../games/role-playing/mmo.md) |
 | Plants vs. Zombies | 2D cartoon lanes | [Tower defence](../games/strategy/tower-defence.md) |
 | Pocket Tanks | 2D, from the side | [Artillery game](../games/shooters/artillery-game.md) |
 | Poker Night at the Inventory | 3D characters round a poker table | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |
@@ -38,10 +43,12 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Poppy Playtime | 3D, through your eyes, toy factory | [Hide-and-escape horror](../games/horror/hide-and-escape-horror.md) |
 | Populous | pixel art, from above at an angle | [God game](../games/strategy/god-game.md) |
 | Portal | 3D, through the eyes | [First-person puzzle game](../games/puzzle-and-quick-games/first-person-puzzle-game.md) |
+| Pou | 2D cartoon pet close up | [Virtual pet](../games/life-and-simulation/virtual-pet.md) |
 | Power Stone | 3D, from above at an angle | [3D fighter](../games/action/3d-fighter.md) |
 | PowerWash Simulator | 3D, through your eyes | [Job simulator](../games/life-and-simulation/job-simulator.md) |
 | Prince of Persia (1989) | 2D, from the side, lifelike movement | [Cinematic platformer](../games/action/cinematic-platformer.md) |
 | Princess Maker | 2D anime pictures and menus | [Raising sim](../games/life-and-simulation/raising-sim.md) |
+| Professor Layton | storybook pictures with puzzles | [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) and [Detective / mystery](../games/story/detective-mystery.md) |
 | Project Zomboid | tilted view from above | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |
 | PUBG: Battlegrounds | 3D realistic, behind or through the eyes | [Battle royale](../games/shooters/battle-royale.md) |
 | Pummel Party | 3D board with minigames | [Party board game](../games/cards-and-tabletop/party-board-game.md) |
@@ -55,6 +62,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | R.E.P.O. | 3D, through your eyes, carrying valuables past monsters | [Co-op ghost or monster hunt](../games/horror/co-op-ghost-or-monster-hunt.md) |
 | Raid: Shadow Legends | 3D fantasy heroes, turn-based | [Hero collector](../games/role-playing/hero-collector.md) |
 | Rainbow Six Siege | 3D realistic, through the eyes | [Tactical shooter](../games/shooters/tactical-shooter.md) and [Hero shooter](../games/shooters/hero-shooter.md) |
+| Rayman | 2D, from the side | [2D platformer](../games/action/2d-platformer.md) |
 | Ready or Not | 3D realistic, through the eyes | [Tactical shooter](../games/shooters/tactical-shooter.md) |
 | Red Dead Redemption 2 | 3D, behind the character | [Open-world action](../games/action/open-world-action.md) |
 | Reigns | flat cards, swipe left or right | [Political / government sim](../games/strategy/political-government-sim.md) |

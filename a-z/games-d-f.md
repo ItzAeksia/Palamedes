@@ -6,12 +6,14 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 |---|---|---|
 | Cook, Serve, Delicious! | 2D | [Cooking game](../games/life-and-simulation/cooking-game.md) |
 | Dance Dance Revolution | arrows on screen, stepped on a mat | [Dance game](../games/music-and-creative/dance-game.md) |
+| Danganronpa | anime pictures and trials | [Detective / mystery](../games/story/detective-mystery.md) and [Visual novel](../games/story/visual-novel.md) |
 | Dark Souls, Elden Ring | 3D, behind the character | [Soulslike](../games/action/soulslike.md) |
 | Darkest Dungeon | 2D, from the side | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) and [Turn-based RPG](../games/role-playing/turn-based-rpg.md) |
 | Date Everything! | 3D house, through your eyes, with 2D characters | [Dating sim](../games/life-and-simulation/dating-sim.md) |
 | DayZ | realistic 3D, through the eyes | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |
 | Dead by Daylight | 3D | [One hunter against many](../games/horror/one-hunter-against-many.md) |
 | Dead Cells | 2D pixel art, from the side | [Action roguelite](../games/role-playing/action-roguelite.md) |
+| Deep Rock Galactic | 3D caves, through the eyes | [Co-op horde shooter](../games/shooters/co-op-horde-shooter.md) and [Digging and mining game](../games/survival-and-sandbox/digging-and-mining-game.md) |
 | Delicious | 2D cartoon cafe, one screen | [Time management](../games/building-and-management/time-management.md) |
 | Democracy | charts and policy icons | [Political / government sim](../games/strategy/political-government-sim.md) |
 | Densha de Go! | from the cab, scored stops | [Train sim](../games/vehicles/train-sim.md) |
@@ -32,8 +34,10 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Divinity: Original Sin | 3D, from above | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | DoDonPachi | 2D pixel art, from above | [Bullet hell](../games/shooters/bullet-hell.md) and [Shoot 'em up](../games/shooters/shoot-em-up.md) |
 | Doki Doki Literature Club | 2D anime | [Visual novel](../games/story/visual-novel.md) with horror |
+| Dome Keeper | 2D, from the side, under a glass dome | [Digging and mining game](../games/survival-and-sandbox/digging-and-mining-game.md) and [Base building](../games/building-and-management/base-building.md) |
 | Don Bradman Cricket | realistic 3D, behind the batter | [Cricket, rugby and volleyball](../games/sport-and-fitness/cricket-rugby-and-volleyball.md) |
 | Donkey Kong 64 | 3D cartoon, behind the character | [Collect-a-thon](../games/action/collect-a-thon.md) |
+| Doodle God | flat icons you mix | [Combining and discovery game](../games/puzzle-and-quick-games/combining-and-discovery-game.md) |
 | Doodle Jump | 2D, going upwards | [Vertical jumper](../games/puzzle-and-quick-games/vertical-jumper.md) |
 | Doom | 3D, through the eyes | [First-person shooter](../games/shooters/first-person-shooter.md), [Retro shooter](../games/shooters/retro-shooter.md) |
 | Dota 2 | 3D from above at an angle | [MOBA](../games/strategy/moba.md) |
@@ -76,7 +80,10 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Fallout Shelter | cartoon 3D, cut open and seen from the side | [Base building](../games/building-and-management/base-building.md) |
 | Fallout: New Vegas | 3D, through the eyes or behind | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
 | Farkle | dice on a table | [Dice game](../games/cards-and-tabletop/dice-game.md) |
+| Farming Simulator | realistic 3D, from behind or the driver's seat | [Truck and driving sim](../games/vehicles/truck-and-driving-sim.md) and [Farming sim](../games/life-and-simulation/farming-sim.md) |
+| FarmVille | cartoon farm, tilted view | [Farming sim](../games/life-and-simulation/farming-sim.md) |
 | Fez | 2D pixel art that turns in 3D | [Puzzle platformer](../games/action/puzzle-platformer.md) |
+| Fidget Toys 3D | 3D toys on a phone screen, close up | [Fidget and antistress toy](../games/puzzle-and-quick-games/fidget-and-antistress-toy.md) |
 | Fight Night | realistic 3D, from the side of the ring | [Boxing and wrestling](../games/sport-and-fitness/boxing-and-wrestling.md) |
 | Fighting Fantasy | books with choices and dice | [Choose-your-own-adventure](../games/story/choose-your-own-adventure.md) |
 | Final Fantasy | 2D or 3D anime | [Turn-based RPG](../games/role-playing/turn-based-rpg.md) in the older ones, [Action RPG](../games/role-playing/action-rpg.md) in newer ones |
@@ -94,6 +101,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Fortnite Creative | 3D, behind the character, player-made islands | [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |
 | Fortune Street | cartoon board with property buying | [Party board game](../games/cards-and-tabletop/party-board-game.md) and [Board game](../games/cards-and-tabletop/board-game.md) |
 | Forza Horizon | realistic-looking 3D open map | [Arcade racing](../games/vehicles/arcade-racing.md) and [Open-world action](../games/action/open-world-action.md) |
+| Free Fire | 3D, behind the character | [Battle royale](../games/shooters/battle-royale.md) |
 | FreeCell | 2D cards, all face up | [Solitaire](../games/cards-and-tabletop/solitaire.md) |
 | Freelancer | 3D, behind the ship | [Space trading and combat](../games/vehicles/space-trading-and-combat.md) |
 | Friday Night Funkin' | 2D cartoon, arrows rising to match | [Rhythm game](../games/music-and-creative/rhythm-game.md) |
@@ -101,3 +109,4 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | From Dust | 3D, shaping land and water | [God game](../games/strategy/god-game.md) |
 | Frostpunk | dark 3D, ring-shaped city in snow | [City builder](../games/building-and-management/city-builder.md) |
 | Furi | 3D, from above at an angle | [Boss rush](../games/action/boss-rush.md) |
+| The Exit 8 | realistic 3D corridor, through the eyes | [Anomaly-spotting game](../games/horror/anomaly-spotting-game.md) |

@@ -22,6 +22,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | detective-like | a game built around working out what happened | [Detective / mystery](../games/story/detective-mystery.md) |
 | Dice builder | builds up dice instead of cards | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | dice placement | put rolled dice into slots for actions | [Dice game](../games/cards-and-tabletop/dice-game.md) |
+| dig and upgrade | dig, sell, buy better tools, dig deeper | [Digging and mining game](../games/survival-and-sandbox/digging-and-mining-game.md) |
 | digital therapeutic | software meant as treatment, often regulated | [Health and therapy game](../games/learning-and-purpose/health-and-therapy-game.md) |
 | digital toy | something to play with, with no winning | [Children's game](../games/learning-and-purpose/childrens-game.md) |
 | Docking | joining two spacecraft together | [Space sim](../games/vehicles/space-sim.md) |
@@ -32,17 +33,20 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | dot-eating game | Japanese name for eating dots in a maze | [Maze game](../games/action/maze-game.md) |
 | draw and guess | one draws, the others guess the word | [Drawing and art game](../games/music-and-creative/drawing-and-art-game.md) |
 | Drifting | sliding round a bend on purpose | [Arcade racing](../games/vehicles/arcade-racing.md) |
+| drill game | digging down and upgrading the drill | [Digging and mining game](../games/survival-and-sandbox/digging-and-mining-game.md) |
 | drop game | you parachute in and pick where to land | [Battle royale](../games/shooters/battle-royale.md) |
 | DTI | short name for Dress to Impress, a themed fashion show | [Dress-up / fashion game](../games/life-and-simulation/dress-up-fashion-game.md) |
 | dungeon (Zelda sense) | a self-contained puzzle area | [Action-adventure](../games/action/action-adventure.md) |
 | Economic sim | a game about markets, prices and profit | [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
 | edutainment | a game meant to teach and entertain | [Educational game](../games/learning-and-purpose/educational-game.md) |
 | eight-way aiming | shooting up, down, sideways and at slants | [Run and gun](../games/shooters/run-and-gun.md) |
+| element game | start with fire and water and make everything | [Combining and discovery game](../games/puzzle-and-quick-games/combining-and-discovery-game.md) |
 | Elite-like | a game in the style of Elite | [Space trading and combat](../games/vehicles/space-trading-and-combat.md) |
 | elixir | energy that refills and pays for cards | [Card battler](../games/cards-and-tabletop/card-battler.md) |
 | Emote | a character action such as waving | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
 | empathy game | a game mainly about understanding someone's life or feelings | [Walking simulator](../games/story/walking-simulator.md) |
 | Endless jumper | Bounce upwards for as long as you can | [Vertical jumper](../games/puzzle-and-quick-games/vertical-jumper.md) |
+| equestrian | to do with horse riding | [Horse and riding game](../games/life-and-simulation/horse-and-riding-game.md) |
 | escape the room | locked in and must solve your way out | [Escape room](../games/puzzle-and-quick-games/escape-room.md) |
 | eurogame | resource and building board game with little luck | [Board game](../games/cards-and-tabletop/board-game.md) |
 | euroshmup | European style, often with health bars and shops | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
@@ -79,5 +83,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Fushigi no Dungeon | Japanese name of the Mystery Dungeon series | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |
 | Futsal | indoor small-sided football | [Football](../games/sport-and-fitness/football.md) |
 | GM mode, franchise mode | run the team inside a sports game | [Sports manager](../games/sport-and-fitness/sports-manager.md) |
+| noughts and crosses, tic-tac-toe, battleships, dominoes, connect four | simple games for two on a board or grid | [Board game](../games/cards-and-tabletop/board-game.md) |
+| pairs, matching pairs, find the pair | turn cards over and remember where they were | [Memory and reaction game](../games/puzzle-and-quick-games/memory-and-reaction-game.md) |
 | squads, duos, solos | team sizes of about four, two or one | [Battle royale](../games/shooters/battle-royale.md) |
 | tank, healer, support, DPS | the usual team jobs in hero games | [Hero shooter](../games/shooters/hero-shooter.md) |

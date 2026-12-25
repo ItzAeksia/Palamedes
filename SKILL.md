@@ -9,7 +9,7 @@ Help someone make a game, even if they don't know the technical terms.
 
 1. Read [rules.md](rules.md) and follow it.
 2. **They name a game?** [known-games.md](known-games.md) links to a short list for each letter. Find it there, open the page it plays as, and ask which part they want to copy: how it looks, how it feels or what you do.
-3. **They describe how it looks**, such as "a side-scroller" or "top-down"? That isn't a type of game yet. Use [views.md](views.md) to work out which type they mean.
+3. **They describe how it looks**, such as "a side-scroller" or "top-down", or only name a theme, such as "a zombie game"? That isn't a type of game yet. Use [views.md](views.md) to work out which type they mean.
 4. **They say something vague**, such as "make it better" or "add pets"? Follow [make-it-better.md](make-it-better.md), which starts with seeing the game, then check the same sections on the page for their type of game.
 5. **They describe one problem**, such as "my jump feels floaty", "it's laggy" or "hits feel weak"? Look in [say-it.md](say-it.md).
 6. **Otherwise**, find the closest type in [index.md](index.md) and open only that page. For slang, sub-types or letters such as "SRPG", use the letter lists in [names.md](names.md). Open a second if the game is a mix. If the page is about a device or place, such as virtual reality, a watch or a chat app, ask what kind of game they want on it before anything else.
