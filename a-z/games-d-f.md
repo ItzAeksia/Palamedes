@@ -19,6 +19,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Desktop Goose | a 2D goose loose on your screen | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
 | Desperados III | 3D, from above, wild west | [Real-time tactics](../games/strategy/real-time-tactics.md) and [Stealth](../games/action/stealth.md) |
 | Destiny 2 | 3D, through the eyes | [Looter shooter](../games/shooters/looter-shooter.md) |
+| Deus Ex | 3D, through the eyes | [Immersive sim](../games/action/immersive-sim.md) |
 | Devil May Cry | 3D, behind the character | [Hack and slash](../games/action/hack-and-slash.md) |
 | Diablo | 3D, from above | [Action RPG](../games/role-playing/action-rpg.md) |
 | Dicey Dungeons | bright 2D cartoon, dice and cards | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
@@ -26,13 +27,14 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Diner Dash | 2D restaurant seen at an angle | [Time management](../games/building-and-management/time-management.md) |
 | Disco Elysium | painted 3D, from above at an angle | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | Disgaea | anime, grid, from above at an angle | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
+| Dishonored | 3D, through the eyes | [Immersive sim](../games/action/immersive-sim.md) and [Stealth](../games/action/stealth.md) |
 | Dispatch | animated cartoon scenes with choices | [Episodic story game](../games/story/episodic-story-game.md) |
 | Divinity: Original Sin | 3D, from above | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | DoDonPachi | 2D pixel art, from above | [Bullet hell](../games/shooters/bullet-hell.md) and [Shoot 'em up](../games/shooters/shoot-em-up.md) |
 | Doki Doki Literature Club | 2D anime | [Visual novel](../games/story/visual-novel.md) with horror |
 | Don Bradman Cricket | realistic 3D, behind the batter | [Cricket, rugby and volleyball](../games/sport-and-fitness/cricket-rugby-and-volleyball.md) |
 | Donkey Kong 64 | 3D cartoon, behind the character | [Collect-a-thon](../games/action/collect-a-thon.md) |
-| Doodle Jump | 2D, going upwards | Vertical jumper |
+| Doodle Jump | 2D, going upwards | [Vertical jumper](../games/puzzle-and-quick-games/vertical-jumper.md) |
 | Doom | 3D, through the eyes | [First-person shooter](../games/shooters/first-person-shooter.md), [Retro shooter](../games/shooters/retro-shooter.md) |
 | Dota 2 | 3D from above at an angle | [MOBA](../games/strategy/moba.md) |
 | Dota Auto Chess | 3D board from above | [Auto-battler](../games/strategy/auto-battler.md) |

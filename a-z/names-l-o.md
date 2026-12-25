@@ -10,6 +10,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Lane | a path between the two bases | [MOBA](../games/strategy/moba.md) |
 | lane battler | fights split into side-by-side strips | [Card battler](../games/cards-and-tabletop/card-battler.md) |
 | launcher | a hit that throws an enemy into the air | [Hack and slash](../games/action/hack-and-slash.md) |
+| LCD game | old handheld with fixed black shapes that light up | [Smartwatch or tiny-screen game](../games/special-technology/smartwatch-or-tiny-screen-game.md) |
 | level editor, level maker | a tool for building your own stages | [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |
 | level scaling | enemies growing as you do | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
 | light gun game | shooting by pointing a toy gun at the screen | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
@@ -28,6 +29,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | mana screw | losing because you drew no resources | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | manic shooter | old word for very bullet-heavy shooters | [Bullet hell](../games/shooters/bullet-hell.md) |
 | map painting | taking land so your colour spreads | [Grand strategy](../games/strategy/grand-strategy.md) |
+| marble shooter, Zuma-like | shoot coloured balls into a moving line to make matches | [Bubble shooter](../games/puzzle-and-quick-games/bubble-shooter.md) |
 | mascot horror | scary versions of cheerful cartoon or toy characters | [Hide-and-escape horror](../games/horror/hide-and-escape-horror.md) |
 | mascot platformer | jumping game led by a cartoon hero | [3D platformer](../games/action/3d-platformer.md) |
 | mascot racer | racing with cartoon characters | [Kart racing](../games/vehicles/kart-racing.md) |
@@ -44,9 +46,10 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | microgames | games only a few seconds long | [Party minigames](../games/social-and-party/party-minigames.md) |
 | Milsim | Very realistic military shooting | [Tactical shooter](../games/shooters/tactical-shooter.md) |
 | minigame collection | lots of tiny games in one | [Party minigames](../games/social-and-party/party-minigames.md) |
+| mixed reality | game things that sit in and react to your room | [Augmented reality](../games/special-technology/augmented-reality.md) |
 | MMA | mixed martial arts, punching and grappling | [Boxing and wrestling](../games/sport-and-fitness/boxing-and-wrestling.md) |
-| MMO, MMORPG | Huge online world | |
-| MOBA | Team battle game, usually five against five | |
+| MMO, MMORPG | [MMO](../games/role-playing/mmo.md), a huge online world | |
+| MOBA | [MOBA](../games/strategy/moba.md), a team battle game, usually five against five | |
 | model building game | putting together and painting little kits | [Hobby sim](../games/life-and-simulation/hobby-sim.md) |
 | Mon game, monster tamer | Catch and train creatures | [Creature collector](../games/role-playing/creature-collector.md) |
 | monster house | a room suddenly packed with monsters | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |
@@ -59,12 +62,14 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | MUSH | text world built for chat and role play | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
 | musou move | the charged special attack that wipes out nearby enemies | [Crowd battler](../games/action/crowd-battler.md) |
 | Musou, Warriors-like, 1 vs 1000 | One hero against huge crowds | [Crowd battler](../games/action/crowd-battler.md) |
-| Myst-like, puzzle adventure | explore a strange place and work out its machines | First-person puzzle game |
+| Myst-like, puzzle adventure | explore a strange place and work out its machines | [First-person puzzle game](../games/puzzle-and-quick-games/first-person-puzzle-game.md) |
 | netdecking | copying a strong deck from the internet | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
+| notgame | an interactive piece that skips goals and winning | [Art game](../games/learning-and-purpose/art-game.md) |
 | NPC | A character the computer controls | |
 | obby | obstacle course game, common on Roblox | [3D platformer](../games/action/3d-platformer.md) |
 | officer | a named, tougher enemy among ordinary soldiers | [Crowd battler](../games/action/crowd-battler.md) |
 | offline raiding | attacking someone's base while they are away | [Base building](../games/building-and-management/base-building.md) |
+| Olympic game | lots of sporting events for medals | [Athletics and multi-sport](../games/sport-and-fitness/athletics-and-multi-sport.md) |
 | on rails | moving along a path you can't leave | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | one-trick | a player who only ever picks one character | [Hero shooter](../games/shooters/hero-shooter.md) |
 | Open world survival craft, OWSC | Gather, build and survive in a big world | [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) |
@@ -72,5 +77,6 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Orbital mechanics | how gravity bends a path round a planet | [Space sim](../games/vehicles/space-sim.md) |
 | Otome game | Romance story aimed at women, usually with a female lead | [Visual novel](../games/story/visual-novel.md) or [Dating sim](../games/life-and-simulation/dating-sim.md) |
 | overwatch | a fighter waits and shoots whoever moves | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
+| screw puzzle, nuts and bolts sort | unscrew and group coloured screws | [Sorting puzzle](../games/puzzle-and-quick-games/sorting-puzzle.md) |
 | territory game, like Paper.io | draw loops to claim land while others try to cut you off | [Io-style browser game](../games/puzzle-and-quick-games/io-style-browser-game.md) |
 | XP, HP, MP | Experience, health, magic points | |

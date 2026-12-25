@@ -27,6 +27,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Silent Hill | Dark 3D | [Survival horror](../games/horror/survival-horror.md) |
 | Silent Hill 2 (remake) | 3D, from behind the character, foggy town | [Psychological horror](../games/horror/psychological-horror.md) and [Survival horror](../games/horror/survival-horror.md) |
 | SimCity | top or angled view of a city grid | [City builder](../games/building-and-management/city-builder.md) |
+| SingStar | music video with words and note bars | [Singing / karaoke game](../games/music-and-creative/singing-karaoke-game.md) |
 | Skullgirls | 2D, from the side | [2D fighter](../games/action/2d-fighter.md) |
 | Sky Force | 3D art, from above, scrolling upwards | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
 | Skyrim | 3D, through the eyes or behind | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
@@ -34,6 +35,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Slither.io | 2D, from above | [Io-style browser game](../games/puzzle-and-quick-games/io-style-browser-game.md) |
 | Smite | 3D from behind the character | [MOBA](../games/strategy/moba.md) |
 | Sneak King | 3D, sneak up and serve food | [Brand / promotional game](../games/learning-and-purpose/brand-promotional-game.md) |
+| Snood | 2D, coloured faces fired from the bottom | [Bubble shooter](../games/puzzle-and-quick-games/bubble-shooter.md) |
 | SnowRunner | 3D trucks in mud, from behind | [Truck and driving sim](../games/vehicles/truck-and-driving-sim.md) |
 | Sokoban | 2D grid, from above | [Block-pushing puzzle](../games/puzzle-and-quick-games/block-pushing-puzzle.md) |
 | SOMA | 3D, through your eyes, underwater base | [Psychological horror](../games/horror/psychological-horror.md) |

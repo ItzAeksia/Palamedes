@@ -4,17 +4,19 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 
 | Game | Looks like | Plays as |
 |---|---|---|
+| A Little to the Left | 2D flat pictures of household things | [Tidying and decorating game](../games/life-and-simulation/tidying-and-decorating-game.md) |
 | L.A. Noire | realistic 3D, from behind the character | [Detective / mystery](../games/story/detective-mystery.md) |
 | Late Shift | filmed with real actors | [Interactive film](../games/story/interactive-film.md) |
 | League of Legends | 3D, from above | [MOBA](../games/strategy/moba.md) |
 | Legend of Grimrock | 3D, through the eyes, square steps | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
 | Legend of the Red Dragon | text on a bulletin board | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
 | LEGO Worlds | 3D toy bricks, behind the character | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) |
+| Let's Sing | videos with words and note bars, party play | [Singing / karaoke game](../games/music-and-creative/singing-karaoke-game.md) |
 | Lethal Company, Phasmophobia | 3D, through the eyes | [Co-op ghost or monster hunt](../games/horror/co-op-ghost-or-monster-hunt.md) |
 | Liar's Dice | hidden dice under cups | [Dice game](../games/cards-and-tabletop/dice-game.md) |
 | Lies of P | 3D, behind the character | [Soulslike](../games/action/soulslike.md) |
 | Life is Strange | 3D, from behind the character, painted look | [Episodic story game](../games/story/episodic-story-game.md) |
-| Limbo | 2D black and white, from the side | [Puzzle platformer](../games/action/puzzle-platformer.md) and Cinematic platformer |
+| Limbo | 2D black and white, from the side | [Puzzle platformer](../games/action/puzzle-platformer.md) and [Cinematic platformer](../games/action/cinematic-platformer.md). Ask: more puzzles, or more slow, realistic movement? |
 | Love Nikki | 2D anime style, flat doll | [Dress-up / fashion game](../games/life-and-simulation/dress-up-fashion-game.md) |
 | Luck Be a Landlord | 2D slot machine screen | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | Ludo | 2D board from above | [Board game](../games/cards-and-tabletop/board-game.md) |
@@ -25,6 +27,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Mahjong Titans | 3D-looking tile pile from above | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
 | MapleStory | 2D, from the side, like a platformer | [Side-scrolling action RPG](../games/role-playing/side-scrolling-action-rpg.md). Also an [MMO](../games/role-playing/mmo.md), but only if they want it online |
 | Marbles on Stream | 3D marble races, viewers each get a marble | [Live-stream audience game](../games/social-and-party/live-stream-audience-game.md) |
+| Mario & Sonic at the Olympic Games | 3D cartoon, one event at a time | [Athletics and multi-sport](../games/sport-and-fitness/athletics-and-multi-sport.md) |
 | Mario + Rabbids Kingdom Battle | cartoon 3D, grid, from above | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
 | Mario Kart | 3D cartoon | [Kart racing](../games/vehicles/kart-racing.md) |
 | Mario Party | 3D cartoon board with minigames | [Party board game](../games/cards-and-tabletop/party-board-game.md) and [Party minigames](../games/social-and-party/party-minigames.md) |
@@ -55,6 +58,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Moving Out | 3D cartoon, from above, moving furniture | [Co-op chaos game](../games/social-and-party/co-op-chaos-game.md) |
 | Ms. Pac-Man | 2D maze, from above | [Maze game](../games/action/maze-game.md) |
 | MUD1 | text only, shared world | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
+| Mudae | picture cards of characters posted in a chat | [Games played inside chat apps](../games/special-technology/games-played-inside-chat-apps.md) and [Hero collector](../games/role-playing/hero-collector.md) |
 | MultiVersus | 3D art, played from the side | [Platform fighter](../games/action/platform-fighter.md) |
 | Murder by Numbers | picture grid puzzles with a detective story | [Jigsaw, sudoku and nonogram](../games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md) and [Detective / mystery](../games/story/detective-mystery.md) |
 | Mushihimesama | 2D, from above | [Bullet hell](../games/shooters/bullet-hell.md) |

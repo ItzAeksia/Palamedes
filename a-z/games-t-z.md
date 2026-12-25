@@ -25,13 +25,16 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | The Room | 3D puzzle box, close up | [Escape room](../games/puzzle-and-quick-games/escape-room.md) |
 | The Secret of Monkey Island | 2D cartoon, from the side | [Point-and-click adventure](../games/story/point-and-click-adventure.md) |
 | The Sims | 3D, from above | [Life sim](../games/life-and-simulation/life-sim.md) |
+| The Talos Principle | 3D ruins, through your eyes or behind | [First-person puzzle game](../games/puzzle-and-quick-games/first-person-puzzle-game.md) |
 | The Typing of the Dead | 3D horror shooter, through the eyes | [Spelling and typing](../games/puzzle-and-quick-games/spelling-and-typing.md) |
 | The Walking Dead (Telltale) | 3D drawn like a comic, told in episodes | [Episodic story game](../games/story/episodic-story-game.md) |
+| The Walking Dead: Our World | real map with zombies shown through the camera | [Augmented reality](../games/special-technology/augmented-reality.md) and [Location-based game](../games/special-technology/location-based-game.md) |
 | The Witcher 3 | 3D, behind the character | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
+| The Witness | 3D island, through your eyes, line puzzles | [First-person puzzle game](../games/puzzle-and-quick-games/first-person-puzzle-game.md) |
 | theHunter: Call of the Wild | realistic 3D, through your eyes | [Fishing and hunting](../games/sport-and-fitness/fishing-and-hunting.md) |
 | Theme Hospital | 2D, tilted view from above | [Medical sim](../games/life-and-simulation/medical-sim.md) and [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
 | They Are Billions | 2D-looking, from above at an angle | [Base building](../games/building-and-management/base-building.md) and [Real-time strategy](../games/strategy/real-time-strategy.md) |
-| Thief | 3D, through the eyes | [Stealth](../games/action/stealth.md) and Immersive sim |
+| Thief | 3D, through the eyes | [Stealth](../games/action/stealth.md) and [Immersive sim](../games/action/immersive-sim.md) |
 | Time Crisis | 3D, through the eyes, moves by itself | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | Tiny Glade | soft 3D, free camera, castles and cottages | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) |
 | TIS-100 | text code on a retro computer screen | [Programming game](../games/puzzle-and-quick-games/programming-game.md) |
@@ -45,8 +48,10 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Torneko's Great Adventure | 2D, from above | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |
 | Touhou Project | 2D anime, from above, scrolling upwards | [Bullet hell](../games/shooters/bullet-hell.md) |
 | Townscaper | soft 3D island town, click to build | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) and [City builder](../games/building-and-management/city-builder.md) |
+| Track & Field | 2D pixel art, from the side | [Athletics and multi-sport](../games/sport-and-fitness/athletics-and-multi-sport.md) |
 | Train Sim World | 3D, from the driver's cab | [Train sim](../games/vehicles/train-sim.md) |
 | Transport Fever 2 | 3D landscape from above | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) and [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
+| Travian | browser map with village menus | [Alliance strategy](../games/strategy/alliance-strategy.md) |
 | Triage Trainer | 3D, sort casualties after an incident | [Training and serious games](../games/learning-and-purpose/training-and-serious-games.md) and [Medical sim](../games/life-and-simulation/medical-sim.md) |
 | Triangle Strategy | pixel art in 3D scenery, at an angle | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
 | Triple Triad | 2D cards on a three by three grid | [Card battler](../games/cards-and-tabletop/card-battler.md) |
@@ -61,7 +66,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Umurangi Generation | 3D, through the eyes, with a camera | [Photography game](../games/music-and-creative/photography-game.md) |
 | Undertale | 2D pixel art, from above | [Turn-based RPG](../games/role-playing/turn-based-rpg.md) with bullet-dodging |
 | Unity of Command | 2D hex map from above | [Wargame](../games/strategy/wargame.md) |
-| Unpacking | pixel art rooms, tilted view | [Cosy game](../games/life-and-simulation/cosy-game.md) |
+| Unpacking | pixel art rooms, tilted view | [Tidying and decorating game](../games/life-and-simulation/tidying-and-decorating-game.md) and [Cosy game](../games/life-and-simulation/cosy-game.md) |
 | Unreal Tournament | 3D, through the eyes | [Arena shooter](../games/shooters/arena-shooter.md) |
 | Valheim | 3D, behind the character | [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) |
 | Valorant | 3D, through the eyes | [Tactical shooter](../games/shooters/tactical-shooter.md) and [Hero shooter](../games/shooters/hero-shooter.md) |
@@ -73,12 +78,15 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Warframe | 3D, behind the character | [Third-person shooter](../games/shooters/third-person-shooter.md) and [Looter shooter](../games/shooters/looter-shooter.md) |
 | Wargroove | 2D pixel art, grid from above | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
 | WarioWare | 2D, very quick odd games one after another | [Party minigames](../games/social-and-party/party-minigames.md) |
+| Water Sort Puzzle | 2D tubes of coloured water | [Sorting puzzle](../games/puzzle-and-quick-games/sorting-puzzle.md) |
 | Who Wants to Be a Millionaire? | one question at a time, climbing prizes | [Trivia and quiz](../games/puzzle-and-quick-games/trivia-and-quiz.md) |
 | Wii Fit | simple 3D, you stand on a balance board | [Fitness game](../games/sport-and-fitness/fitness-game.md) |
-| Wii Sports | simple 3D, one sport at a time | Athletics and multi-sport |
+| Wii Sports | simple 3D, one sport at a time | [Athletics and multi-sport](../games/sport-and-fitness/athletics-and-multi-sport.md) |
 | Wilmot Works It Out | 2D picture pieces, from above | [Jigsaw, sudoku and nonogram](../games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md) |
 | Wipeout | 3D futuristic craft, from behind | [Combat racing](../games/vehicles/combat-racing.md) |
+| Witch It | 3D cartoon, hiding as objects, behind or through eyes | [Prop hunt / hide and seek](../games/social-and-party/prop-hunt-hide-and-seek.md) |
 | Wizardry | maze through the eyes, team as one | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
+| Woodoku | 2D wooden blocks on a 9 by 9 grid | [Block-placing puzzle](../games/puzzle-and-quick-games/block-placing-puzzle.md) |
 | Wordle | 2D letters | [Word game](../games/puzzle-and-quick-games/word-game.md) |
 | Wordscapes | letter circle and crossword grid | [Word game](../games/puzzle-and-quick-games/word-game.md) |
 | World of Goo | 2D, from the side, build with goo balls | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
@@ -94,7 +102,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Yahtzee | dice and a score sheet | [Dice game](../games/cards-and-tabletop/dice-game.md) |
 | Yoku's Island Express | 2D, from the side | [Pinball](../games/action/pinball.md) and [Metroidvania](../games/action/metroidvania.md) |
 | Yu-Gi-Oh! | 2D cards with animated monsters | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
-| Zombies, Run! | a story you hear while running | [Fitness game](../games/sport-and-fitness/fitness-game.md) and Location-based game |
+| Zombies, Run! | a story you hear while running | [Fitness game](../games/sport-and-fitness/fitness-game.md) and [Location-based game](../games/special-technology/location-based-game.md) |
 | Zoo Tycoon | 2D or 3D, from above | [Theme park / zoo builder](../games/building-and-management/theme-park-zoo-builder.md) |
 | Zork | words only, typed commands | [Text adventure](../games/story/text-adventure.md) |
 | Zynga Poker | 2D card table seen from above | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |

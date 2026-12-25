@@ -5,23 +5,26 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Game | Looks like | Plays as |
 |---|---|---|
 | Baba Is You | simple 2D, from above, words as blocks | [Block-pushing puzzle](../games/puzzle-and-quick-games/block-pushing-puzzle.md) |
+| Baby Steps | 3D, behind the character, walking up a mountain | [Rage game](../games/action/rage-game.md) |
 | Backpack Battles | 2D bag of items | [Auto-battler](../games/strategy/auto-battler.md) |
 | Balatro | 2D cards | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | Baldur's Gate 3 | Detailed 3D, from above | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | Banished | 3D village from above | [City builder](../games/building-and-management/city-builder.md) |
 | Banjo-Kazooie | 3D cartoon, behind the character | [Collect-a-thon](../games/action/collect-a-thon.md) and [3D platformer](../games/action/3d-platformer.md) |
 | Bayonetta | 3D, behind the character | [Hack and slash](../games/action/hack-and-slash.md) |
+| Beat Saber | VR, slashing blocks to music | [Virtual reality](../games/special-technology/virtual-reality.md) and [Rhythm game](../games/music-and-creative/rhythm-game.md) |
 | Berzerk | 2D maze, from above, shooting | [Maze game](../games/action/maze-game.md) |
 | BitLife | 2D text and buttons | [Life sim](../games/life-and-simulation/life-sim.md), choice-based |
 | Black & White | 3D, a hand over the land | [God game](../games/strategy/god-game.md) |
 | Black Mirror: Bandersnatch | filmed with real actors | [Interactive film](../games/story/interactive-film.md) |
 | Blazing Chrome | 2D pixel art, from the side | [Run and gun](../games/shooters/run-and-gun.md) |
-| Block Blast | flat 2D grid, coloured blocks | Block-placing puzzle |
+| Block Blast | flat 2D grid, coloured blocks | [Block-placing puzzle](../games/puzzle-and-quick-games/block-placing-puzzle.md) |
 | Bloodborne | 3D, behind the character | [Soulslike](../games/action/soulslike.md) |
 | Bloons TD | 2D, from above | [Tower defence](../games/strategy/tower-defence.md) |
 | Blue Archive | 3D anime squads | [Hero collector](../games/role-playing/hero-collector.md) |
 | Boggle | grid of letter dice | [Word game](../games/puzzle-and-quick-games/word-game.md) |
 | BonziBuddy | a talking purple gorilla on the desktop | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
+| Bop It | a handheld toy that shouts commands to follow | [Audio-only game](../games/special-technology/audio-only-game.md) |
 | Borderlands | 3D cartoon-outlined, through the eyes | [Looter shooter](../games/shooters/looter-shooter.md) and [First-person shooter](../games/shooters/first-person-shooter.md) |
 | Boyfriend Dungeon | 3D fighting from above, 2D portraits | [Dating sim](../games/life-and-simulation/dating-sim.md) and [Action RPG](../games/role-playing/action-rpg.md) |
 | Braid | 2D painted, from the side | [Puzzle platformer](../games/action/puzzle-platformer.md) |

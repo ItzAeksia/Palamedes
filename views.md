@@ -12,7 +12,7 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 |---|---|
 | Jump through levels | [2D platformer](games/action/2d-platformer.md), or [Precision platformer](games/action/precision-platformer.md) if it's very hard |
 | Solve rooms by jumping | [Puzzle platformer](games/action/puzzle-platformer.md) |
-| Move slowly and realistically, with a story | Cinematic platformer |
+| Move slowly and realistically, with a story | [Cinematic platformer](games/action/cinematic-platformer.md) |
 | Explore one connected map and unlock new moves | [Metroidvania](games/action/metroidvania.md) |
 | Level up, with skills and gear | [Side-scrolling action RPG](games/role-playing/side-scrolling-action-rpg.md) |
 | Do that online with lots of people | [Side-scrolling action RPG](games/role-playing/side-scrolling-action-rpg.md) and [MMO](games/role-playing/mmo.md) |
@@ -26,6 +26,8 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | Take turns firing across the land | [Artillery game](games/shooters/artillery-game.md) |
 | Make random runs and start again when you die | [Action roguelite](games/role-playing/action-roguelite.md) |
 | Sneak past guards | [Stealth](games/action/stealth.md) |
+| Fail, fall and laugh on purpose | [Rage game](games/action/rage-game.md) |
+| Keep bouncing or climbing upwards | [Vertical jumper](games/puzzle-and-quick-games/vertical-jumper.md) |
 | Move to the beat | [Rhythm game](games/music-and-creative/rhythm-game.md) |
 
 ## Seen from above
@@ -44,6 +46,7 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | Place towers to stop enemies | [Tower defence](games/strategy/tower-defence.md) |
 | Command an army | [Real-time strategy](games/strategy/real-time-strategy.md) |
 | Run a town or business | [City builder](games/building-and-management/city-builder.md) or [Tycoon / business sim](games/building-and-management/tycoon-business-sim.md) |
+| Join an alliance and go to war over weeks | [Alliance strategy](games/strategy/alliance-strategy.md) |
 | Look after a group of people | [Colony sim](games/building-and-management/colony-sim.md) |
 
 ## Seen from above at an angle
@@ -56,6 +59,7 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | Talk, choose and explore a deep story | [Classic computer RPG](games/role-playing/classic-computer-rpg.md) |
 | Move a team on a grid | [Tactical RPG](games/role-playing/tactical-rpg.md) or [Turn-based tactics](games/strategy/turn-based-tactics.md) |
 | Build and manage | [City builder](games/building-and-management/city-builder.md), [Theme park / zoo builder](games/building-and-management/theme-park-zoo-builder.md) or [Tycoon / business sim](games/building-and-management/tycoon-business-sim.md) |
+| Tidy or decorate rooms | [Tidying and decorating game](games/life-and-simulation/tidying-and-decorating-game.md) |
 | Fight five against five | [MOBA](games/strategy/moba.md) |
 
 ## Through the character's eyes
@@ -68,7 +72,8 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | Walk, look and listen to a story | [Walking simulator](games/story/walking-simulator.md) |
 | Hide from something | [Hide-and-escape horror](games/horror/hide-and-escape-horror.md) |
 | Gather, build and survive | [Survival crafting](games/survival-and-sandbox/survival-crafting.md) |
-| Solve puzzles | [Physics puzzle](games/puzzle-and-quick-games/physics-puzzle.md) or [Escape room](games/puzzle-and-quick-games/escape-room.md) |
+| Get past problems your own way: sneak, talk, hack or fight | [Immersive sim](games/action/immersive-sim.md) |
+| Solve puzzles | [First-person puzzle game](games/puzzle-and-quick-games/first-person-puzzle-game.md) or [Escape room](games/puzzle-and-quick-games/escape-room.md) |
 | Do a job | [Job simulator](games/life-and-simulation/job-simulator.md) |
 
 ## From behind the character
@@ -81,6 +86,7 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | Explore, fight and solve puzzles | [Action-adventure](games/action/action-adventure.md) or [Open-world action](games/action/open-world-action.md) |
 | Fight hard enemies carefully | [Soulslike](games/action/soulslike.md) |
 | Jump around | [3D platformer](games/action/3d-platformer.md) |
+| Disguise yourself as an object and hide | [Prop hunt / hide and seek](games/social-and-party/prop-hunt-hide-and-seek.md) |
 | Drive | [Arcade racing](games/vehicles/arcade-racing.md), [Kart racing](games/vehicles/kart-racing.md) or [Sim racing](games/vehicles/sim-racing.md) |
 
 ## Other words that describe the look

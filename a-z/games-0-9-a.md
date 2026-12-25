@@ -5,12 +5,14 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Game | Looks like | Plays as |
 |---|---|---|
 | 1-2-Switch | face each other and use the controllers | [Party minigames](../games/social-and-party/party-minigames.md) |
+| 1010! | flat 2D grid, coloured blocks | [Block-placing puzzle](../games/puzzle-and-quick-games/block-placing-puzzle.md) |
 | 2048 | plain numbered squares you slide | [Merge game](../games/puzzle-and-quick-games/merge-game.md) |
 | 3D Monster Maze | 3D maze, through the eyes | [Maze game](../games/action/maze-game.md) and [Hide-and-escape horror](../games/horror/hide-and-escape-horror.md) |
 | 3D Pinball: Space Cadet | 3D table, from above at an angle | [Pinball](../games/action/pinball.md) |
 | 8 Ball Pool | 2D table from above | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
 | 80 Days | words and a map, picking options | [Choose-your-own-adventure](../games/story/choose-your-own-adventure.md) |
 | A Hat in Time | 3D, behind the character | [3D platformer](../games/action/3d-platformer.md) and [Collect-a-thon](../games/action/collect-a-thon.md) |
+| A Little to the Left | 2D flat pictures of household things | [Tidying and decorating game](../games/life-and-simulation/tidying-and-decorating-game.md) |
 | A Short Hike | chunky 3D, from above and behind | [Cosy game](../games/life-and-simulation/cosy-game.md) and [Collect-a-thon](../games/action/collect-a-thon.md) |
 | Ace Combat | 3D jets, from behind or the cockpit | [Combat flight](../games/vehicles/combat-flight.md) |
 | Advance Wars | 2D, grid from above | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
@@ -21,7 +23,9 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | America's Army | 3D, first-person, made by an army | [Training and serious games](../games/learning-and-purpose/training-and-serious-games.md) and [Tactical shooter](../games/shooters/tactical-shooter.md) |
 | Among Us | Simple 2D, from above | [Social deduction](../games/social-and-party/social-deduction.md) |
 | Angry Birds | 2D, from the side | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
+| Angry Birds AR | birds and towers placed on your real table | [Augmented reality](../games/special-technology/augmented-reality.md) and [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | Animal Crossing | Cute 3D, from above | [Life sim](../games/life-and-simulation/life-sim.md) |
+| Another World | 2D flat-shaded, from the side | [Cinematic platformer](../games/action/cinematic-platformer.md) |
 | Apex Legends | 3D, through the eyes | [Battle royale](../games/shooters/battle-royale.md) and [Hero shooter](../games/shooters/hero-shooter.md) |
 | ARC Raiders | 3D, behind the character | [Extraction shooter](../games/shooters/extraction-shooter.md) and [Third-person shooter](../games/shooters/third-person-shooter.md) |
 | Arkanoid | 2D, single screen | [Brick breaker](../games/action/brick-breaker.md) |

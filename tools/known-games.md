@@ -5,12 +5,14 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Game | Looks like | Plays as |
 |---|---|---|
 | 1-2-Switch | face each other and use the controllers | [Party minigames](../games/social-and-party/party-minigames.md) |
+| 1010! | flat 2D grid, coloured blocks | [Block-placing puzzle](../games/puzzle-and-quick-games/block-placing-puzzle.md) |
 | 2048 | plain numbered squares you slide | [Merge game](../games/puzzle-and-quick-games/merge-game.md) |
 | 3D Monster Maze | 3D maze, through the eyes | [Maze game](../games/action/maze-game.md) and [Hide-and-escape horror](../games/horror/hide-and-escape-horror.md) |
 | 3D Pinball: Space Cadet | 3D table, from above at an angle | [Pinball](../games/action/pinball.md) |
 | 8 Ball Pool | 2D table from above | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
 | 80 Days | words and a map, picking options | [Choose-your-own-adventure](../games/story/choose-your-own-adventure.md) |
 | A Hat in Time | 3D, behind the character | [3D platformer](../games/action/3d-platformer.md) and [Collect-a-thon](../games/action/collect-a-thon.md) |
+| A Little to the Left | 2D flat pictures of household things | [Tidying and decorating game](../games/life-and-simulation/tidying-and-decorating-game.md) |
 | A Short Hike | chunky 3D, from above and behind | [Cosy game](../games/life-and-simulation/cosy-game.md) and [Collect-a-thon](../games/action/collect-a-thon.md) |
 | Ace Combat | 3D jets, from behind or the cockpit | [Combat flight](../games/vehicles/combat-flight.md) |
 | Advance Wars | 2D, grid from above | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
@@ -21,7 +23,9 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | America's Army | 3D, first-person, made by an army | [Training and serious games](../games/learning-and-purpose/training-and-serious-games.md) and [Tactical shooter](../games/shooters/tactical-shooter.md) |
 | Among Us | Simple 2D, from above | [Social deduction](../games/social-and-party/social-deduction.md) |
 | Angry Birds | 2D, from the side | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
+| Angry Birds AR | birds and towers placed on your real table | [Augmented reality](../games/special-technology/augmented-reality.md) and [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | Animal Crossing | Cute 3D, from above | [Life sim](../games/life-and-simulation/life-sim.md) |
+| Another World | 2D flat-shaded, from the side | [Cinematic platformer](../games/action/cinematic-platformer.md) |
 | Apex Legends | 3D, through the eyes | [Battle royale](../games/shooters/battle-royale.md) and [Hero shooter](../games/shooters/hero-shooter.md) |
 | ARC Raiders | 3D, behind the character | [Extraction shooter](../games/shooters/extraction-shooter.md) and [Third-person shooter](../games/shooters/third-person-shooter.md) |
 | Arkanoid | 2D, single screen | [Brick breaker](../games/action/brick-breaker.md) |
@@ -30,23 +34,26 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Artifact | 3D board with three lanes | [Card battler](../games/cards-and-tabletop/card-battler.md) |
 | Assetto Corsa | realistic 3D, from the driver's seat | [Sim racing](../games/vehicles/sim-racing.md) |
 | Baba Is You | simple 2D, from above, words as blocks | [Block-pushing puzzle](../games/puzzle-and-quick-games/block-pushing-puzzle.md) |
+| Baby Steps | 3D, behind the character, walking up a mountain | [Rage game](../games/action/rage-game.md) |
 | Backpack Battles | 2D bag of items | [Auto-battler](../games/strategy/auto-battler.md) |
 | Balatro | 2D cards | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | Baldur's Gate 3 | Detailed 3D, from above | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | Banished | 3D village from above | [City builder](../games/building-and-management/city-builder.md) |
 | Banjo-Kazooie | 3D cartoon, behind the character | [Collect-a-thon](../games/action/collect-a-thon.md) and [3D platformer](../games/action/3d-platformer.md) |
 | Bayonetta | 3D, behind the character | [Hack and slash](../games/action/hack-and-slash.md) |
+| Beat Saber | VR, slashing blocks to music | [Virtual reality](../games/special-technology/virtual-reality.md) and [Rhythm game](../games/music-and-creative/rhythm-game.md) |
 | Berzerk | 2D maze, from above, shooting | [Maze game](../games/action/maze-game.md) |
 | BitLife | 2D text and buttons | [Life sim](../games/life-and-simulation/life-sim.md), choice-based |
 | Black & White | 3D, a hand over the land | [God game](../games/strategy/god-game.md) |
 | Black Mirror: Bandersnatch | filmed with real actors | [Interactive film](../games/story/interactive-film.md) |
 | Blazing Chrome | 2D pixel art, from the side | [Run and gun](../games/shooters/run-and-gun.md) |
-| Block Blast | flat 2D grid, coloured blocks | Block-placing puzzle |
+| Block Blast | flat 2D grid, coloured blocks | [Block-placing puzzle](../games/puzzle-and-quick-games/block-placing-puzzle.md) |
 | Bloodborne | 3D, behind the character | [Soulslike](../games/action/soulslike.md) |
 | Bloons TD | 2D, from above | [Tower defence](../games/strategy/tower-defence.md) |
 | Blue Archive | 3D anime squads | [Hero collector](../games/role-playing/hero-collector.md) |
 | Boggle | grid of letter dice | [Word game](../games/puzzle-and-quick-games/word-game.md) |
 | BonziBuddy | a talking purple gorilla on the desktop | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
+| Bop It | a handheld toy that shouts commands to follow | [Audio-only game](../games/special-technology/audio-only-game.md) |
 | Borderlands | 3D cartoon-outlined, through the eyes | [Looter shooter](../games/shooters/looter-shooter.md) and [First-person shooter](../games/shooters/first-person-shooter.md) |
 | Boyfriend Dungeon | 3D fighting from above, 2D portraits | [Dating sim](../games/life-and-simulation/dating-sim.md) and [Action RPG](../games/role-playing/action-rpg.md) |
 | Braid | 2D painted, from the side | [Puzzle platformer](../games/action/puzzle-platformer.md) |
@@ -100,6 +107,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Desktop Goose | a 2D goose loose on your screen | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
 | Desperados III | 3D, from above, wild west | [Real-time tactics](../games/strategy/real-time-tactics.md) and [Stealth](../games/action/stealth.md) |
 | Destiny 2 | 3D, through the eyes | [Looter shooter](../games/shooters/looter-shooter.md) |
+| Deus Ex | 3D, through the eyes | [Immersive sim](../games/action/immersive-sim.md) |
 | Devil May Cry | 3D, behind the character | [Hack and slash](../games/action/hack-and-slash.md) |
 | Diablo | 3D, from above | [Action RPG](../games/role-playing/action-rpg.md) |
 | Dicey Dungeons | bright 2D cartoon, dice and cards | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
@@ -107,13 +115,14 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Diner Dash | 2D restaurant seen at an angle | [Time management](../games/building-and-management/time-management.md) |
 | Disco Elysium | painted 3D, from above at an angle | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | Disgaea | anime, grid, from above at an angle | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
+| Dishonored | 3D, through the eyes | [Immersive sim](../games/action/immersive-sim.md) and [Stealth](../games/action/stealth.md) |
 | Dispatch | animated cartoon scenes with choices | [Episodic story game](../games/story/episodic-story-game.md) |
 | Divinity: Original Sin | 3D, from above | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | DoDonPachi | 2D pixel art, from above | [Bullet hell](../games/shooters/bullet-hell.md) and [Shoot 'em up](../games/shooters/shoot-em-up.md) |
 | Doki Doki Literature Club | 2D anime | [Visual novel](../games/story/visual-novel.md) with horror |
 | Don Bradman Cricket | realistic 3D, behind the batter | [Cricket, rugby and volleyball](../games/sport-and-fitness/cricket-rugby-and-volleyball.md) |
 | Donkey Kong 64 | 3D cartoon, behind the character | [Collect-a-thon](../games/action/collect-a-thon.md) |
-| Doodle Jump | 2D, going upwards | Vertical jumper |
+| Doodle Jump | 2D, going upwards | [Vertical jumper](../games/puzzle-and-quick-games/vertical-jumper.md) |
 | Doom | 3D, through the eyes | [First-person shooter](../games/shooters/first-person-shooter.md), [Retro shooter](../games/shooters/retro-shooter.md) |
 | Dota 2 | 3D from above at an angle | [MOBA](../games/strategy/moba.md) |
 | Dota Auto Chess | 3D board from above | [Auto-battler](../games/strategy/auto-battler.md) |
@@ -181,19 +190,24 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Frostpunk | dark 3D, ring-shaped city in snow | [City builder](../games/building-and-management/city-builder.md) |
 | Furi | 3D, from above at an angle | [Boss rush](../games/action/boss-rush.md) |
 | Galaga | 2D pixel art, from above | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
+| Game & Watch | small handheld with fixed black figures | [Smartwatch or tiny-screen game](../games/special-technology/smartwatch-or-tiny-screen-game.md) |
 | Game Dev Tycoon | angled view of an office plus menus | [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
+| GamePigeon | small 2D and 3D table games sent in messages | [Games played inside chat apps](../games/special-technology/games-played-inside-chat-apps.md) |
 | Garry's Mod | 3D, through the eyes | [Physics sandbox](../games/life-and-simulation/physics-sandbox.md) and [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) |
+| Garry's Mod Prop Hunt | 3D, disguised as objects | [Prop hunt / hide and seek](../games/social-and-party/prop-hunt-hide-and-seek.md) |
 | Gears of War | 3D, over the shoulder | [Third-person shooter](../games/shooters/third-person-shooter.md) |
 | Gears Tactics | 3D, from above | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
 | Genshin Impact | 3D anime, behind the character | [Open-world RPG](../games/role-playing/open-world-rpg.md) and [Hero collector](../games/role-playing/hero-collector.md) |
+| Geocaching | real outdoors, finding hidden boxes with a map | [Location-based game](../games/special-technology/location-based-game.md) |
 | Geometry Dash | 2D, from the side | [Precision platformer](../games/action/precision-platformer.md) with a music beat |
 | Geometry Wars | 2D neon shapes, from above | [Arcade score-chaser](../games/action/arcade-score-chaser.md) and [Top-down / twin-stick shooter](../games/shooters/top-down-twin-stick-shooter.md) |
-| Getting Over It | from the side, climbing with a hammer | [Precision platformer](../games/action/precision-platformer.md) |
+| Getting Over It | from the side, climbing with a hammer | [Rage game](../games/action/rage-game.md) |
 | God of War | 3D, behind the character | [Action-adventure](../games/action/action-adventure.md) and [Hack and slash](../games/action/hack-and-slash.md) |
 | Going Medieval | 3D medieval village from above | [Colony sim](../games/building-and-management/colony-sim.md) |
 | Golf With Your Friends | 3D cartoon, behind the ball | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
 | Gone Home | 3D, through the character's eyes | [Walking simulator](../games/story/walking-simulator.md) |
 | Good Pizza, Great Pizza | 2D cartoon | [Cooking game](../games/life-and-simulation/cooking-game.md) |
+| Gorilla Tag | VR, swing your arms to move and chase | [Virtual reality](../games/special-technology/virtual-reality.md) |
 | Gradius | 2D, from the side | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
 | Gran Turismo | realistic 3D, from the car or behind | [Sim racing](../games/vehicles/sim-racing.md) |
 | Grand Theft Auto | Realistic 3D | [Open-world action](../games/action/open-world-action.md) |
@@ -204,33 +218,39 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Gwent | 2D cards in rows | [Card battler](../games/cards-and-tabletop/card-battler.md) and [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | Habbo Hotel | pixel art rooms, from above at an angle | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
 | Hades | 3D, from above | [Action roguelite](../games/role-playing/action-roguelite.md) |
+| Half-Life: Alyx | VR, through the eyes | [Virtual reality](../games/special-technology/virtual-reality.md) and [First-person shooter](../games/shooters/first-person-shooter.md) |
 | Hearthstone | 2D and 3D cards on a board | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | Hearthstone Battlegrounds | cards on a board | [Auto-battler](../games/strategy/auto-battler.md) and [Card battler](../games/cards-and-tabletop/card-battler.md) |
 | Hearts of Iron | world map, Second World War | [Grand strategy](../games/strategy/grand-strategy.md) and [Wargame](../games/strategy/wargame.md) |
 | Helix Jump | simple 3D, a ball falling down a tower | [Hyper-casual](../games/puzzle-and-quick-games/hyper-casual.md) |
 | Her Story | real video clips searched on an old computer screen | [Detective / mystery](../games/story/detective-mystery.md) |
 | Heroes of Might and Magic | map from above, battles on a grid | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
+| Hexa Sort | 3D stacks of hexagon tiles on a board | [Sorting puzzle](../games/puzzle-and-quick-games/sorting-puzzle.md) |
 | Hidden Folks | 2D hand-drawn, black and white, from above | [Hidden object](../games/puzzle-and-quick-games/hidden-object.md) |
 | Hitman | 3D, behind the character | [Stealth](../games/action/stealth.md) |
 | Hollow Knight | 2D, from the side | [Metroidvania](../games/action/metroidvania.md), not a level-by-level platformer |
 | Honor of Kings | 3D from above, on phones | [MOBA](../games/strategy/moba.md) |
-| House Flipper | 3D, through your eyes, doing up homes | [Job simulator](../games/life-and-simulation/job-simulator.md) |
+| House Flipper | 3D, through your eyes, doing up homes | [Job simulator](../games/life-and-simulation/job-simulator.md) and [Tidying and decorating game](../games/life-and-simulation/tidying-and-decorating-game.md) |
 | Human Resource Machine | 2D office, command blocks at the side | [Programming game](../games/puzzle-and-quick-games/programming-game.md) |
 | Human: Fall Flat | 3D floppy figures, behind the character | [Co-op chaos game](../games/social-and-party/co-op-chaos-game.md) and [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | Hunt: Showdown | 3D, through the eyes | [Extraction shooter](../games/shooters/extraction-shooter.md) |
 | Hyrule Warriors | 3D, behind the character | [Crowd battler](../games/action/crowd-battler.md) |
 | I Wanna Be the Guy | 2D pixel art, from the side | [Precision platformer](../games/action/precision-platformer.md) |
+| Icy Tower | 2D, climbing floors, from the side | [Vertical jumper](../games/puzzle-and-quick-games/vertical-jumper.md) |
 | IdleRPG | chat messages | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) and [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
 | Ikaruga | 3D art, from above | [Bullet hell](../games/shooters/bullet-hell.md) |
 | IL-2 Sturmovik | realistic 3D war planes, from the cockpit | [Combat flight](../games/vehicles/combat-flight.md) |
 | Incredibox | 2D cartoon singers in a row | [Music-making game](../games/music-and-creative/music-making-game.md) |
 | Infinity Nikki | pretty 3D open world, behind the character | [Dress-up / fashion game](../games/life-and-simulation/dress-up-fashion-game.md) and [Action-adventure](../games/action/action-adventure.md) |
 | Influent | 3D, walk round a flat and click objects | [Language learning](../games/learning-and-purpose/language-learning.md) |
+| Ingress | a real map where two teams fight over landmarks | [Location-based game](../games/special-technology/location-based-game.md) |
 | Inscryption | cards on a table, dark, through the eyes | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | Into the Breach | pixel art, small grid, at an angle | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
 | Jackbox | big shared screen, phones as controllers | [Phone-as-controller game](../games/social-and-party/phone-as-controller-game.md) |
 | Jagged Alliance 3 | 3D, from above at an angle | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
-| Job Simulator | cartoon virtual reality | [Job simulator](../games/life-and-simulation/job-simulator.md) and Virtual reality |
+| Job Simulator | cartoon virtual reality | [Job simulator](../games/life-and-simulation/job-simulator.md) and [Virtual reality](../games/special-technology/virtual-reality.md) |
+| Journey | 3D desert, behind a robed traveller | [Art game](../games/learning-and-purpose/art-game.md) |
+| Jump King | 2D pixel art, from the side, climbing a tower | [Rage game](../games/action/rage-game.md) |
 | June's Journey | 2D painted scenes | [Hidden object](../games/puzzle-and-quick-games/hidden-object.md) |
 | Just Cause | 3D, behind the character | [Open-world action](../games/action/open-world-action.md) |
 | Just Dance | copy a dancer on screen | [Dance game](../games/music-and-creative/dance-game.md) |
@@ -242,11 +262,12 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Legend of Grimrock | 3D, through the eyes, square steps | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
 | Legend of the Red Dragon | text on a bulletin board | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
 | LEGO Worlds | 3D toy bricks, behind the character | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) |
+| Let's Sing | videos with words and note bars, party play | [Singing / karaoke game](../games/music-and-creative/singing-karaoke-game.md) |
 | Lethal Company, Phasmophobia | 3D, through the eyes | [Co-op ghost or monster hunt](../games/horror/co-op-ghost-or-monster-hunt.md) |
 | Liar's Dice | hidden dice under cups | [Dice game](../games/cards-and-tabletop/dice-game.md) |
 | Lies of P | 3D, behind the character | [Soulslike](../games/action/soulslike.md) |
 | Life is Strange | 3D, from behind the character, painted look | [Episodic story game](../games/story/episodic-story-game.md) |
-| Limbo | 2D black and white, from the side | [Puzzle platformer](../games/action/puzzle-platformer.md) and Cinematic platformer |
+| Limbo | 2D black and white, from the side | [Puzzle platformer](../games/action/puzzle-platformer.md) and [Cinematic platformer](../games/action/cinematic-platformer.md). Ask: more puzzles, or more slow, realistic movement? |
 | Love Nikki | 2D anime style, flat doll | [Dress-up / fashion game](../games/life-and-simulation/dress-up-fashion-game.md) |
 | Luck Be a Landlord | 2D slot machine screen | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | Ludo | 2D board from above | [Board game](../games/cards-and-tabletop/board-game.md) |
@@ -257,6 +278,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Mahjong Titans | 3D-looking tile pile from above | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
 | MapleStory | 2D, from the side, like a platformer | [Side-scrolling action RPG](../games/role-playing/side-scrolling-action-rpg.md). Also an [MMO](../games/role-playing/mmo.md), but only if they want it online |
 | Marbles on Stream | 3D marble races, viewers each get a marble | [Live-stream audience game](../games/social-and-party/live-stream-audience-game.md) |
+| Mario & Sonic at the Olympic Games | 3D cartoon, one event at a time | [Athletics and multi-sport](../games/sport-and-fitness/athletics-and-multi-sport.md) |
 | Mario + Rabbids Kingdom Battle | cartoon 3D, grid, from above | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
 | Mario Kart | 3D cartoon | [Kart racing](../games/vehicles/kart-racing.md) |
 | Mario Party | 3D cartoon board with minigames | [Party board game](../games/cards-and-tabletop/party-board-game.md) and [Party minigames](../games/social-and-party/party-minigames.md) |
@@ -287,6 +309,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Moving Out | 3D cartoon, from above, moving furniture | [Co-op chaos game](../games/social-and-party/co-op-chaos-game.md) |
 | Ms. Pac-Man | 2D maze, from above | [Maze game](../games/action/maze-game.md) |
 | MUD1 | text only, shared world | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
+| Mudae | picture cards of characters posted in a chat | [Games played inside chat apps](../games/special-technology/games-played-inside-chat-apps.md) and [Hero collector](../games/role-playing/hero-collector.md) |
 | MultiVersus | 3D art, played from the side | [Platform fighter](../games/action/platform-fighter.md) |
 | Murder by Numbers | picture grid puzzles with a detective story | [Jigsaw, sudoku and nonogram](../games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md) and [Detective / mystery](../games/story/detective-mystery.md) |
 | Mushihimesama | 2D, from above | [Bullet hell](../games/shooters/bullet-hell.md) |
@@ -319,11 +342,14 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Palworld | 3D cartoon, behind the character | [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) and [Creature collector](../games/role-playing/creature-collector.md) |
 | Panzer Dragoon | 3D, behind a dragon | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | Panzer General | hex map from above | [Wargame](../games/strategy/wargame.md) |
+| Papa Sangre | sound only, you walk through a dark world by ear | [Audio-only game](../games/special-technology/audio-only-game.md) |
+| Passage | 2D pixel art strip, seen from the side and above | [Art game](../games/learning-and-purpose/art-game.md) |
 | Passpartout | paint pictures and sell them to customers | [Drawing and art game](../games/music-and-creative/drawing-and-art-game.md) |
 | Path of Exile | Dark 3D, from above | [Action RPG](../games/role-playing/action-rpg.md) |
 | PC Building Simulator | 3D, through your eyes at a workbench | [Hobby sim](../games/life-and-simulation/hobby-sim.md) |
 | People Playground | 2D, from the side, floppy figures | [Physics sandbox](../games/life-and-simulation/physics-sandbox.md) |
 | Picross | 2D grid with number clues | [Jigsaw, sudoku and nonogram](../games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md) |
+| Pikmin Bloom | a walking game on a real map | [Location-based game](../games/special-technology/location-based-game.md) and [Fitness game](../games/sport-and-fitness/fitness-game.md) |
 | Pillars of Eternity | painted scenery, from above at an angle | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | Pinball FX | 3D tables, from above at an angle | [Pinball](../games/action/pinball.md) |
 | Plague Inc. | flat world map | [Outbreak / ecosystem sim](../games/life-and-simulation/outbreak-ecosystem-sim.md) |
@@ -332,23 +358,26 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Pocket Tanks | 2D, from the side | [Artillery game](../games/shooters/artillery-game.md) |
 | Poker Night at the Inventory | 3D characters round a poker table | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |
 | Pokémon | 2D or 3D | [Creature collector](../games/role-playing/creature-collector.md) |
-| Pokémon GO | Map of the real world | Location-based game, creature collector |
+| Pokémon GO | Map of the real world | [Location-based game](../games/special-technology/location-based-game.md) and [Creature collector](../games/role-playing/creature-collector.md). Ask: walking to real places, or catching creatures? |
 | Pokémon Mystery Dungeon | from above, grid, creatures | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |
 | Pokémon Snap | 3D, through the eyes, moves by itself | [Photography game](../games/music-and-creative/photography-game.md) and [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | Pokémon Unite | bright 3D from above | [MOBA](../games/strategy/moba.md) |
+| Pokétwo | creatures appear in chat and you type to catch them | [Games played inside chat apps](../games/special-technology/games-played-inside-chat-apps.md) and [Creature collector](../games/role-playing/creature-collector.md) |
 | Poly Bridge | simple 3D bridge seen from the side | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | Pong | 2D, two bats and a ball | [Tennis and racket sports](../games/sport-and-fitness/tennis-and-racket-sports.md) |
 | Poppy Playtime | 3D, through your eyes, toy factory | [Hide-and-escape horror](../games/horror/hide-and-escape-horror.md) |
 | Populous | pixel art, from above at an angle | [God game](../games/strategy/god-game.md) |
-| Portal | 3D, through the eyes | First-person puzzle game |
+| Portal | 3D, through the eyes | [First-person puzzle game](../games/puzzle-and-quick-games/first-person-puzzle-game.md) |
 | Power Stone | 3D, from above at an angle | [3D fighter](../games/action/3d-fighter.md) |
 | PowerWash Simulator | 3D, through your eyes | [Job simulator](../games/life-and-simulation/job-simulator.md) |
+| Prince of Persia (1989) | 2D, from the side, lifelike movement | [Cinematic platformer](../games/action/cinematic-platformer.md) |
 | Princess Maker | 2D anime pictures and menus | [Raising sim](../games/life-and-simulation/raising-sim.md) |
 | Project Zomboid | tilted view from above | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |
 | PUBG: Battlegrounds | 3D realistic, behind or through the eyes | [Battle royale](../games/shooters/battle-royale.md) |
 | Pummel Party | 3D board with minigames | [Party board game](../games/cards-and-tabletop/party-board-game.md) |
 | Punch-Out!! | from behind the boxer | [Boss rush](../games/action/boss-rush.md) and [Boxing and wrestling](../games/sport-and-fitness/boxing-and-wrestling.md) |
 | Puyo Puyo | 2D board, pairs of coloured blobs drop | [Falling blocks](../games/puzzle-and-quick-games/falling-blocks.md) |
+| Puzzle Bobble (Bust-a-Move) | 2D, launcher at the bottom firing up | [Bubble shooter](../games/puzzle-and-quick-games/bubble-shooter.md) |
 | Quake | 3D, through the eyes | [Retro shooter](../games/shooters/retro-shooter.md) and [Arena shooter](../games/shooters/arena-shooter.md) |
 | Quake III Arena | 3D, through the eyes | [Arena shooter](../games/shooters/arena-shooter.md) |
 | Quiplash | type funny answers on your phone, vote on a TV | [Phone-as-controller game](../games/social-and-party/phone-as-controller-game.md) |
@@ -365,6 +394,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Ridge Racer | 3D, behind or from the car | [Arcade racing](../games/vehicles/arcade-racing.md) |
 | RimWorld | 2D, from above | [Colony sim](../games/building-and-management/colony-sim.md) |
 | Ring Fit Adventure | 3D cartoon, you move a ring and your legs | [Fitness game](../games/sport-and-fitness/fitness-game.md) |
+| Rise of Kingdoms | 3D cartoon map from above | [Alliance strategy](../games/strategy/alliance-strategy.md) |
 | Rivals of Aether | 2D pixel art, from the side | [Platform fighter](../games/action/platform-fighter.md) |
 | Road Rash | motorbikes from behind, with punches and kicks | [Combat racing](../games/vehicles/combat-racing.md) |
 | Roblox | Blocky 3D | It is a platform, so ask. To copy one game on it, ask which. To let people build and share their own, [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |
@@ -373,6 +403,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Roll20 | 2D shared map in a browser | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) |
 | RollerCoaster Tycoon | 2D pixel art, from above at an angle | [Theme park / zoo builder](../games/building-and-management/theme-park-zoo-builder.md) |
 | Royal Match | 2D board | [Match-3 and tile matching](../games/puzzle-and-quick-games/match-3-and-tile-matching.md) |
+| Runeblade | tiny fantasy pictures on a watch | [Smartwatch or tiny-screen game](../games/special-technology/smartwatch-or-tiny-screen-game.md) and [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
 | Rust | Realistic 3D, through the eyes | [Survival crafting](../games/survival-and-sandbox/survival-crafting.md), online |
 | Rusty's Retirement | 2D strip along the bottom of the screen | [Desktop companion](../games/life-and-simulation/desktop-companion.md) and [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
 | Sago Mini | 2D bright tap-and-explore scenes | [Children's game](../games/learning-and-purpose/childrens-game.md) |
@@ -396,6 +427,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Silent Hill | Dark 3D | [Survival horror](../games/horror/survival-horror.md) |
 | Silent Hill 2 (remake) | 3D, from behind the character, foggy town | [Psychological horror](../games/horror/psychological-horror.md) and [Survival horror](../games/horror/survival-horror.md) |
 | SimCity | top or angled view of a city grid | [City builder](../games/building-and-management/city-builder.md) |
+| SingStar | music video with words and note bars | [Singing / karaoke game](../games/music-and-creative/singing-karaoke-game.md) |
 | Skullgirls | 2D, from the side | [2D fighter](../games/action/2d-fighter.md) |
 | Sky Force | 3D art, from above, scrolling upwards | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
 | Skyrim | 3D, through the eyes or behind | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
@@ -403,6 +435,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Slither.io | 2D, from above | [Io-style browser game](../games/puzzle-and-quick-games/io-style-browser-game.md) |
 | Smite | 3D from behind the character | [MOBA](../games/strategy/moba.md) |
 | Sneak King | 3D, sneak up and serve food | [Brand / promotional game](../games/learning-and-purpose/brand-promotional-game.md) |
+| Snood | 2D, coloured faces fired from the bottom | [Bubble shooter](../games/puzzle-and-quick-games/bubble-shooter.md) |
 | SnowRunner | 3D trucks in mud, from behind | [Truck and driving sim](../games/vehicles/truck-and-driving-sim.md) |
 | Sokoban | 2D grid, from above | [Block-pushing puzzle](../games/puzzle-and-quick-games/block-pushing-puzzle.md) |
 | SOMA | 3D, through your eyes, underwater base | [Psychological horror](../games/horror/psychological-horror.md) |
@@ -460,13 +493,16 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | The Room | 3D puzzle box, close up | [Escape room](../games/puzzle-and-quick-games/escape-room.md) |
 | The Secret of Monkey Island | 2D cartoon, from the side | [Point-and-click adventure](../games/story/point-and-click-adventure.md) |
 | The Sims | 3D, from above | [Life sim](../games/life-and-simulation/life-sim.md) |
+| The Talos Principle | 3D ruins, through your eyes or behind | [First-person puzzle game](../games/puzzle-and-quick-games/first-person-puzzle-game.md) |
 | The Typing of the Dead | 3D horror shooter, through the eyes | [Spelling and typing](../games/puzzle-and-quick-games/spelling-and-typing.md) |
 | The Walking Dead (Telltale) | 3D drawn like a comic, told in episodes | [Episodic story game](../games/story/episodic-story-game.md) |
+| The Walking Dead: Our World | real map with zombies shown through the camera | [Augmented reality](../games/special-technology/augmented-reality.md) and [Location-based game](../games/special-technology/location-based-game.md) |
 | The Witcher 3 | 3D, behind the character | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
+| The Witness | 3D island, through your eyes, line puzzles | [First-person puzzle game](../games/puzzle-and-quick-games/first-person-puzzle-game.md) |
 | theHunter: Call of the Wild | realistic 3D, through your eyes | [Fishing and hunting](../games/sport-and-fitness/fishing-and-hunting.md) |
 | Theme Hospital | 2D, tilted view from above | [Medical sim](../games/life-and-simulation/medical-sim.md) and [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
 | They Are Billions | 2D-looking, from above at an angle | [Base building](../games/building-and-management/base-building.md) and [Real-time strategy](../games/strategy/real-time-strategy.md) |
-| Thief | 3D, through the eyes | [Stealth](../games/action/stealth.md) and Immersive sim |
+| Thief | 3D, through the eyes | [Stealth](../games/action/stealth.md) and [Immersive sim](../games/action/immersive-sim.md) |
 | Time Crisis | 3D, through the eyes, moves by itself | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | Tiny Glade | soft 3D, free camera, castles and cottages | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) |
 | TIS-100 | text code on a retro computer screen | [Programming game](../games/puzzle-and-quick-games/programming-game.md) |
@@ -480,8 +516,10 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Torneko's Great Adventure | 2D, from above | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |
 | Touhou Project | 2D anime, from above, scrolling upwards | [Bullet hell](../games/shooters/bullet-hell.md) |
 | Townscaper | soft 3D island town, click to build | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) and [City builder](../games/building-and-management/city-builder.md) |
+| Track & Field | 2D pixel art, from the side | [Athletics and multi-sport](../games/sport-and-fitness/athletics-and-multi-sport.md) |
 | Train Sim World | 3D, from the driver's cab | [Train sim](../games/vehicles/train-sim.md) |
 | Transport Fever 2 | 3D landscape from above | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) and [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
+| Travian | browser map with village menus | [Alliance strategy](../games/strategy/alliance-strategy.md) |
 | Triage Trainer | 3D, sort casualties after an incident | [Training and serious games](../games/learning-and-purpose/training-and-serious-games.md) and [Medical sim](../games/life-and-simulation/medical-sim.md) |
 | Triangle Strategy | pixel art in 3D scenery, at an angle | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
 | Triple Triad | 2D cards on a three by three grid | [Card battler](../games/cards-and-tabletop/card-battler.md) |
@@ -496,7 +534,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Umurangi Generation | 3D, through the eyes, with a camera | [Photography game](../games/music-and-creative/photography-game.md) |
 | Undertale | 2D pixel art, from above | [Turn-based RPG](../games/role-playing/turn-based-rpg.md) with bullet-dodging |
 | Unity of Command | 2D hex map from above | [Wargame](../games/strategy/wargame.md) |
-| Unpacking | pixel art rooms, tilted view | [Cosy game](../games/life-and-simulation/cosy-game.md) |
+| Unpacking | pixel art rooms, tilted view | [Tidying and decorating game](../games/life-and-simulation/tidying-and-decorating-game.md) and [Cosy game](../games/life-and-simulation/cosy-game.md) |
 | Unreal Tournament | 3D, through the eyes | [Arena shooter](../games/shooters/arena-shooter.md) |
 | Valheim | 3D, behind the character | [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) |
 | Valorant | 3D, through the eyes | [Tactical shooter](../games/shooters/tactical-shooter.md) and [Hero shooter](../games/shooters/hero-shooter.md) |
@@ -508,12 +546,15 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Warframe | 3D, behind the character | [Third-person shooter](../games/shooters/third-person-shooter.md) and [Looter shooter](../games/shooters/looter-shooter.md) |
 | Wargroove | 2D pixel art, grid from above | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
 | WarioWare | 2D, very quick odd games one after another | [Party minigames](../games/social-and-party/party-minigames.md) |
+| Water Sort Puzzle | 2D tubes of coloured water | [Sorting puzzle](../games/puzzle-and-quick-games/sorting-puzzle.md) |
 | Who Wants to Be a Millionaire? | one question at a time, climbing prizes | [Trivia and quiz](../games/puzzle-and-quick-games/trivia-and-quiz.md) |
 | Wii Fit | simple 3D, you stand on a balance board | [Fitness game](../games/sport-and-fitness/fitness-game.md) |
-| Wii Sports | simple 3D, one sport at a time | Athletics and multi-sport |
+| Wii Sports | simple 3D, one sport at a time | [Athletics and multi-sport](../games/sport-and-fitness/athletics-and-multi-sport.md) |
 | Wilmot Works It Out | 2D picture pieces, from above | [Jigsaw, sudoku and nonogram](../games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md) |
 | Wipeout | 3D futuristic craft, from behind | [Combat racing](../games/vehicles/combat-racing.md) |
+| Witch It | 3D cartoon, hiding as objects, behind or through eyes | [Prop hunt / hide and seek](../games/social-and-party/prop-hunt-hide-and-seek.md) |
 | Wizardry | maze through the eyes, team as one | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
+| Woodoku | 2D wooden blocks on a 9 by 9 grid | [Block-placing puzzle](../games/puzzle-and-quick-games/block-placing-puzzle.md) |
 | Wordle | 2D letters | [Word game](../games/puzzle-and-quick-games/word-game.md) |
 | Wordscapes | letter circle and crossword grid | [Word game](../games/puzzle-and-quick-games/word-game.md) |
 | World of Goo | 2D, from the side, build with goo balls | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
@@ -529,7 +570,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Yahtzee | dice and a score sheet | [Dice game](../games/cards-and-tabletop/dice-game.md) |
 | Yoku's Island Express | 2D, from the side | [Pinball](../games/action/pinball.md) and [Metroidvania](../games/action/metroidvania.md) |
 | Yu-Gi-Oh! | 2D cards with animated monsters | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
-| Zombies, Run! | a story you hear while running | [Fitness game](../games/sport-and-fitness/fitness-game.md) and Location-based game |
+| Zombies, Run! | a story you hear while running | [Fitness game](../games/sport-and-fitness/fitness-game.md) and [Location-based game](../games/special-technology/location-based-game.md) |
 | Zoo Tycoon | 2D or 3D, from above | [Theme park / zoo builder](../games/building-and-management/theme-park-zoo-builder.md) |
 | Zork | words only, typed commands | [Text adventure](../games/story/text-adventure.md) |
 | Zynga Poker | 2D card table seen from above | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |

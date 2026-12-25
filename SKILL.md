@@ -12,7 +12,7 @@ Help someone make a game, even if they don't know the technical terms.
 3. **They describe how it looks**, such as "a side-scroller" or "top-down"? That isn't a type of game yet. Use [views.md](views.md) to work out which type they mean.
 4. **They say something vague**, such as "make it better" or "add pets"? Follow [make-it-better.md](make-it-better.md), which starts with seeing the game, then check the same sections on the page for their type of game.
 5. **They describe one problem**, such as "my jump feels floaty", "it's laggy" or "hits feel weak"? Look in [say-it.md](say-it.md).
-6. **Otherwise**, find the closest type in [index.md](index.md) and open only that page. For slang, sub-types or letters such as "SRPG", use the letter lists in [names.md](names.md). Open a second if the game is a mix.
+6. **Otherwise**, find the closest type in [index.md](index.md) and open only that page. For slang, sub-types or letters such as "SRPG", use the letter lists in [names.md](names.md). Open a second if the game is a mix. If the page is about a device or place, such as virtual reality, a watch or a chat app, ask what kind of game they want on it before anything else.
 7. **No page for their type?** Say so plainly. Use the general help in rules.md and make-it-better.md, plus what you know or can look up about that type. Only borrow from another page if that part really is the same, and say which part.
 8. Ask what you still need to know. Show a short plan before anything large. Small fixes can go straight ahead once they agree.
 

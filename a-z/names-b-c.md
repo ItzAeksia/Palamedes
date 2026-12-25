@@ -15,6 +15,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Belt scroller, slash 'em up | Beat 'em up, or one with weapons | [Beat 'em up](../games/action/beat-em-up.md) |
 | benched | left out of the current team | [Party-based RPG](../games/role-playing/party-based-rpg.md) |
 | billiards, snooker | table games played with a cue | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
+| binaural | headphone sound that seems to come from around you | [Audio-only game](../games/special-technology/audio-only-game.md) |
 | Blobber, DRPG | A team moving as one through a maze, seen through their eyes | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
 | blobbing | one country swallowing its neighbours | [Grand strategy](../games/strategy/grand-strategy.md) |
 | block kuzushi | Japanese name, meaning block breaking | [Brick breaker](../games/action/brick-breaker.md) |
@@ -30,17 +31,19 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | branching story | the plot splits depending on what you pick | [Choose-your-own-adventure](../games/story/choose-your-own-adventure.md) |
 | bridge building game | design a bridge and test if it holds | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | Broadside | firing every cannon on one side | [Naval and sailing](../games/vehicles/naval-and-sailing.md) |
+| bubble popper | aim and pop same-coloured bubbles | [Bubble shooter](../games/puzzle-and-quick-games/bubble-shooter.md) |
 | build engine game | 90s style like Duke Nukem 3D | [Retro shooter](../games/shooters/retro-shooter.md) |
 | Bullet heaven | Your weapons fill the screen | [Survivors-like](../games/shooters/survivors-like.md) |
 | Bullet hell, danmaku | The enemy's bullets fill the screen | [Bullet hell](../games/shooters/bullet-hell.md) |
 | bullet sponge | an enemy that takes far too many hits | [Looter shooter](../games/shooters/looter-shooter.md) |
 | Business empire game | grow a small company into a giant | [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
+| button masher | you win by tapping as fast as you can | [Athletics and multi-sport](../games/sport-and-fitness/athletics-and-multi-sport.md) |
 | Cab view | seen from the driver's seat | [Train sim](../games/vehicles/train-sim.md) |
 | car combat | cars with weapons trying to wreck each other | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
 | Car football | cars hitting a giant ball into a goal | [Team sports](../games/sport-and-fitness/team-sports.md) |
 | caravan mode | a short timed contest for the highest score | [Arcade score-chaser](../games/action/arcade-score-chaser.md) |
 | catch-up | small help for whoever is last | [Party board game](../games/cards-and-tabletop/party-board-game.md) |
-| CCG, TCG | Collectible or trading card game | |
+| CCG, TCG | [Trading card game](../games/cards-and-tabletop/trading-card-game.md), also called a collectible card game | |
 | Chaining | bonus for doing one kind of job in a row | [Time management](../games/building-and-management/time-management.md) |
 | champ man | old nickname for Championship Manager, a football manager game | [Sports manager](../games/sport-and-fitness/sports-manager.md) |
 | charting | placing the notes to fit a song | [Rhythm game](../games/music-and-creative/rhythm-game.md) |
@@ -76,6 +79,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Party royale, battle royale without guns | Last one standing, with silly challenges | [Party minigames](../games/social-and-party/party-minigames.md) |
 | PvP, PvE, co-op | Players against each other, players against the game, players together | |
 | Restaurant game, café game | Ask: make the food, or run the place? | [Cooking game](../games/life-and-simulation/cooking-game.md) or [Shop keeper](../games/building-and-management/shop-keeper.md) |
-| RPG, JRPG, CRPG, ARPG | Role-playing game: general, Japanese-style, computer, action | |
+| RPG, JRPG, CRPG, ARPG | Role-playing game. General or Japanese-style: [Turn-based RPG](../games/role-playing/turn-based-rpg.md). Computer: [Classic computer RPG](../games/role-playing/classic-computer-rpg.md). Action: [Action RPG](../games/role-playing/action-rpg.md) | |
 | Spectacle fighter, character action | Stylish combos in 3D | [Hack and slash](../games/action/hack-and-slash.md) |
 | the zone, the storm, the circle | the shrinking safe area | [Battle royale](../games/shooters/battle-royale.md) |
+| tower climb, climbing to the top | one tall level where a fall loses progress | [Vertical jumper](../games/puzzle-and-quick-games/vertical-jumper.md) |

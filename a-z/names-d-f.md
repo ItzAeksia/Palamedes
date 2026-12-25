@@ -14,6 +14,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | DayZ-like | scavenge a big map where players can rob you | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |
 | DDR | short for Dance Dance Revolution, stepping on arrows | [Dance game](../games/music-and-creative/dance-game.md) |
 | deathmatch, free for all | everyone against everyone, most knockouts wins | [Arena shooter](../games/shooters/arena-shooter.md) |
+| declutter game | clearing and sorting a messy space | [Tidying and decorating game](../games/life-and-simulation/tidying-and-decorating-game.md) |
 | deer hunting game | sneaking up on deer and other wild game | [Fishing and hunting](../games/sport-and-fitness/fishing-and-hunting.md) |
 | defusal | stopping the planted bomb | [Tactical shooter](../games/shooters/tactical-shooter.md) |
 | Delta-v | how much change of speed your fuel can give | [Space sim](../games/vehicles/space-sim.md) |
@@ -26,6 +27,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Docking | joining two spacecraft together | [Space sim](../games/vehicles/space-sim.md) |
 | dogfight | a close chase between aircraft | [Combat flight](../games/vehicles/combat-flight.md) |
 | dollmaker | make your own cartoon character from parts | [Dress-up / fashion game](../games/life-and-simulation/dress-up-fashion-game.md) |
+| doodle jumper | a bouncing-upwards game in the style of Doodle Jump | [Vertical jumper](../games/puzzle-and-quick-games/vertical-jumper.md) |
 | door game | an old game played through a dial-up bulletin board | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
 | dot-eating game | Japanese name for eating dots in a maze | [Maze game](../games/action/maze-game.md) |
 | draw and guess | one draws, the others guess the word | [Drawing and art game](../games/music-and-creative/drawing-and-art-game.md) |
@@ -40,7 +42,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | elixir | energy that refills and pays for cards | [Card battler](../games/cards-and-tabletop/card-battler.md) |
 | Emote | a character action such as waving | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
 | empathy game | a game mainly about understanding someone's life or feelings | [Walking simulator](../games/story/walking-simulator.md) |
-| Endless jumper | Bounce upwards for as long as you can | Vertical jumper |
+| Endless jumper | Bounce upwards for as long as you can | [Vertical jumper](../games/puzzle-and-quick-games/vertical-jumper.md) |
 | escape the room | locked in and must solve your way out | [Escape room](../games/puzzle-and-quick-games/escape-room.md) |
 | eurogame | resource and building board game with little luck | [Board game](../games/cards-and-tabletop/board-game.md) |
 | euroshmup | European style, often with health bars and shops | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
@@ -49,6 +51,7 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | extract, exfil | getting out of the map alive with your loot | [Extraction shooter](../games/shooters/extraction-shooter.md) |
 | Extraction | Get in, grab loot, get out | [Extraction shooter](../games/shooters/extraction-shooter.md) |
 | F2P, IAP | Free to play, in-app purchase | |
+| face filter game | a tiny game played with your face on camera | [Augmented reality](../games/special-technology/augmented-reality.md) |
 | Factorio-like | build a factory that runs itself | [Factory / automation](../games/building-and-management/factory-automation.md) |
 | falling sand game | drop materials and watch them react | [Physics sandbox](../games/life-and-simulation/physics-sandbox.md) |
 | farming loot | repeating a fight for the drops | [Looter shooter](../games/shooters/looter-shooter.md) |
@@ -56,9 +59,11 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | FGC | fighting game community | [2D fighter](../games/action/2d-fighter.md) |
 | Five-a-side | small football with five on each team | [Football](../games/sport-and-fitness/football.md) |
 | fixed shooter | ship moves along the bottom of one screen | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
+| flip-screen platformer with realistic movement | the older style, one screen at a time | [Cinematic platformer](../games/action/cinematic-platformer.md) |
 | flipper | what many languages call pinball | [Pinball](../games/action/pinball.md) |
 | FMV game | a game made from filmed video clips | [Interactive film](../games/story/interactive-film.md) |
 | focus mode | hold a button to move slowly and see the weak spot | [Bullet hell](../games/shooters/bullet-hell.md) |
+| Foddian | one long climb where a slip loses lots of progress | [Rage game](../games/action/rage-game.md) |
 | Fog of war | unseen parts of the map | [Real-time strategy](../games/strategy/real-time-strategy.md) |
 | Fog of war tool | hide parts of the map from players | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) |
 | food chain game | keep plants, prey and hunters in balance | [Outbreak / ecosystem sim](../games/life-and-simulation/outbreak-ecosystem-sim.md) |

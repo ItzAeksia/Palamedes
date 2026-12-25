@@ -14,11 +14,13 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Schmup, STG | Shoot 'em up | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
 | score attack | a mode or game where the aim is the biggest score | [Arcade score-chaser](../games/action/arcade-score-chaser.md) |
 | screenmate | old word for a desktop pet | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
+| screw puzzle, nuts and bolts sort | unscrew and group coloured screws | [Sorting puzzle](../games/puzzle-and-quick-games/sorting-puzzle.md) |
 | search action | another name for a Metroidvania | [Metroidvania](../games/action/metroidvania.md) |
 | search and destroy | one team plants a bomb, one stops it, no respawns | [Tactical shooter](../games/shooters/tactical-shooter.md) |
 | season pass | one payment for all the episodes of a season, so check the terms | [Episodic story game](../games/story/episodic-story-game.md) |
 | second screen | your phone shows your own private part | [Phone-as-controller game](../games/social-and-party/phone-as-controller-game.md) |
 | seek and find | searching a picture for things | [Hidden object](../games/puzzle-and-quick-games/hidden-object.md) |
+| self-voicing | a game that reads its own menus aloud | [Audio-only game](../games/special-technology/audio-only-game.md) |
 | serious game | a game with a practical job beyond fun | [Training and serious games](../games/learning-and-purpose/training-and-serious-games.md) |
 | set piece | a big staged event in a level | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | Shanghai | old name for pair-matching mahjong | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
@@ -28,6 +30,9 @@ Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 | Simcade | halfway between arcade and realistic | [Arcade racing](../games/vehicles/arcade-racing.md) |
 | simpit | a home-built pretend cockpit | [Flight sim](../games/vehicles/flight-sim.md) |
 | Simulation RPG | Japanese name for tactical RPG | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
+| sing-along | singing with the words on screen | [Singing / karaoke game](../games/music-and-creative/singing-karaoke-game.md) |
+| slash command | a command you pick after typing a slash | [Games played inside chat apps](../games/special-technology/games-played-inside-chat-apps.md) |
+| SLG | phone war strategy where you join an alliance | [Alliance strategy](../games/strategy/alliance-strategy.md) |
 | Smash clone | a game like Super Smash Bros. | [Platform fighter](../games/action/platform-fighter.md) |
 | Smash-like | friendlier form of Smash clone | [Platform fighter](../games/action/platform-fighter.md) |
 | snackable game | something you play for a minute at a time | [Hyper-casual](../games/puzzle-and-quick-games/hyper-casual.md) |
