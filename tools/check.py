@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check every game page and rebuild index.md. Needs only Python 3."""
+"""Check every game page, then rebuild index.md and the a-z folder. Needs only Python 3."""
 import json
 import re
 import sys
@@ -16,6 +16,47 @@ MUST = ["**In one sentence:**", "**How hard for one person:**", "## What the pla
 def label(text, name):
     found = re.search(r"^> \*\*" + re.escape(name) + r":?\*\* ?(.+)$", text, re.M)
     return found.group(1).strip() if found else ""
+
+
+PARTS = ["0-9 and A", "B-C", "D-F", "G-K", "L-O", "P-R", "S", "T-Z"]
+
+
+def starts(cell):
+    """Every letter a row could be looked up under, ignoring A, An and The."""
+    found = set()
+    for name in re.split(r",\s*", cell.strip().strip('"')):
+        for form in (name, re.sub(r"^(the|an?) ", "", name, flags=re.I)):
+            first = re.search(r"[^\W_]", form)
+            if first:
+                found.add(first.group(0).upper())
+    return found
+
+
+def part_of(letter):
+    for i, last in enumerate("ACFKORSZ"):
+        if letter.isdigit() or letter <= last:
+            return i
+    return len(PARTS) - 1
+
+
+def split_by_letter(source, kind, heading, head_row):
+    """Write one short page per range of letters, so nobody has to open the full list."""
+    folder, parts = ROOT / "a-z", [[] for _ in PARTS]
+    folder.mkdir(exist_ok=True)
+    for line in (ROOT / source).read_text(encoding="utf-8").split("\n"):
+        cells = line.split("|")
+        if not line.startswith("| ") or cells[1].strip() in ("If they say", "Game", "Letters"):
+            continue
+        if len(cells) == 4:  # the "letters" table has no page column
+            line = line + " |"
+        for i in {part_of(c) for c in starts(cells[1])}:
+            parts[i].append(line.replace("](games/", "](../games/"))
+    for name, rows in zip(PARTS, parts):
+        slug = name.lower().replace(" and ", "-").replace(" ", "-")
+        rows.sort(key=lambda r: r.split("|")[1].strip().lower())
+        (folder / f"{kind}-{slug}.md").write_text(
+            f"# {heading}: {name}\n\nMade from [{source}](../{source}). Change that file, not this one.\n\n"
+            + head_row + "\n|---|---|---|\n" + "\n".join(rows) + "\n", encoding="utf-8")
 
 
 def main():
@@ -45,7 +86,7 @@ def main():
 
     total = sum(len(g) for g in groups.values())
     out = ["# Index", "", f"{total} of {len(types)} game types are ready. Find the closest match, then open only that page.", "",
-           "If they named a game, use [known-games.md](known-games.md). If they described how it looks, "
+           "If they named a game, look it up in [known-games.md](known-games.md). If they described how it looks, "
            "such as \"a side-scroller\", use [views.md](views.md).", ""]
     for group, pages in groups.items():
         out += [f"## {group.replace('-', ' ').capitalize()}", ""]
@@ -70,6 +111,9 @@ def main():
             lines.append(line)
         if "--no-index" not in sys.argv:
             path.write_text("\n".join(lines), encoding="utf-8")
+    if "--no-index" not in sys.argv:
+        split_by_letter("known-games.md", "games", "Games people name", "| Game | Looks like | Plays as |")
+        split_by_letter("names.md", "names", "Less common names", "| If they say | They mean | Page |")
     readme = ROOT / "README.md"
     if "--no-index" not in sys.argv:
         readme.write_text(re.sub(r"\d+ of \d+ game types", f"{total} of {len(types)} game types",

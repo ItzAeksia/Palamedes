@@ -81,7 +81,7 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | Explore, fight and solve puzzles | [Action-adventure](games/action/action-adventure.md) or [Open-world action](games/action/open-world-action.md) |
 | Fight hard enemies carefully | [Soulslike](games/action/soulslike.md) |
 | Jump around | [3D platformer](games/action/3d-platformer.md) |
-| Drive | [Arcade racing](games/vehicles/arcade-racing.md), Kart racing or Sim racing |
+| Drive | [Arcade racing](games/vehicles/arcade-racing.md), [Kart racing](games/vehicles/kart-racing.md) or [Sim racing](games/vehicles/sim-racing.md) |
 
 ## Other words that describe the look
 

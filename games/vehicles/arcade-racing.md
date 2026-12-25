@@ -1,6 +1,6 @@
 # Arcade racing
 
-> **Also called:** arcade racer, arcade driving game, street racer, drift racer, car racing game, simcade (partway to a realistic simulator)
+> **Also called:** arcade racer, arcade driving game, street racer, drift racer, simcade (partway to a realistic simulator)
 > **You might say:** "a game like Need for Speed", "like Out Run", "fast cars where you can slide round corners without being a real racing driver"
 > **Games like this:** Out Run, Ridge Racer, Burnout, Forza Horizon
 > **Not quite this?** Cute karts with items to throw: *Kart racing*. Realistic handling and tuning: *Sim racing*. Winning by wrecking rivals with weapons: *Combat racing*. Dodging on a road that never ends: *Endless runner*.

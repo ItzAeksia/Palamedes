@@ -1,0 +1,65 @@
+# Less common names: D-F
+
+Made from [names.md](../names.md). Change that file, not this one.
+
+| If they say | They mean | Page |
+|---|---|---|
+| Blobber, DRPG | A team moving as one through a maze, seen through their eyes | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
+| Bullet hell, danmaku | The enemy's bullets fill the screen | [Bullet hell](../games/shooters/bullet-hell.md) |
+| D&D, Dungeons & Dragons, TTRPG, tabletop RPG | People telling a story together with rules and dice. Ask: a shared table for friends, or a game where the computer runs the rules? | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) or [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
+| darts, carrom | aiming at a board, turn by turn. This is the closest match | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
+| Dash game | serve a rush in the style of Diner Dash | [Time management](../games/building-and-management/time-management.md) |
+| daughter-raising sim | bringing up a child to a future job | [Raising sim](../games/life-and-simulation/raising-sim.md) |
+| DayZ-like | scavenge a big map where players can rob you | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |
+| deathmatch, free for all | everyone against everyone, most knockouts wins | [Arena shooter](../games/shooters/arena-shooter.md) |
+| defusal | stopping the planted bomb | [Tactical shooter](../games/shooters/tactical-shooter.md) |
+| Delta-v | how much change of speed your fuel can give | [Space sim](../games/vehicles/space-sim.md) |
+| destructible terrain | ground that shots blow holes in | [Artillery game](../games/shooters/artillery-game.md) |
+| Dice builder | builds up dice instead of cards | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
+| dice placement | put rolled dice into slots for actions | [Dice game](../games/cards-and-tabletop/dice-game.md) |
+| Docking | joining two spacecraft together | [Space sim](../games/vehicles/space-sim.md) |
+| dogfight | a close chase between aircraft | [Combat flight](../games/vehicles/combat-flight.md) |
+| dollmaker | make your own cartoon character from parts | [Dress-up / fashion game](../games/life-and-simulation/dress-up-fashion-game.md) |
+| door game | an old game played through a dial-up bulletin board | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
+| dot-eating game | Japanese name for eating dots in a maze | [Maze game](../games/action/maze-game.md) |
+| Drifting | sliding round a bend on purpose | [Arcade racing](../games/vehicles/arcade-racing.md) |
+| drop game | you parachute in and pick where to land | [Battle royale](../games/shooters/battle-royale.md) |
+| DTI | short name for Dress to Impress, a themed fashion show | [Dress-up / fashion game](../games/life-and-simulation/dress-up-fashion-game.md) |
+| dungeon (Zelda sense) | a self-contained puzzle area | [Action-adventure](../games/action/action-adventure.md) |
+| Economic sim | a game about markets, prices and profit | [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
+| eight-way aiming | shooting up, down, sideways and at slants | [Run and gun](../games/shooters/run-and-gun.md) |
+| Elite-like | a game in the style of Elite | [Space trading and combat](../games/vehicles/space-trading-and-combat.md) |
+| elixir | energy that refills and pays for cards | [Card battler](../games/cards-and-tabletop/card-battler.md) |
+| Emote | a character action such as waving | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
+| Endless jumper | Bounce upwards for as long as you can | Vertical jumper |
+| eurogame | resource and building board game with little luck | [Board game](../games/cards-and-tabletop/board-game.md) |
+| euroshmup | European style, often with health bars and shops | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
+| evolution sim | creatures change over generations | [Outbreak / ecosystem sim](../games/life-and-simulation/outbreak-ecosystem-sim.md) |
+| extract, exfil | getting out of the map alive with your loot | [Extraction shooter](../games/shooters/extraction-shooter.md) |
+| Extraction | Get in, grab loot, get out | [Extraction shooter](../games/shooters/extraction-shooter.md) |
+| F2P, IAP | Free to play, in-app purchase | |
+| Factorio-like | build a factory that runs itself | [Factory / automation](../games/building-and-management/factory-automation.md) |
+| falling sand game | drop materials and watch them react | [Physics sandbox](../games/life-and-simulation/physics-sandbox.md) |
+| farming loot | repeating a fight for the drops | [Looter shooter](../games/shooters/looter-shooter.md) |
+| fast travel | jumping straight to a place already found | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
+| FGC | fighting game community | [2D fighter](../games/action/2d-fighter.md) |
+| Five-a-side | small football with five on each team | [Football](../games/sport-and-fitness/football.md) |
+| fixed shooter | ship moves along the bottom of one screen | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
+| flipper | what many languages call pinball | [Pinball](../games/action/pinball.md) |
+| focus mode | hold a button to move slowly and see the weak spot | [Bullet hell](../games/shooters/bullet-hell.md) |
+| Fog of war | unseen parts of the map | [Real-time strategy](../games/strategy/real-time-strategy.md) |
+| Fog of war tool | hide parts of the map from players | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) |
+| food chain game | keep plants, prey and hunters in balance | [Outbreak / ecosystem sim](../games/life-and-simulation/outbreak-ecosystem-sim.md) |
+| Footy | British and Australian slang for football | [Football](../games/sport-and-fitness/football.md) |
+| force feedback | the steering wheel pushing back so you feel grip | [Sim racing](../games/vehicles/sim-racing.md) |
+| FPS | [First-person shooter](../games/shooters/first-person-shooter.md). It also means frames per second, which is how smooth a game runs | |
+| frag | old word for a knockout | [Arena shooter](../games/shooters/arena-shooter.md) |
+| free roam | go where you like | [Open-world action](../games/action/open-world-action.md) |
+| free-for-all | everyone against everyone in a minigame | [Party board game](../games/cards-and-tabletop/party-board-game.md) |
+| Fruit machine | British word for a slot machine | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |
+| full loot | you lose everything you carry when you die | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |
+| Fushigi no Dungeon | Japanese name of the Mystery Dungeon series | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |
+| Futsal | indoor small-sided football | [Football](../games/sport-and-fitness/football.md) |
+| GM mode, franchise mode | run the team inside a sports game | [Sports manager](../games/sport-and-fitness/sports-manager.md) |
+| squads, duos, solos | team sizes of about four, two or one | [Battle royale](../games/shooters/battle-royale.md) |
+| tank, healer, support, DPS | the usual team jobs in hero games | [Hero shooter](../games/shooters/hero-shooter.md) |

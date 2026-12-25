@@ -1,0 +1,55 @@
+# Games people name: B-C
+
+Made from [known-games.md](../known-games.md). Change that file, not this one.
+
+| Game | Looks like | Plays as |
+|---|---|---|
+| Backpack Battles | 2D bag of items | [Auto-battler](../games/strategy/auto-battler.md) |
+| Balatro | 2D cards | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
+| Baldur's Gate 3 | Detailed 3D, from above | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
+| Banished | 3D village from above | [City builder](../games/building-and-management/city-builder.md) |
+| Banjo-Kazooie | 3D cartoon, behind the character | [Collect-a-thon](../games/action/collect-a-thon.md) and [3D platformer](../games/action/3d-platformer.md) |
+| Bayonetta | 3D, behind the character | [Hack and slash](../games/action/hack-and-slash.md) |
+| Berzerk | 2D maze, from above, shooting | [Maze game](../games/action/maze-game.md) |
+| BitLife | 2D text and buttons | [Life sim](../games/life-and-simulation/life-sim.md), choice-based |
+| Black & White | 3D, a hand over the land | [God game](../games/strategy/god-game.md) |
+| Blazing Chrome | 2D pixel art, from the side | [Run and gun](../games/shooters/run-and-gun.md) |
+| Bloodborne | 3D, behind the character | [Soulslike](../games/action/soulslike.md) |
+| Bloons TD | 2D, from above | [Tower defence](../games/strategy/tower-defence.md) |
+| Blue Archive | 3D anime squads | [Hero collector](../games/role-playing/hero-collector.md) |
+| BonziBuddy | a talking purple gorilla on the desktop | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
+| Borderlands | 3D cartoon-outlined, through the eyes | [Looter shooter](../games/shooters/looter-shooter.md) and [First-person shooter](../games/shooters/first-person-shooter.md) |
+| Boyfriend Dungeon | 3D fighting from above, 2D portraits | [Dating sim](../games/life-and-simulation/dating-sim.md) and [Action RPG](../games/role-playing/action-rpg.md) |
+| Braid | 2D painted, from the side | [Puzzle platformer](../games/action/puzzle-platformer.md) |
+| Brawl Stars | 3D cartoon, from above | [Top-down / twin-stick shooter](../games/shooters/top-down-twin-stick-shooter.md), online teams |
+| Brawlhalla | 2D, from the side | [Platform fighter](../games/action/platform-fighter.md) |
+| Breakout | 2D, single screen | [Brick breaker](../games/action/brick-breaker.md) |
+| Brogue | coloured letters, from above | [Traditional roguelike](../games/role-playing/traditional-roguelike.md) |
+| Burnout | fast 3D with crashes, from behind | [Arcade racing](../games/vehicles/arcade-racing.md) |
+| Call of Duty | Realistic 3D, through the eyes | [First-person shooter](../games/shooters/first-person-shooter.md) |
+| Call of Duty: Warzone | 3D realistic, through the eyes | [Battle royale](../games/shooters/battle-royale.md) and [First-person shooter](../games/shooters/first-person-shooter.md) |
+| Candy Crush | 2D board | [Match-3 and tile matching](../games/puzzle-and-quick-games/match-3-and-tile-matching.md) |
+| Catan | hexagon map from above | [Board game](../games/cards-and-tabletop/board-game.md) |
+| Caves of Qud | 2D tiles, from above | [Traditional roguelike](../games/role-playing/traditional-roguelike.md) |
+| Celeste | 2D pixel art, from the side | [2D platformer](../games/action/2d-platformer.md), precise and hard |
+| Chess | flat or 3D board from above | [Board game](../games/cards-and-tabletop/board-game.md) |
+| Cities: Skylines | 3D, from above | [City builder](../games/building-and-management/city-builder.md) |
+| Civilization | Map from above | [4X](../games/strategy/4x.md) |
+| Clash of Clans | 3D cartoon, from above | [Base building](../games/building-and-management/base-building.md) and [Real-time strategy](../games/strategy/real-time-strategy.md), online |
+| Clash Royale | 3D cartoon, from above | [Card battler](../games/cards-and-tabletop/card-battler.md) with real-time fights |
+| Club Penguin | 2D cartoon rooms | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
+| Combat Mission | 3D battlefield, turns | [Wargame](../games/strategy/wargame.md) |
+| Command & Conquer | from above, modern war | [Real-time strategy](../games/strategy/real-time-strategy.md) |
+| Commandos | 2D, from above at an angle | [Real-time tactics](../games/strategy/real-time-tactics.md) and [Stealth](../games/action/stealth.md) |
+| Contra | 2D, from the side | [Run and gun](../games/shooters/run-and-gun.md) |
+| Cook, Serve, Delicious! | 2D | [Cooking game](../games/life-and-simulation/cooking-game.md) |
+| Cookie Clicker | 2D page | [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
+| Cooking Mama | 2D cartoon | [Cooking game](../games/life-and-simulation/cooking-game.md) |
+| Counter-Strike | Realistic 3D, through the eyes | [Tactical shooter](../games/shooters/tactical-shooter.md) |
+| Crash Bandicoot | 3D, behind the character | [3D platformer](../games/action/3d-platformer.md) |
+| Crash Team Racing | 3D cartoon, behind the kart | [Kart racing](../games/vehicles/kart-racing.md) |
+| Crazy Taxi | 3D city, from behind the car | [Arcade racing](../games/vehicles/arcade-racing.md) and [Arcade score-chaser](../games/action/arcade-score-chaser.md) |
+| Crusader Kings | map from above, characters and families | [Grand strategy](../games/strategy/grand-strategy.md) |
+| Cuphead | 2D cartoon, from the side | [Run and gun](../games/shooters/run-and-gun.md) and [Boss rush](../games/action/boss-rush.md) |
+| The Battle for Wesnoth | 2D hex map from above | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
+| The Binding of Isaac | 2D, from above | [Action roguelite](../games/role-playing/action-roguelite.md) |

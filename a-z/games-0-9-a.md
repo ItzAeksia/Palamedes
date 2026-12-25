@@ -1,0 +1,26 @@
+# Games people name: 0-9 and A
+
+Made from [known-games.md](../known-games.md). Change that file, not this one.
+
+| Game | Looks like | Plays as |
+|---|---|---|
+| 3D Monster Maze | 3D maze, through the eyes | [Maze game](../games/action/maze-game.md) and Hide-and-escape horror |
+| 3D Pinball: Space Cadet | 3D table, from above at an angle | [Pinball](../games/action/pinball.md) |
+| 8 Ball Pool | 2D table from above | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
+| A Hat in Time | 3D, behind the character | [3D platformer](../games/action/3d-platformer.md) and [Collect-a-thon](../games/action/collect-a-thon.md) |
+| A Short Hike | chunky 3D, from above and behind | [Cosy game](../games/life-and-simulation/cosy-game.md) and [Collect-a-thon](../games/action/collect-a-thon.md) |
+| Ace Combat | 3D jets, from behind or the cockpit | [Combat flight](../games/vehicles/combat-flight.md) |
+| Advance Wars | 2D, grid from above | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
+| Against the Storm | 3D settlement from above | [City builder](../games/building-and-management/city-builder.md) and [Action roguelite](../games/role-playing/action-roguelite.md) |
+| Age of Empires | from above at an angle, historical | [Real-time strategy](../games/strategy/real-time-strategy.md) |
+| Age of Wonders | fantasy map from above | [4X](../games/strategy/4x.md) |
+| Among Us | Simple 2D, from above | [Social deduction](../games/social-and-party/social-deduction.md) |
+| Angry Birds | 2D, from the side | Physics puzzle |
+| Animal Crossing | Cute 3D, from above | [Life sim](../games/life-and-simulation/life-sim.md) |
+| Apex Legends | 3D, through the eyes | [Battle royale](../games/shooters/battle-royale.md) and [Hero shooter](../games/shooters/hero-shooter.md) |
+| ARC Raiders | 3D, behind the character | [Extraction shooter](../games/shooters/extraction-shooter.md) and [Third-person shooter](../games/shooters/third-person-shooter.md) |
+| Arkanoid | 2D, single screen | [Brick breaker](../games/action/brick-breaker.md) |
+| Arma 3 | 3D realistic, through or behind the eyes | [Tactical shooter](../games/shooters/tactical-shooter.md) |
+| Armored Core | 3D, behind the robot | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
+| Artifact | 3D board with three lanes | [Card battler](../games/cards-and-tabletop/card-battler.md) |
+| Assetto Corsa | realistic 3D, from the driver's seat | [Sim racing](../games/vehicles/sim-racing.md) |

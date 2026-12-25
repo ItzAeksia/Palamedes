@@ -1,0 +1,65 @@
+# Less common names: T-Z
+
+Made from [names.md](../names.md). Change that file, not this one.
+
+| If they say | They mean | Page |
+|---|---|---|
+| CCG, TCG | Collectible or trading card game | |
+| D&D, Dungeons & Dragons, TTRPG, tabletop RPG | People telling a story together with rules and dice. Ask: a shared table for friends, or a game where the computer runs the rules? | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) or [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
+| Musou, Warriors-like, 1 vs 1000 | One hero against huge crowds | [Crowd battler](../games/action/crowd-battler.md) |
+| SRPG, TRPG | Role-playing on a grid | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
+| tableau | the main spread of cards on the table | [Solitaire](../games/cards-and-tabletop/solitaire.md) |
+| tactical pause | stop the action to give orders | [Real-time tactics](../games/strategy/real-time-tactics.md) |
+| takedown | wrecking a rival by ramming them | [Combat racing](../games/vehicles/combat-racing.md) |
+| tank and healer | one who soaks hits and one who restores health | [Party-based RPG](../games/role-playing/party-based-rpg.md) |
+| tank duel | two tanks firing over hills in turns | [Artillery game](../games/shooters/artillery-game.md) |
+| tank, healer, support, DPS | the usual team jobs in hero games | [Hero shooter](../games/shooters/hero-shooter.md) |
+| taskbar game | tiny game along the bottom of the screen | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
+| TATE mode | screen turned upright for vertical shooters | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
+| TBS | [Turn-based strategy](../games/strategy/turn-based-strategy.md) | |
+| TD | [Tower defence](../games/strategy/tower-defence.md) | |
+| tech tree | research that unlocks more research | [4X](../games/strategy/4x.md) |
+| telegraph | the warning a boss gives before attacking | [Boss rush](../games/action/boss-rush.md) |
+| terraforming | reshaping the land | [God game](../games/strategy/god-game.md) |
+| the zone, the storm, the circle | the shrinking safe area | [Battle royale](../games/shooters/battle-royale.md) |
+| Themepark MMO | Online world with lots of ready-made quests | [MMO](../games/role-playing/mmo.md) |
+| tidying game | put things away and arrange a room | [Cosy game](../games/life-and-simulation/cosy-game.md) |
+| tilt | penalty for shaking the table too hard | [Pinball](../games/action/pinball.md) |
+| time-rewind platformer | you wind time back to solve rooms | [Puzzle platformer](../games/action/puzzle-platformer.md) |
+| Tower offence, reverse tower defence | You send the attackers | [Tower defence](../games/strategy/tower-defence.md) |
+| Town builder | city builder on a smaller scale | [City builder](../games/building-and-management/city-builder.md) |
+| Toy builder | build pretty towns with no goals or losing | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md). If it's a town, [City builder](../games/building-and-management/city-builder.md) |
+| TPP | third-person view, a word used in phone shooters | [Third-person shooter](../games/shooters/third-person-shooter.md) |
+| TPS | [Third-person shooter](../games/shooters/third-person-shooter.md) | |
+| Train tycoon | build a railway business | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) |
+| trajectory | the curved path a shot takes | [Artillery game](../games/shooters/artillery-game.md) |
+| trick game | score points by doing stunts | [Skateboarding and extreme sports](../games/sport-and-fitness/skateboarding-and-extreme-sports.md) |
+| tsumo | winning on a tile you drew yourself | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
+| TTS | short for Tabletop Simulator | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) |
+| tube shooter | ship circles the edge of a tunnel | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
+| turret | a gun that stays put and fires by itself | [Base building](../games/building-and-management/base-building.md) |
+| Turtling | hiding behind defences | [Real-time strategy](../games/strategy/real-time-strategy.md) |
+| twitch shooter | relies on very fast reactions | [Retro shooter](../games/shooters/retro-shooter.md) |
+| UGC | things players make themselves | [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |
+| UI, HUD | Menus and screens, the information shown while playing | |
+| ult, ultimate | big power that charges up | [Hero shooter](../games/shooters/hero-shooter.md) |
+| versus fighter | one-on-one fighting game | [2D fighter](../games/action/2d-fighter.md) |
+| vet game | being an animal doctor | [Medical sim](../games/life-and-simulation/medical-sim.md) |
+| view cone, vision cone | the wedge a guard can see | [Stealth](../games/action/stealth.md) |
+| VN | [Visual novel](../games/story/visual-novel.md) | |
+| VR, AR | Virtual reality, augmented reality | |
+| VTT | short for virtual tabletop | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) |
+| wanted level | how hard the police chase you | [Open-world action](../games/action/open-world-action.md) |
+| WeGo | both sides give orders, then they happen together | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
+| wholesome game | gentle, kind game | [Cosy game](../games/life-and-simulation/cosy-game.md) |
+| wide or tall | many small towns or a few big ones | [4X](../games/strategy/4x.md) |
+| wilderness survival | stay alive out in nature | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |
+| winnable deal | a shuffle that can be solved | [Solitaire](../games/cards-and-tabletop/solitaire.md) |
+| wipe | everyone's items and progress are reset | [Extraction shooter](../games/shooters/extraction-shooter.md) |
+| Worms-like | teams of creatures taking turns to fire | [Artillery game](../games/shooters/artillery-game.md) |
+| WRPG | Western-style role-playing game | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
+| XCOM-like | squad tactics with dice and a home base | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
+| XP, HP, MP | Experience, health, magic points | |
+| yaku | a pattern needed to win in Japanese mahjong | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
+| Zelda-like, Zelda clone | explore, puzzle and fight like Zelda | [Action-adventure](../games/action/action-adventure.md) |
+| zone of control | spaces next to a unit that slow enemies | [Wargame](../games/strategy/wargame.md) |

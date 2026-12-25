@@ -1,0 +1,62 @@
+# Less common names: S
+
+Made from [names.md](../names.md). Change that file, not this one.
+
+| If they say | They mean | Page |
+|---|---|---|
+| ball launcher, shoot the balls at numbered blocks | aim a stream of balls at blocks with numbers | [Brick breaker](../games/action/brick-breaker.md) |
+| Belt scroller, slash 'em up | Beat 'em up, or one with weapons | [Beat 'em up](../games/action/beat-em-up.md) |
+| billiards, snooker | table games played with a cue | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
+| pulls, summons | tries at getting a random character | [Hero collector](../games/role-playing/hero-collector.md) |
+| Sandbox MMO | Online world where players make their own goals | [MMO](../games/role-playing/mmo.md) |
+| satisfying game | tidy, soothing tasks that feel good to finish | [Hobby sim](../games/life-and-simulation/hobby-sim.md) |
+| save scumming | reloading until the dice go your way | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
+| Schmup, STG | Shoot 'em up | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
+| score attack | a mode or game where the aim is the biggest score | [Arcade score-chaser](../games/action/arcade-score-chaser.md) |
+| screenmate | old word for a desktop pet | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
+| search action | another name for a Metroidvania | [Metroidvania](../games/action/metroidvania.md) |
+| search and destroy | one team plants a bomb, one stops it, no respawns | [Tactical shooter](../games/shooters/tactical-shooter.md) |
+| set piece | a big staged event in a level | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
+| Shanghai | old name for pair-matching mahjong | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
+| shimeji | little character that climbs about your screen | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
+| sidestep | moving toward or away from the screen to dodge | [3D fighter](../games/action/3d-fighter.md) |
+| Signal box game | setting signals and points for trains | [Train sim](../games/vehicles/train-sim.md) |
+| Simcade | halfway between arcade and realistic | [Arcade racing](../games/vehicles/arcade-racing.md) |
+| simpit | a home-built pretend cockpit | [Flight sim](../games/vehicles/flight-sim.md) |
+| Simulation RPG | Japanese name for tactical RPG | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
+| Smash clone | a game like Super Smash Bros. | [Platform fighter](../games/action/platform-fighter.md) |
+| Smash-like | friendlier form of Smash clone | [Platform fighter](../games/action/platform-fighter.md) |
+| snap | doubling the stakes mid-match | [Card battler](../games/cards-and-tabletop/card-battler.md) |
+| snapping | pieces jumping neatly into line | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) |
+| sneak-'em-up | stealth game | [Stealth](../games/action/stealth.md) |
+| snowballing | the leader keeps pulling further ahead | [4X](../games/strategy/4x.md) |
+| Social casino | casino games played with pretend chips | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |
+| social stealth | hiding by blending into crowds or in disguise | [Stealth](../games/action/stealth.md) |
+| Software toy | a play thing with no set way to win | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md). If it's a town, [City builder](../games/building-and-management/city-builder.md) |
+| Souls clone | a game copying Dark Souls | [Soulslike](../games/action/soulslike.md) |
+| Soulsborne | FromSoftware's Souls games and close relatives | [Soulslike](../games/action/soulslike.md) |
+| soulslite | a gentler soulslike | [Soulslike](../games/action/soulslike.md) |
+| Soulsvania, Hollowlike | Metroidvania with careful, hard fights | [Metroidvania](../games/action/metroidvania.md) |
+| Sound novel | A story led by sound and text | [Visual novel](../games/story/visual-novel.md) |
+| Space trader | fly, buy low and sell high | [Space trading and combat](../games/vehicles/space-trading-and-combat.md) |
+| Spectacle fighter, character action | Stylish combos in 3D | [Hack and slash](../games/action/hack-and-slash.md) |
+| Spire-like | a game in the style of Slay the Spire | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
+| split screen | two players sharing one screen | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
+| squads, duos, solos | team sizes of about four, two or one | [Battle royale](../games/shooters/battle-royale.md) |
+| SRPG, TRPG | Role-playing on a grid | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
+| stash | your store of items between trips | [Extraction shooter](../games/shooters/extraction-shooter.md) |
+| stat raiser | you plan activities to push numbers up | [Raising sim](../games/life-and-simulation/raising-sim.md) |
+| step dungeon crawler | moving one square at a time through a maze | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
+| Story generator | a game built to produce unplanned stories | [Colony sim](../games/building-and-management/colony-sim.md) |
+| Stranded or island game | Survive after a crash or shipwreck | [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) |
+| streetball | street basketball with few rules and flashy moves | [Basketball](../games/sport-and-fitness/basketball.md) |
+| study sim | very detailed sim where you learn every switch | [Flight sim](../games/vehicles/flight-sim.md) |
+| Subsim | a submarine simulator | [Naval and sailing](../games/vehicles/naval-and-sailing.md) |
+| superhero game | a theme, so ask what they mostly do | [Open-world action](../games/action/open-world-action.md) |
+| Supply chain game | plan how goods get from place to place | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) |
+| surgery sim | doing operations step by step | [Medical sim](../games/life-and-simulation/medical-sim.md) |
+| Survival city builder | keep a town alive through cold or hunger | [City builder](../games/building-and-management/city-builder.md) |
+| swipe choices | left or right to answer each request | [Political / government sim](../games/strategy/political-government-sim.md) |
+| synergy | a bonus for matching fighters | [Auto-battler](../games/strategy/auto-battler.md) |
+| tank, healer, support, DPS | the usual team jobs in hero games | [Hero shooter](../games/shooters/hero-shooter.md) |
+| the zone, the storm, the circle | the shrinking safe area | [Battle royale](../games/shooters/battle-royale.md) |

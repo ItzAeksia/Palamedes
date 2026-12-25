@@ -2,6 +2,10 @@
 
 The main names for each type are in [index.md](index.md). This page covers slang, sub-types and older words. If a word isn't here or in the index, look it up. Don't guess.
 
+**This list is long, so don't read it all.** Search it for the word, or open the page for its first letter:
+
+[0-9 and A](a-z/names-0-9-a.md) · [B-C](a-z/names-b-c.md) · [D-F](a-z/names-d-f.md) · [G-K](a-z/names-g-k.md) · [L-O](a-z/names-l-o.md) · [P-R](a-z/names-p-r.md) · [S](a-z/names-s.md) · [T-Z](a-z/names-t-z.md)
+
 | If they say | They mean | Page |
 |---|---|---|
 | 100% run | finding every single thing in a game | [Collect-a-thon](games/action/collect-a-thon.md) |
@@ -14,10 +18,13 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | ADS | aiming down the gun's sights | [Tactical shooter](games/shooters/tactical-shooter.md) |
 | Advance Wars-like | small grid battles with units and capturing towns | [Turn-based strategy](games/strategy/turn-based-strategy.md) |
 | alts | extra accounts owned by one person | [Text or chat-bot RPG](games/role-playing/text-or-chat-bot-rpg.md) |
+| American football, NFL | throwing and running plays with helmets and pads, not soccer | [Team sports](games/sport-and-fitness/team-sports.md) |
 | anime fighter, air dasher | fast, one-on-one anime-style fighting with mid-air dashes. If they want teams or levelling up, ask first | [2D fighter](games/action/2d-fighter.md) |
 | Ant farm game | watch little workers live and give them jobs | [Colony sim](games/building-and-management/colony-sim.md) |
+| anti-gravity combat racer | floating craft racing with weapons | [Combat racing](games/vehicles/combat-racing.md) |
 | Anti-gravity racer | hovering futuristic racing craft | [Arcade racing](games/vehicles/arcade-racing.md) |
 | approval rating | how many people back you | [Political / government sim](games/strategy/political-government-sim.md) |
+| Arcade sports | quick, exaggerated sport with few rules | [Team sports](games/sport-and-fitness/team-sports.md) |
 | arena fighter | free-moving 3D fighter, often anime | [3D fighter](games/action/3d-fighter.md) |
 | ARTS | another name for MOBA | [MOBA](games/strategy/moba.md) |
 | Asymmetrical, 1v4 | One strong player against a group | One hunter against many |
@@ -33,26 +40,33 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | ball launcher, shoot the balls at numbered blocks | aim a stream of balls at blocks with numbers | [Brick breaker](games/action/brick-breaker.md) |
 | banner | a limited-time set of characters you can pull | [Hero collector](games/role-playing/hero-collector.md) |
 | Battle map | shared grid map with pieces for fights | [Virtual tabletop](games/cards-and-tabletop/virtual-tabletop.md) |
+| beach volleyball | volleyball on sand with small teams | [Cricket, rugby and volleyball](games/sport-and-fitness/cricket-rugby-and-volleyball.md) |
 | Belt scroller, slash 'em up | Beat 'em up, or one with weapons | [Beat 'em up](games/action/beat-em-up.md) |
 | benched | left out of the current team | [Party-based RPG](games/role-playing/party-based-rpg.md) |
+| billiards, snooker | table games played with a cue | [Golf, pool and bowling](games/sport-and-fitness/golf-pool-and-bowling.md) |
 | Blobber, DRPG | A team moving as one through a maze, seen through their eyes | [Dungeon crawler](games/role-playing/dungeon-crawler.md) |
 | blobbing | one country swallowing its neighbours | [Grand strategy](games/strategy/grand-strategy.md) |
 | block kuzushi | Japanese name, meaning block breaking | [Brick breaker](games/action/brick-breaker.md) |
 | Blueprint | a saved design you can stamp down again | [Factory / automation](games/building-and-management/factory-automation.md) |
 | bonfire game | die, rest at safe points, try again | [Soulslike](games/action/soulslike.md) |
 | bonus star | end prize that can flip the winner | [Party board game](games/cards-and-tabletop/party-board-game.md) |
+| booking sim | you plan wrestling shows and storylines | [Sports manager](games/sport-and-fitness/sports-manager.md) |
 | Boomer shooter, movement shooter | Fast, old-style shooting | [Retro shooter](games/shooters/retro-shooter.md) |
 | booster pack | a sealed random bundle of cards | [Trading card game](games/cards-and-tabletop/trading-card-game.md) |
 | boss game | a game that is almost all boss fights | [Boss rush](games/action/boss-rush.md) |
+| Broadside | firing every cannon on one side | [Naval and sailing](games/vehicles/naval-and-sailing.md) |
 | build engine game | 90s style like Duke Nukem 3D | [Retro shooter](games/shooters/retro-shooter.md) |
 | Bullet heaven | Your weapons fill the screen | [Survivors-like](games/shooters/survivors-like.md) |
 | Bullet hell, danmaku | The enemy's bullets fill the screen | [Bullet hell](games/shooters/bullet-hell.md) |
 | bullet sponge | an enemy that takes far too many hits | [Looter shooter](games/shooters/looter-shooter.md) |
 | Business empire game | grow a small company into a giant | [Tycoon / business sim](games/building-and-management/tycoon-business-sim.md) |
+| Cab view | seen from the driver's seat | [Train sim](games/vehicles/train-sim.md) |
 | car combat | cars with weapons trying to wreck each other | [Vehicle and mech combat](games/shooters/vehicle-and-mech-combat.md) |
+| Car football | cars hitting a giant ball into a goal | [Team sports](games/sport-and-fitness/team-sports.md) |
 | caravan mode | a short timed contest for the highest score | [Arcade score-chaser](games/action/arcade-score-chaser.md) |
 | catch-up | small help for whoever is last | [Party board game](games/cards-and-tabletop/party-board-game.md) |
 | Chaining | bonus for doing one kind of job in a row | [Time management](games/building-and-management/time-management.md) |
+| champ man | old nickname for Championship Manager, a football manager game | [Sports manager](games/sport-and-fitness/sports-manager.md) |
 | cheesing | beating a fight with a cheap trick | [Dungeon crawler](games/role-playing/dungeon-crawler.md) |
 | chicken dinner | slang for winning a battle royale | [Battle royale](games/shooters/battle-royale.md) |
 | civ-like | a game in the style of Civilization | [4X](games/strategy/4x.md) |
@@ -69,6 +83,8 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | cooldown | a wait before you can do something again | [Text or chat-bot RPG](games/role-playing/text-or-chat-bot-rpg.md) |
 | corridor shooter | old word for shooting through hallways | [Retro shooter](games/shooters/retro-shooter.md) |
 | cover shooter | shooting built around hiding behind things | [Third-person shooter](games/shooters/third-person-shooter.md) |
+| crazy golf, putt-putt | mini golf with obstacles | [Golf, pool and bowling](games/sport-and-fitness/golf-pool-and-bowling.md) |
+| creative mode | build freely with unlimited pieces and no danger | [Creative / building sandbox](games/survival-and-sandbox/creative-building-sandbox.md) |
 | crowd combat | fighting huge numbers of weak enemies at once | [Crowd battler](games/action/crowd-battler.md) |
 | CRPG | old-style computer role-playing with choices and rules | [Classic computer RPG](games/role-playing/classic-computer-rpg.md) |
 | CRT | combat results table used with dice | [Wargame](games/strategy/wargame.md) |
@@ -76,14 +92,18 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | cute 'em up | bright, silly-looking shmup | [Shoot 'em up](games/shooters/shoot-em-up.md) |
 | cyber pet | old word for a pet on a screen or keyring | [Virtual pet](games/life-and-simulation/virtual-pet.md) |
 | D&D, Dungeons & Dragons, TTRPG, tabletop RPG | People telling a story together with rules and dice. Ask: a shared table for friends, or a game where the computer runs the rules? | [Virtual tabletop](games/cards-and-tabletop/virtual-tabletop.md) or [Classic computer RPG](games/role-playing/classic-computer-rpg.md) |
+| darts, carrom | aiming at a board, turn by turn. This is the closest match | [Golf, pool and bowling](games/sport-and-fitness/golf-pool-and-bowling.md) |
 | Dash game | serve a rush in the style of Diner Dash | [Time management](games/building-and-management/time-management.md) |
 | daughter-raising sim | bringing up a child to a future job | [Raising sim](games/life-and-simulation/raising-sim.md) |
 | DayZ-like | scavenge a big map where players can rob you | [Open-world survival](games/survival-and-sandbox/open-world-survival.md) |
 | deathmatch, free for all | everyone against everyone, most knockouts wins | [Arena shooter](games/shooters/arena-shooter.md) |
 | defusal | stopping the planted bomb | [Tactical shooter](games/shooters/tactical-shooter.md) |
+| Delta-v | how much change of speed your fuel can give | [Space sim](games/vehicles/space-sim.md) |
 | destructible terrain | ground that shots blow holes in | [Artillery game](games/shooters/artillery-game.md) |
 | Dice builder | builds up dice instead of cards | [Roguelike deck-builder](games/cards-and-tabletop/roguelike-deck-builder.md) |
 | dice placement | put rolled dice into slots for actions | [Dice game](games/cards-and-tabletop/dice-game.md) |
+| Docking | joining two spacecraft together | [Space sim](games/vehicles/space-sim.md) |
+| dogfight | a close chase between aircraft | [Combat flight](games/vehicles/combat-flight.md) |
 | dollmaker | make your own cartoon character from parts | [Dress-up / fashion game](games/life-and-simulation/dress-up-fashion-game.md) |
 | door game | an old game played through a dial-up bulletin board | [Text or chat-bot RPG](games/role-playing/text-or-chat-bot-rpg.md) |
 | dot-eating game | Japanese name for eating dots in a maze | [Maze game](games/action/maze-game.md) |
@@ -93,6 +113,7 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | dungeon (Zelda sense) | a self-contained puzzle area | [Action-adventure](games/action/action-adventure.md) |
 | Economic sim | a game about markets, prices and profit | [Tycoon / business sim](games/building-and-management/tycoon-business-sim.md) |
 | eight-way aiming | shooting up, down, sideways and at slants | [Run and gun](games/shooters/run-and-gun.md) |
+| Elite-like | a game in the style of Elite | [Space trading and combat](games/vehicles/space-trading-and-combat.md) |
 | elixir | energy that refills and pays for cards | [Card battler](games/cards-and-tabletop/card-battler.md) |
 | Emote | a character action such as waving | [Social hangout world](games/social-and-party/social-hangout-world.md) |
 | Endless jumper | Bounce upwards for as long as you can | Vertical jumper |
@@ -106,32 +127,42 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | farming loot | repeating a fight for the drops | [Looter shooter](games/shooters/looter-shooter.md) |
 | fast travel | jumping straight to a place already found | [Open-world RPG](games/role-playing/open-world-rpg.md) |
 | FGC | fighting game community | [2D fighter](games/action/2d-fighter.md) |
+| Five-a-side | small football with five on each team | [Football](games/sport-and-fitness/football.md) |
 | fixed shooter | ship moves along the bottom of one screen | [Shoot 'em up](games/shooters/shoot-em-up.md) |
 | flipper | what many languages call pinball | [Pinball](games/action/pinball.md) |
 | focus mode | hold a button to move slowly and see the weak spot | [Bullet hell](games/shooters/bullet-hell.md) |
 | Fog of war | unseen parts of the map | [Real-time strategy](games/strategy/real-time-strategy.md) |
 | Fog of war tool | hide parts of the map from players | [Virtual tabletop](games/cards-and-tabletop/virtual-tabletop.md) |
 | food chain game | keep plants, prey and hunters in balance | [Outbreak / ecosystem sim](games/life-and-simulation/outbreak-ecosystem-sim.md) |
+| Footy | British and Australian slang for football | [Football](games/sport-and-fitness/football.md) |
+| force feedback | the steering wheel pushing back so you feel grip | [Sim racing](games/vehicles/sim-racing.md) |
 | frag | old word for a knockout | [Arena shooter](games/shooters/arena-shooter.md) |
 | free roam | go where you like | [Open-world action](games/action/open-world-action.md) |
 | free-for-all | everyone against everyone in a minigame | [Party board game](games/cards-and-tabletop/party-board-game.md) |
 | Fruit machine | British word for a slot machine | [Casino-style games](games/cards-and-tabletop/casino-style-games.md) |
 | full loot | you lose everything you carry when you die | [Open-world survival](games/survival-and-sandbox/open-world-survival.md) |
 | Fushigi no Dungeon | Japanese name of the Mystery Dungeon series | [Mystery dungeon](games/role-playing/mystery-dungeon.md) |
+| Futsal | indoor small-sided football | [Football](games/sport-and-fitness/football.md) |
 | Gacha | Collect characters by chance | [Hero collector](games/role-playing/hero-collector.md) |
 | galge | Japanese word for romance games with female love interests | [Dating sim](games/life-and-simulation/dating-sim.md) |
 | gambit | a simple if-this-then-that order for a team-mate | [Party-based RPG](games/role-playing/party-based-rpg.md) |
 | Ganking | ambushing a player with teammates | [MOBA](games/strategy/moba.md) |
 | gear fear | being too scared to use your good kit | [Extraction shooter](games/shooters/extraction-shooter.md) |
 | ghost run | finishing without ever being seen | [Stealth](games/action/stealth.md) |
+| GM mode, franchise mode | run the team inside a sports game | [Sports manager](games/sport-and-fitness/sports-manager.md) |
 | god roll | a gun that got the best possible random stats | [Looter shooter](games/shooters/looter-shooter.md) |
 | grazing | points for letting bullets nearly touch you | [Bullet hell](games/shooters/bullet-hell.md) |
+| Gridiron | another word for American football | [Team sports](games/sport-and-fitness/team-sports.md) |
+| grind | sliding along a rail or ledge | [Skateboarding and extreme sports](games/sport-and-fitness/skateboarding-and-extreme-sports.md) |
 | grognard | a veteran wargame fan | [Wargame](games/strategy/wargame.md) |
 | GSG | short for grand strategy game | [Grand strategy](games/strategy/grand-strategy.md) |
 | GTA-like, GTA clone | an open city with driving and crime | [Open-world action](games/action/open-world-action.md) |
+| gully cricket | informal street cricket | [Cricket, rugby and volleyball](games/sport-and-fitness/cricket-rugby-and-volleyball.md) |
 | hack and slay, HnS | hack and slash | [Hack and slash](games/action/hack-and-slash.md) |
+| Haulage | moving goods by road for pay | [Truck and driving sim](games/vehicles/truck-and-driving-sim.md) |
 | hex and counter | unit tokens on a map of six-sided spaces | [Wargame](games/strategy/wargame.md) |
 | hex, hexes | six-sided map squares | [Turn-based strategy](games/strategy/turn-based-strategy.md) |
+| hoops | basketball | [Basketball](games/sport-and-fitness/basketball.md) |
 | hospital tycoon | building and running a hospital for money | [Medical sim](games/life-and-simulation/medical-sim.md) |
 | Hot seat, pass and play | Sharing one device and taking turns | [Board game](games/cards-and-tabletop/board-game.md) or [Turn-based strategy](games/strategy/turn-based-strategy.md) |
 | hub world | a central area that leads to all the others | [Collect-a-thon](games/action/collect-a-thon.md) |
@@ -144,6 +175,7 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | Incremental | Numbers that grow and grow | [Idle / clicker](games/puzzle-and-quick-games/idle-clicker.md) |
 | indirect control | you change the world, people decide what to do | [God game](games/strategy/god-game.md) |
 | Infinity Engine game | 1990s style like the first Baldur's Gate | [Classic computer RPG](games/role-playing/classic-computer-rpg.md) |
+| item box | a pick-up that gives a random helper or trap | [Kart racing](games/vehicles/kart-racing.md) |
 | Job system | swap a character's class to learn skills | [Tactical RPG](games/role-playing/tactical-rpg.md) |
 | juggle | hitting an opponent again while they are in the air | [3D fighter](games/action/3d-fighter.md) |
 | juggling | keeping an enemy in the air with hits | [Hack and slash](games/action/hack-and-slash.md) |
@@ -156,13 +188,17 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | Lane | a path between the two bases | [MOBA](games/strategy/moba.md) |
 | lane battler | fights split into side-by-side strips | [Card battler](games/cards-and-tabletop/card-battler.md) |
 | launcher | a hit that throws an enemy into the air | [Hack and slash](games/action/hack-and-slash.md) |
+| level editor, level maker | a tool for building your own stages | [User-made games platform](games/survival-and-sandbox/user-made-games-platform.md) |
 | level scaling | enemies growing as you do | [Open-world RPG](games/role-playing/open-world-rpg.md) |
 | light gun game | shooting by pointing a toy gun at the screen | [On-rails shooter](games/shooters/on-rails-shooter.md) |
 | Line drawing game | draw transit lines to carry passengers | [Transport and logistics](games/building-and-management/transport-and-logistics.md) |
 | living card game | cards sold in fixed groups, no random packs | [Trading card game](games/cards-and-tabletop/trading-card-game.md) |
 | location test | trying an arcade machine on real players before release | [Run and gun](games/shooters/run-and-gun.md) |
+| lock on | the missile has fixed on a target | [Combat flight](games/vehicles/combat-flight.md) |
+| Loco | short for locomotive, the engine | [Train sim](games/vehicles/train-sim.md) |
 | loot box | a paid or earned box with random items | [Looter shooter](games/shooters/looter-shooter.md) |
 | Looter | Any game about finding better gear | [Action RPG](games/role-playing/action-rpg.md) |
+| Lorry game | British word for a truck driving game | [Truck and driving sim](games/vehicles/truck-and-driving-sim.md) |
 | love meter | the score for how much someone likes you | [Dating sim](games/life-and-simulation/dating-sim.md) |
 | makeover game | change someone's hair, make-up and clothes | [Dress-up / fashion game](games/life-and-simulation/dress-up-fashion-game.md) |
 | mana | the energy that pays for powers | [God game](games/strategy/god-game.md) |
@@ -170,6 +206,7 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | manic shooter | old word for very bullet-heavy shooters | [Bullet hell](games/shooters/bullet-hell.md) |
 | map painting | taking land so your colour spreads | [Grand strategy](games/strategy/grand-strategy.md) |
 | mascot platformer | jumping game led by a cartoon hero | [3D platformer](games/action/3d-platformer.md) |
+| mascot racer | racing with cartoon characters | [Kart racing](games/vehicles/kart-racing.md) |
 | masocore | a game built to be brutally hard | [Precision platformer](games/action/precision-platformer.md) |
 | maze chase | eating or collecting in a maze while being chased | [Maze game](games/action/maze-game.md) |
 | Maze TD | Tower defence where you build the maze | [Tower defence](games/strategy/tower-defence.md) |
@@ -178,11 +215,13 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | Metaverse | a loose word for shared online worlds | [Social hangout world](games/social-and-party/social-hangout-world.md) |
 | Micro and macro | controlling units finely, and running the economy | [Real-time strategy](games/strategy/real-time-strategy.md) |
 | Milsim | Very realistic military shooting | [Tactical shooter](games/shooters/tactical-shooter.md) |
+| MMA | mixed martial arts, punching and grappling | [Boxing and wrestling](games/sport-and-fitness/boxing-and-wrestling.md) |
 | model building game | putting together and painting little kits | [Hobby sim](games/life-and-simulation/hobby-sim.md) |
 | Mon game, monster tamer | Catch and train creatures | [Creature collector](games/role-playing/creature-collector.md) |
 | monster house | a room suddenly packed with monsters | [Mystery dungeon](games/role-playing/mystery-dungeon.md) |
 | morale | whether troops keep fighting or run | [Real-time tactics](games/strategy/real-time-tactics.md) |
 | MUD | Online world made of text | [Text or chat-bot RPG](games/role-playing/text-or-chat-bot-rpg.md) |
+| Mud game | driving heavy vehicles through rough ground | [Truck and driving sim](games/vehicles/truck-and-driving-sim.md) |
 | multiball | several balls in play at once | [Pinball](games/action/pinball.md) |
 | mundane sim | an everyday chore turned into a game | [Job simulator](games/life-and-simulation/job-simulator.md) |
 | MUSH | text world built for chat and role play | [Social hangout world](games/social-and-party/social-hangout-world.md) |
@@ -196,6 +235,7 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | one-trick | a player who only ever picks one character | [Hero shooter](games/shooters/hero-shooter.md) |
 | Open world survival craft, OWSC | Gather, build and survive in a big world | [Survival crafting](games/survival-and-sandbox/survival-crafting.md) |
 | open-air | Nintendo's word for go-anywhere design | [Open-world RPG](games/role-playing/open-world-rpg.md) |
+| Orbital mechanics | how gravity bends a path round a planet | [Space sim](games/vehicles/space-sim.md) |
 | Otome game | Romance story aimed at women, usually with a female lead | [Visual novel](games/story/visual-novel.md) or [Dating sim](games/life-and-simulation/dating-sim.md) |
 | overwatch | a fighter waits and shoots whoever moves | [Turn-based tactics](games/strategy/turn-based-tactics.md) |
 | paddle | the bat you slide to hit the ball | [Brick breaker](games/action/brick-breaker.md) |
@@ -211,6 +251,8 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | Permadeath | One character stays dead: Tactical RPG. The whole run ends: a roguelike | [Tactical RPG](games/role-playing/tactical-rpg.md) or [Traditional roguelike](games/role-playing/traditional-roguelike.md) |
 | phase | a stage of a boss fight where its attacks change | [Boss rush](games/action/boss-rush.md) |
 | physics platformer | jumping where weight and pushing things solve puzzles | [Puzzle platformer](games/action/puzzle-platformer.md) |
+| ping pong | table tennis | [Tennis and racket sports](games/sport-and-fitness/tennis-and-racket-sports.md) |
+| Pirate game | sail a ship, fight and hunt treasure | [Naval and sailing](games/vehicles/naval-and-sailing.md) |
 | pity | a promised rare after enough tries | [Hero collector](games/role-playing/hero-collector.md) |
 | plague game | grow something that spreads across a map | [Outbreak / ecosystem sim](games/life-and-simulation/outbreak-ecosystem-sim.md) |
 | platform hell | platform levels full of cruel traps | [Precision platformer](games/action/precision-platformer.md) |
@@ -219,6 +261,7 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | points of interest | places on the map worth visiting | [Open-world RPG](games/role-playing/open-world-rpg.md) |
 | Pokies | Australian word for slot machines | [Casino-style games](games/cards-and-tabletop/casino-style-games.md) |
 | polsim | forum role-play of a government | [Political / government sim](games/strategy/political-government-sim.md) |
+| Pong clone | a simple two-bat ball game like Pong | [Tennis and racket sports](games/sport-and-fitness/tennis-and-racket-sports.md) |
 | powder game | tiny particles such as sand, water and fire | [Physics sandbox](games/life-and-simulation/physics-sandbox.md) |
 | power creep | new things making old ones useless | [Hero collector](games/role-playing/hero-collector.md) |
 | Prestige, rebirth, ascension | Starting over for a permanent bonus | [Idle / clicker](games/puzzle-and-quick-games/idle-clicker.md) |
@@ -227,6 +270,7 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | ragdoll game | throw floppy figures about | [Physics sandbox](games/life-and-simulation/physics-sandbox.md) |
 | rage game | so frustrating that people want to quit, on purpose | [Precision platformer](games/action/precision-platformer.md) |
 | rail shooter | the game moves you, you aim | [On-rails shooter](games/shooters/on-rails-shooter.md) |
+| rally sim | timed off-road driving made realistic | [Sim racing](games/vehicles/sim-racing.md) |
 | real time with pause | time runs, but you can stop it to give orders | [Grand strategy](games/strategy/grand-strategy.md) |
 | real-time with pause | fights run live but you can freeze to give orders | [Classic computer RPG](games/role-playing/classic-computer-rpg.md) |
 | recovery | getting back to the stage after being knocked off | [Platform fighter](games/action/platform-fighter.md) |
@@ -257,21 +301,25 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | Shanghai | old name for pair-matching mahjong | [Mahjong](games/cards-and-tabletop/mahjong.md) |
 | shimeji | little character that climbs about your screen | [Desktop companion](games/life-and-simulation/desktop-companion.md) |
 | sidestep | moving toward or away from the screen to dodge | [3D fighter](games/action/3d-fighter.md) |
+| Signal box game | setting signals and points for trains | [Train sim](games/vehicles/train-sim.md) |
 | Simcade | halfway between arcade and realistic | [Arcade racing](games/vehicles/arcade-racing.md) |
+| simpit | a home-built pretend cockpit | [Flight sim](games/vehicles/flight-sim.md) |
 | Simulation RPG | Japanese name for tactical RPG | [Tactical RPG](games/role-playing/tactical-rpg.md) |
 | Smash clone | a game like Super Smash Bros. | [Platform fighter](games/action/platform-fighter.md) |
 | Smash-like | friendlier form of Smash clone | [Platform fighter](games/action/platform-fighter.md) |
 | snap | doubling the stakes mid-match | [Card battler](games/cards-and-tabletop/card-battler.md) |
+| snapping | pieces jumping neatly into line | [Creative / building sandbox](games/survival-and-sandbox/creative-building-sandbox.md) |
 | sneak-'em-up | stealth game | [Stealth](games/action/stealth.md) |
 | snowballing | the leader keeps pulling further ahead | [4X](games/strategy/4x.md) |
 | Social casino | casino games played with pretend chips | [Casino-style games](games/cards-and-tabletop/casino-style-games.md) |
 | social stealth | hiding by blending into crowds or in disguise | [Stealth](games/action/stealth.md) |
-| Software toy | a play thing with no set way to win | [City builder](games/building-and-management/city-builder.md) |
+| Software toy | a play thing with no set way to win | [Creative / building sandbox](games/survival-and-sandbox/creative-building-sandbox.md). If it's a town, [City builder](games/building-and-management/city-builder.md) |
 | Souls clone | a game copying Dark Souls | [Soulslike](games/action/soulslike.md) |
 | Soulsborne | FromSoftware's Souls games and close relatives | [Soulslike](games/action/soulslike.md) |
 | soulslite | a gentler soulslike | [Soulslike](games/action/soulslike.md) |
 | Soulsvania, Hollowlike | Metroidvania with careful, hard fights | [Metroidvania](games/action/metroidvania.md) |
 | Sound novel | A story led by sound and text | [Visual novel](games/story/visual-novel.md) |
+| Space trader | fly, buy low and sell high | [Space trading and combat](games/vehicles/space-trading-and-combat.md) |
 | Spectacle fighter, character action | Stylish combos in 3D | [Hack and slash](games/action/hack-and-slash.md) |
 | Spire-like | a game in the style of Slay the Spire | [Roguelike deck-builder](games/cards-and-tabletop/roguelike-deck-builder.md) |
 | split screen | two players sharing one screen | [Vehicle and mech combat](games/shooters/vehicle-and-mech-combat.md) |
@@ -282,6 +330,9 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | step dungeon crawler | moving one square at a time through a maze | [Dungeon crawler](games/role-playing/dungeon-crawler.md) |
 | Story generator | a game built to produce unplanned stories | [Colony sim](games/building-and-management/colony-sim.md) |
 | Stranded or island game | Survive after a crash or shipwreck | [Survival crafting](games/survival-and-sandbox/survival-crafting.md) |
+| streetball | street basketball with few rules and flashy moves | [Basketball](games/sport-and-fitness/basketball.md) |
+| study sim | very detailed sim where you learn every switch | [Flight sim](games/vehicles/flight-sim.md) |
+| Subsim | a submarine simulator | [Naval and sailing](games/vehicles/naval-and-sailing.md) |
 | superhero game | a theme, so ask what they mostly do | [Open-world action](games/action/open-world-action.md) |
 | Supply chain game | plan how goods get from place to place | [Transport and logistics](games/building-and-management/transport-and-logistics.md) |
 | surgery sim | doing operations step by step | [Medical sim](games/life-and-simulation/medical-sim.md) |
@@ -290,6 +341,7 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | synergy | a bonus for matching fighters | [Auto-battler](games/strategy/auto-battler.md) |
 | tableau | the main spread of cards on the table | [Solitaire](games/cards-and-tabletop/solitaire.md) |
 | tactical pause | stop the action to give orders | [Real-time tactics](games/strategy/real-time-tactics.md) |
+| takedown | wrecking a rival by ramming them | [Combat racing](games/vehicles/combat-racing.md) |
 | tank and healer | one who soaks hits and one who restores health | [Party-based RPG](games/role-playing/party-based-rpg.md) |
 | tank duel | two tanks firing over hills in turns | [Artillery game](games/shooters/artillery-game.md) |
 | tank, healer, support, DPS | the usual team jobs in hero games | [Hero shooter](games/shooters/hero-shooter.md) |
@@ -305,16 +357,18 @@ The main names for each type are in [index.md](index.md). This page covers slang
 | time-rewind platformer | you wind time back to solve rooms | [Puzzle platformer](games/action/puzzle-platformer.md) |
 | Tower offence, reverse tower defence | You send the attackers | [Tower defence](games/strategy/tower-defence.md) |
 | Town builder | city builder on a smaller scale | [City builder](games/building-and-management/city-builder.md) |
-| Toy builder | build pretty towns with no goals or losing | [City builder](games/building-and-management/city-builder.md) |
+| Toy builder | build pretty towns with no goals or losing | [Creative / building sandbox](games/survival-and-sandbox/creative-building-sandbox.md). If it's a town, [City builder](games/building-and-management/city-builder.md) |
 | TPP | third-person view, a word used in phone shooters | [Third-person shooter](games/shooters/third-person-shooter.md) |
 | Train tycoon | build a railway business | [Transport and logistics](games/building-and-management/transport-and-logistics.md) |
 | trajectory | the curved path a shot takes | [Artillery game](games/shooters/artillery-game.md) |
+| trick game | score points by doing stunts | [Skateboarding and extreme sports](games/sport-and-fitness/skateboarding-and-extreme-sports.md) |
 | tsumo | winning on a tile you drew yourself | [Mahjong](games/cards-and-tabletop/mahjong.md) |
 | TTS | short for Tabletop Simulator | [Virtual tabletop](games/cards-and-tabletop/virtual-tabletop.md) |
 | tube shooter | ship circles the edge of a tunnel | [Shoot 'em up](games/shooters/shoot-em-up.md) |
 | turret | a gun that stays put and fires by itself | [Base building](games/building-and-management/base-building.md) |
 | Turtling | hiding behind defences | [Real-time strategy](games/strategy/real-time-strategy.md) |
 | twitch shooter | relies on very fast reactions | [Retro shooter](games/shooters/retro-shooter.md) |
+| UGC | things players make themselves | [User-made games platform](games/survival-and-sandbox/user-made-games-platform.md) |
 | ult, ultimate | big power that charges up | [Hero shooter](games/shooters/hero-shooter.md) |
 | versus fighter | one-on-one fighting game | [2D fighter](games/action/2d-fighter.md) |
 | vet game | being an animal doctor | [Medical sim](games/life-and-simulation/medical-sim.md) |

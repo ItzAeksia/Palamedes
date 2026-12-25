@@ -1,0 +1,66 @@
+# Less common names: L-O
+
+Made from [names.md](../names.md). Change that file, not this one.
+
+| If they say | They mean | Page |
+|---|---|---|
+| American football, NFL | throwing and running plays with helmets and pads, not soccer | [Team sports](../games/sport-and-fitness/team-sports.md) |
+| Boomer shooter, movement shooter | Fast, old-style shooting | [Retro shooter](../games/shooters/retro-shooter.md) |
+| labyrinth | another word for a maze | [Maze game](../games/action/maze-game.md) |
+| Lane | a path between the two bases | [MOBA](../games/strategy/moba.md) |
+| lane battler | fights split into side-by-side strips | [Card battler](../games/cards-and-tabletop/card-battler.md) |
+| launcher | a hit that throws an enemy into the air | [Hack and slash](../games/action/hack-and-slash.md) |
+| level editor, level maker | a tool for building your own stages | [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |
+| level scaling | enemies growing as you do | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
+| light gun game | shooting by pointing a toy gun at the screen | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
+| Line drawing game | draw transit lines to carry passengers | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) |
+| living card game | cards sold in fixed groups, no random packs | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
+| location test | trying an arcade machine on real players before release | [Run and gun](../games/shooters/run-and-gun.md) |
+| lock on | the missile has fixed on a target | [Combat flight](../games/vehicles/combat-flight.md) |
+| Loco | short for locomotive, the engine | [Train sim](../games/vehicles/train-sim.md) |
+| loot box | a paid or earned box with random items | [Looter shooter](../games/shooters/looter-shooter.md) |
+| Looter | Any game about finding better gear | [Action RPG](../games/role-playing/action-rpg.md) |
+| Lorry game | British word for a truck driving game | [Truck and driving sim](../games/vehicles/truck-and-driving-sim.md) |
+| love meter | the score for how much someone likes you | [Dating sim](../games/life-and-simulation/dating-sim.md) |
+| makeover game | change someone's hair, make-up and clothes | [Dress-up / fashion game](../games/life-and-simulation/dress-up-fashion-game.md) |
+| mana | the energy that pays for powers | [God game](../games/strategy/god-game.md) |
+| mana screw | losing because you drew no resources | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
+| manic shooter | old word for very bullet-heavy shooters | [Bullet hell](../games/shooters/bullet-hell.md) |
+| map painting | taking land so your colour spreads | [Grand strategy](../games/strategy/grand-strategy.md) |
+| mascot platformer | jumping game led by a cartoon hero | [3D platformer](../games/action/3d-platformer.md) |
+| mascot racer | racing with cartoon characters | [Kart racing](../games/vehicles/kart-racing.md) |
+| masocore | a game built to be brutally hard | [Precision platformer](../games/action/precision-platformer.md) |
+| maze chase | eating or collecting in a maze while being chased | [Maze game](../games/action/maze-game.md) |
+| Maze TD | Tower defence where you build the maze | [Tower defence](../games/strategy/tower-defence.md) |
+| mech sim | slow, detailed robot piloting | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
+| mecha | giant piloted robots | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
+| Metaverse | a loose word for shared online worlds | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
+| Micro and macro | controlling units finely, and running the economy | [Real-time strategy](../games/strategy/real-time-strategy.md) |
+| Milsim | Very realistic military shooting | [Tactical shooter](../games/shooters/tactical-shooter.md) |
+| MMA | mixed martial arts, punching and grappling | [Boxing and wrestling](../games/sport-and-fitness/boxing-and-wrestling.md) |
+| MMO, MMORPG | Huge online world | |
+| MOBA | Team battle game, usually five against five | |
+| model building game | putting together and painting little kits | [Hobby sim](../games/life-and-simulation/hobby-sim.md) |
+| Mon game, monster tamer | Catch and train creatures | [Creature collector](../games/role-playing/creature-collector.md) |
+| monster house | a room suddenly packed with monsters | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |
+| morale | whether troops keep fighting or run | [Real-time tactics](../games/strategy/real-time-tactics.md) |
+| MUD | Online world made of text | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
+| Mud game | driving heavy vehicles through rough ground | [Truck and driving sim](../games/vehicles/truck-and-driving-sim.md) |
+| multiball | several balls in play at once | [Pinball](../games/action/pinball.md) |
+| mundane sim | an everyday chore turned into a game | [Job simulator](../games/life-and-simulation/job-simulator.md) |
+| MUSH | text world built for chat and role play | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
+| musou move | the charged special attack that wipes out nearby enemies | [Crowd battler](../games/action/crowd-battler.md) |
+| Musou, Warriors-like, 1 vs 1000 | One hero against huge crowds | [Crowd battler](../games/action/crowd-battler.md) |
+| netdecking | copying a strong deck from the internet | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
+| NPC | A character the computer controls | |
+| obby | obstacle course game, common on Roblox | [3D platformer](../games/action/3d-platformer.md) |
+| officer | a named, tougher enemy among ordinary soldiers | [Crowd battler](../games/action/crowd-battler.md) |
+| offline raiding | attacking someone's base while they are away | [Base building](../games/building-and-management/base-building.md) |
+| on rails | moving along a path you can't leave | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
+| one-trick | a player who only ever picks one character | [Hero shooter](../games/shooters/hero-shooter.md) |
+| Open world survival craft, OWSC | Gather, build and survive in a big world | [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) |
+| open-air | Nintendo's word for go-anywhere design | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
+| Orbital mechanics | how gravity bends a path round a planet | [Space sim](../games/vehicles/space-sim.md) |
+| Otome game | Romance story aimed at women, usually with a female lead | [Visual novel](../games/story/visual-novel.md) or [Dating sim](../games/life-and-simulation/dating-sim.md) |
+| overwatch | a fighter waits and shoots whoever moves | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
+| XP, HP, MP | Experience, health, magic points | |

@@ -15,7 +15,7 @@ Copy the layout of [games/action/2d-platformer.md](games/action/2d-platformer.md
 - Call numbers starting points, because they need testing.
 - Don't write about prices or store rules as if they will never change.
 
-Then run this. It checks every page and rebuilds the index:
+Then run this. It checks every page and rebuilds the index and the `a-z` folder, so don't edit those by hand:
 
 ```
 python3 tools/check.py

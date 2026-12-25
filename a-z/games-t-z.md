@@ -1,0 +1,76 @@
+# Games people name: T-Z
+
+Made from [known-games.md](../known-games.md). Change that file, not this one.
+
+| Game | Looks like | Plays as |
+|---|---|---|
+| Tabletop Simulator | 3D table with physical pieces | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) |
+| Tamagotchi | tiny pixel art on a small screen | [Virtual pet](../games/life-and-simulation/virtual-pet.md) |
+| Tapper | 2D arcade bar counters | [Time management](../games/building-and-management/time-management.md) |
+| Team Fortress 2 | 3D cartoon, through the eyes | [Hero shooter](../games/shooters/hero-shooter.md) |
+| Teamfight Tactics | 3D board | [Auto-battler](../games/strategy/auto-battler.md) |
+| Tekken | 3D, watched from the side | [3D fighter](../games/action/3d-fighter.md) |
+| Temple Run | 3D, behind the character | [Endless runner](../games/action/endless-runner.md) |
+| Terraria | 2D, from the side, like a platformer | [Block / voxel sandbox](../games/survival-and-sandbox/block-voxel-sandbox.md) and [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) |
+| Tetris | 2D blocks | Falling blocks |
+| Tetris 99 | 2D falling blocks | Falling blocks and [Battle royale](../games/shooters/battle-royale.md) |
+| The Battle for Wesnoth | 2D hex map from above | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
+| The Binding of Isaac | 2D, from above | [Action roguelite](../games/role-playing/action-roguelite.md) |
+| The House of the Dead | 3D, through the eyes, moves by itself | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
+| The Legend of Zelda | 3D, behind the character | [Action-adventure](../games/action/action-adventure.md) |
+| The Long Dark | painted-look 3D, snowy, through the eyes | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |
+| The Sims | 3D, from above | [Life sim](../games/life-and-simulation/life-sim.md) |
+| The Witcher 3 | 3D, behind the character | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
+| Theme Hospital | 2D, tilted view from above | [Medical sim](../games/life-and-simulation/medical-sim.md) and [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
+| They Are Billions | 2D-looking, from above at an angle | [Base building](../games/building-and-management/base-building.md) and [Real-time strategy](../games/strategy/real-time-strategy.md) |
+| Thief | 3D, through the eyes | [Stealth](../games/action/stealth.md) and Immersive sim |
+| Time Crisis | 3D, through the eyes, moves by itself | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
+| Tiny Glade | soft 3D, free camera, castles and cottages | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) |
+| Titan Souls | 2D pixel art, from above | [Boss rush](../games/action/boss-rush.md) |
+| Titanfall | 3D, through the eyes | [First-person shooter](../games/shooters/first-person-shooter.md) and [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
+| Tom Clancy's The Division | 3D, behind the character | [Looter shooter](../games/shooters/looter-shooter.md) and [Third-person shooter](../games/shooters/third-person-shooter.md) |
+| Tomb Raider | 3D, behind the character | [Action-adventure](../games/action/action-adventure.md) |
+| Tony Hawk's Pro Skater | 3D, behind the skater | [Skateboarding and extreme sports](../games/sport-and-fitness/skateboarding-and-extreme-sports.md) |
+| Torneko's Great Adventure | 2D, from above | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |
+| Touhou Project | 2D anime, from above, scrolling upwards | [Bullet hell](../games/shooters/bullet-hell.md) |
+| Townscaper | soft 3D island town, click to build | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) and [City builder](../games/building-and-management/city-builder.md) |
+| Train Sim World | 3D, from the driver's cab | [Train sim](../games/vehicles/train-sim.md) |
+| Transport Fever 2 | 3D landscape from above | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) and [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
+| Triangle Strategy | pixel art in 3D scenery, at an angle | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
+| Triple Triad | 2D cards on a three by three grid | [Card battler](../games/cards-and-tabletop/card-battler.md) |
+| Tropico | 3D island from above | [Political / government sim](../games/strategy/political-government-sim.md) and [City builder](../games/building-and-management/city-builder.md) |
+| Tunic | 3D, from above at an angle | [Action-adventure](../games/action/action-adventure.md) and [Soulslike](../games/action/soulslike.md) |
+| Twisted Metal | 3D, behind the car | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
+| Two Point Hospital | cartoon 3D, from above | [Medical sim](../games/life-and-simulation/medical-sim.md) and [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
+| Ultrakill | chunky 3D, through the eyes | [Retro shooter](../games/shooters/retro-shooter.md) |
+| Undertale | 2D pixel art, from above | [Turn-based RPG](../games/role-playing/turn-based-rpg.md) with bullet-dodging |
+| Unity of Command | 2D hex map from above | [Wargame](../games/strategy/wargame.md) |
+| Unpacking | pixel art rooms, tilted view | [Cosy game](../games/life-and-simulation/cosy-game.md) |
+| Unreal Tournament | 3D, through the eyes | [Arena shooter](../games/shooters/arena-shooter.md) |
+| Valheim | 3D, behind the character | [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) |
+| Valorant | 3D, through the eyes | [Tactical shooter](../games/shooters/tactical-shooter.md) and [Hero shooter](../games/shooters/hero-shooter.md) |
+| Vampire Survivors | 2D pixel art, from above | [Survivors-like](../games/shooters/survivors-like.md) |
+| Victoria | world map from above, economy | [Grand strategy](../games/strategy/grand-strategy.md) |
+| Virtua Fighter | 3D, watched from the side | [3D fighter](../games/action/3d-fighter.md) |
+| VRChat | 3D, through the eyes, often with a headset | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
+| Warcraft III | 3D fantasy from above | [Real-time strategy](../games/strategy/real-time-strategy.md) |
+| Warframe | 3D, behind the character | [Third-person shooter](../games/shooters/third-person-shooter.md) and [Looter shooter](../games/shooters/looter-shooter.md) |
+| Wargroove | 2D pixel art, grid from above | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
+| Wii Sports | simple 3D, one sport at a time | Athletics and multi-sport |
+| Wipeout | 3D futuristic craft, from behind | [Combat racing](../games/vehicles/combat-racing.md) |
+| Wizardry | maze through the eyes, team as one | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
+| Wordle | 2D letters | Word game |
+| World of Tanks | 3D, behind the tank | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
+| World of Warcraft | 3D cartoon, behind the character | [MMO](../games/role-playing/mmo.md) |
+| World of Warships | 3D, behind the ship | [Naval and sailing](../games/vehicles/naval-and-sailing.md) and [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
+| WorldBox | pixel art, map from above | [God game](../games/strategy/god-game.md) |
+| Worms | 2D cartoon, from the side | [Artillery game](../games/shooters/artillery-game.md) |
+| WWE 2K | realistic 3D, ring seen from the side | [Boxing and wrestling](../games/sport-and-fitness/boxing-and-wrestling.md) |
+| X-Plane | realistic 3D, from the cockpit | [Flight sim](../games/vehicles/flight-sim.md) |
+| XCOM | 3D, grid, from above at an angle | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
+| Xenoblade Chronicles | 3D, behind the leader | [Party-based RPG](../games/role-playing/party-based-rpg.md) and [Open-world RPG](../games/role-playing/open-world-rpg.md) |
+| Yahtzee | dice and a score sheet | [Dice game](../games/cards-and-tabletop/dice-game.md) |
+| Yoku's Island Express | 2D, from the side | [Pinball](../games/action/pinball.md) and [Metroidvania](../games/action/metroidvania.md) |
+| Yu-Gi-Oh! | 2D cards with animated monsters | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
+| Zoo Tycoon | 2D or 3D, from above | [Theme park / zoo builder](../games/building-and-management/theme-park-zoo-builder.md) |
+| Zynga Poker | 2D card table seen from above | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |

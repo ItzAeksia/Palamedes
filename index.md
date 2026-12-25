@@ -1,8 +1,8 @@
 # Index
 
-109 of 188 game types are ready. Find the closest match, then open only that page.
+130 of 189 game types are ready. Find the closest match, then open only that page.
 
-If they named a game, use [known-games.md](known-games.md). If they described how it looks, such as "a side-scroller", use [views.md](views.md).
+If they named a game, look it up in [known-games.md](known-games.md). If they described how it looks, such as "a side-scroller", use [views.md](views.md).
 
 ## Action
 
@@ -123,6 +123,18 @@ If they named a game, use [known-games.md](known-games.md). If they described ho
 - [Social deduction](games/social-and-party/social-deduction.md): hidden role game, hidden traitor game, impostor game
 - [Social hangout world](games/social-and-party/social-hangout-world.md): hangout game, virtual hangout, virtual world, social world, avatar chat, chat world, 3D chat room, social MMO, social VR, metaverse
 
+## Sport and fitness
+
+- [Basketball](games/sport-and-fitness/basketball.md): basketball game, hoops game, arcade basketball, basketball sim, streetball game, b-ball game
+- [Boxing and wrestling](games/sport-and-fitness/boxing-and-wrestling.md): boxing game, wrestling game, pro wrestling game, MMA game, combat sports game, fight sim, grappling game
+- [Cricket, rugby and volleyball](games/sport-and-fitness/cricket-rugby-and-volleyball.md): cricket game, rugby game, volleyball game, rugby league, rugby union, beach volleyball, batting game, hand cricket, gully cricket
+- [Football](games/sport-and-fitness/football.md): soccer game, football game, footy game, football sim, arcade football, five-a-side game, street football, futsal game (indoor football), penalty shootout game, free kick game
+- [Golf, pool and bowling](games/sport-and-fitness/golf-pool-and-bowling.md): golf game, pool game, billiards, bowling game, mini golf, crazy golf, putt-putt, snooker, ten-pin bowling, cue sports
+- [Skateboarding and extreme sports](games/sport-and-fitness/skateboarding-and-extreme-sports.md): skateboarding game, skating game, skate game, snowboarding game, extreme sports game, action sports game, trick game, BMX game, surfing game, skiing game
+- [Sports manager](games/sport-and-fitness/sports-manager.md): sports management game, football manager game, management sim, manager mode, GM mode, franchise mode, front office game, champ man
+- [Team sports](games/sport-and-fitness/team-sports.md): sports game, team sport game, arcade sports game, sports sim, ice hockey game, American football game, handball or netball game, car football, made-up or future sports game
+- [Tennis and racket sports](games/sport-and-fitness/tennis-and-racket-sports.md): tennis game, table tennis, ping pong, badminton game, squash game, padel, pickleball, racket game, paddle game, Pong clone
+
 ## Story
 
 - [Visual novel](games/story/visual-novel.md): VN, novel game, sound novel, kinetic novel (no choices), otome game, bishojo game, nakige (tear-jerker)
@@ -145,13 +157,25 @@ If they named a game, use [known-games.md](known-games.md). If they described ho
 ## Survival and sandbox
 
 - [Block / voxel sandbox](games/survival-and-sandbox/block-voxel-sandbox.md): voxel sandbox, block building game, Minecraft-like, Minecraft clone, mining and building game, voxel game, 2D block sandbox
+- [Creative / building sandbox](games/survival-and-sandbox/creative-building-sandbox.md): building game, creative sandbox, creative building game, sandbox builder, creative mode game, cosy building game, building toy, software toy
 - [Open-world survival](games/survival-and-sandbox/open-world-survival.md): open-world survival game, wilderness survival game, survival sim, hardcore survival, survival sandbox, DayZ-like
 - [Survival crafting](games/survival-and-sandbox/survival-crafting.md): survival craft, open world survival craft, crafting survival game, survival sandbox, survival game, base-building survival
+- [User-made games platform](games/survival-and-sandbox/user-made-games-platform.md): UGC platform (user-generated content, meaning things players make), game creation platform, creator platform, game-making game, Roblox-like, level maker game, metaverse platform
 
 ## Vehicles
 
-- [Arcade racing](games/vehicles/arcade-racing.md): arcade racer, arcade driving game, street racer, drift racer, car racing game, simcade (partway to a realistic simulator)
+- [Arcade racing](games/vehicles/arcade-racing.md): arcade racer, arcade driving game, street racer, drift racer, simcade (partway to a realistic simulator)
+- [Combat flight](games/vehicles/combat-flight.md): air combat game, combat flight sim, dogfighting game, fighter jet game, flight combat game, flight shooter
+- [Combat racing](games/vehicles/combat-racing.md): combat racer, weapon racing, battle racer, racing with weapons, vehicular combat racing
+- [Flight sim](games/vehicles/flight-sim.md): flight simulator, flying sim, flying game, aeroplane game, airplane simulator, aviation sim, pilot game
+- [Kart racing](games/vehicles/kart-racing.md): kart racer, go-kart game, karting game, mascot racer
+- [Naval and sailing](games/vehicles/naval-and-sailing.md): naval game, sailing game, ship game, pirate ship game, boat game, naval combat game, naval warfare game, warship game, submarine sim (subsim), sailing simulator, boat sim
+- [Sim racing](games/vehicles/sim-racing.md): racing sim, racing simulator, simulation racing, sim racer, motorsport sim, rally sim (the off-road, timed kind), realistic car racing
+- [Space sim](games/vehicles/space-sim.md): space simulator, space simulation, space flight sim, space flight simulator, spaceflight game, rocket building game, rocket game, space program game, astronaut sim, orbital flight sim
+- [Space trading and combat](games/vehicles/space-trading-and-combat.md): space trading game, space trader, space combat sim, space trading and combat sim, open-world space game, space sandbox, Elite-like (or Elite clone), starfighter game
+- [Train sim](games/vehicles/train-sim.md): train simulator, train driving game, railway simulator, rail sim, train game, loco sim (short for locomotive, the engine), cab ride game, subway or metro driving sim, tram sim
+- [Truck and driving sim](games/vehicles/truck-and-driving-sim.md): truck simulator, truck sim, trucking game, lorry driving game, driving simulator, driving sim, bus simulator, delivery driving game, off-road driving sim, mud trucking game, driving school game, taxi sim
 
 ## Not written yet
 
-There's no page for these, so say so: Creative / building sandbox, User-made games platform, Kart racing, Sim racing, Combat racing, Flight sim, Combat flight, Space sim, Space trading and combat, Naval and sailing, Train sim, Truck and driving sim, Team sports, Football, Basketball, Cricket, rugby and volleyball, Golf, pool and bowling, Tennis and racket sports, Boxing and wrestling, Skateboarding and extreme sports, Sports manager, Fishing and hunting, Fitness game, Logic puzzle, Block-pushing puzzle, Falling blocks, Merge game, Physics puzzle, Hidden object, Escape room, Word game, Spelling and typing, Trivia and quiz, Jigsaw, sudoku and nonogram, Programming game, Hyper-casual, Io-style browser game, Text adventure, Choose-your-own-adventure, Point-and-click adventure, Interactive film, Walking simulator, Detective / mystery, Episodic story game, Psychological horror, Hide-and-escape horror, Co-op ghost or monster hunt, One hunter against many, Rhythm game, Dance game, Music-making game, Drawing and art game, Photography game, Party minigames, Co-op chaos game, Phone-as-controller game, Live-stream audience game, Educational game, Language learning, Children's game, Training and serious games, Health and therapy game, Brand / promotional game, Art game, Virtual reality, Augmented reality, Location-based game, Audio-only game, Smartwatch or tiny-screen game, Games played inside chat apps, Cinematic platformer, Immersive sim, Vertical jumper, Sorting puzzle, Bubble shooter, Rage game, First-person puzzle game, Alliance strategy, Tidying and decorating game.
+There's no page for these, so say so: Fishing and hunting, Fitness game, Logic puzzle, Block-pushing puzzle, Falling blocks, Merge game, Physics puzzle, Hidden object, Escape room, Word game, Spelling and typing, Trivia and quiz, Jigsaw, sudoku and nonogram, Programming game, Hyper-casual, Io-style browser game, Text adventure, Choose-your-own-adventure, Point-and-click adventure, Interactive film, Walking simulator, Detective / mystery, Episodic story game, Psychological horror, Hide-and-escape horror, Co-op ghost or monster hunt, One hunter against many, Rhythm game, Dance game, Music-making game, Drawing and art game, Photography game, Party minigames, Co-op chaos game, Phone-as-controller game, Live-stream audience game, Educational game, Language learning, Children's game, Training and serious games, Health and therapy game, Brand / promotional game, Art game, Virtual reality, Augmented reality, Location-based game, Audio-only game, Smartwatch or tiny-screen game, Games played inside chat apps, Cinematic platformer, Immersive sim, Vertical jumper, Sorting puzzle, Bubble shooter, Rage game, First-person puzzle game, Alliance strategy, Tidying and decorating game, Athletics and multi-sport.

@@ -1,0 +1,62 @@
+# Games people name: S
+
+Made from [known-games.md](../known-games.md). Change that file, not this one.
+
+| Game | Looks like | Plays as |
+|---|---|---|
+| A Short Hike | chunky 3D, from above and behind | [Cosy game](../games/life-and-simulation/cosy-game.md) and [Collect-a-thon](../games/action/collect-a-thon.md) |
+| Cook, Serve, Delicious! | 2D | [Cooking game](../games/life-and-simulation/cooking-game.md) |
+| Saints Row | 3D, behind the character | [Open-world action](../games/action/open-world-action.md) |
+| Salt and Sanctuary | 2D, from the side | [Soulslike](../games/action/soulslike.md) and [Metroidvania](../games/action/metroidvania.md) |
+| Samurai Warriors | 3D, behind the character | [Crowd battler](../games/action/crowd-battler.md) |
+| Satisfactory | 3D through the character's eyes | [Factory / automation](../games/building-and-management/factory-automation.md) |
+| Scorched Earth | 2D, from the side | [Artillery game](../games/shooters/artillery-game.md) |
+| Sea of Thieves | 3D cartoon, through the eyes | [Naval and sailing](../games/vehicles/naval-and-sailing.md) |
+| Second Life | 3D, from behind the character | [Social hangout world](../games/social-and-party/social-hangout-world.md) and [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |
+| Sekiro | 3D, behind the character | [Soulslike](../games/action/soulslike.md) |
+| Sensible Soccer | 2D, from above | [Football](../games/sport-and-fitness/football.md) |
+| Shadow of the Colossus | 3D, behind the character | [Boss rush](../games/action/boss-rush.md) and [Action-adventure](../games/action/action-adventure.md) |
+| Shadow Tactics | 3D, from above | [Real-time tactics](../games/strategy/real-time-tactics.md) and [Stealth](../games/action/stealth.md) |
+| Shanghai | 2D tile pile from above | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
+| shapez | 2D from above, shapes on belts | [Factory / automation](../games/building-and-management/factory-automation.md) |
+| Shatter | 3D-looking art, flat play | [Brick breaker](../games/action/brick-breaker.md) |
+| ShellShock Live | 2D, from the side | [Artillery game](../games/shooters/artillery-game.md) |
+| Shiren the Wanderer | 2D or 3D, from above at an angle | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |
+| Silent Hill | Dark 3D | [Survival horror](../games/horror/survival-horror.md) |
+| SimCity | top or angled view of a city grid | [City builder](../games/building-and-management/city-builder.md) |
+| Skullgirls | 2D, from the side | [2D fighter](../games/action/2d-fighter.md) |
+| Sky Force | 3D art, from above, scrolling upwards | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
+| Skyrim | 3D, through the eyes or behind | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
+| Slay the Spire | 2D cards | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
+| Smite | 3D from behind the character | [MOBA](../games/strategy/moba.md) |
+| SnowRunner | 3D trucks in mud, from behind | [Truck and driving sim](../games/vehicles/truck-and-driving-sim.md) |
+| Sonic the Hedgehog | 2D or 3D | [2D platformer](../games/action/2d-platformer.md) or [3D platformer](../games/action/3d-platformer.md) |
+| Soulcalibur | 3D with weapons, watched from the side | [3D fighter](../games/action/3d-fighter.md) |
+| Spaceflight Simulator | 2D rockets, from the side | [Space sim](../games/vehicles/space-sim.md) |
+| Spider Solitaire | 2D cards in ten columns | [Solitaire](../games/cards-and-tabletop/solitaire.md) |
+| Splatoon | 3D cartoon, behind the character | [Third-person shooter](../games/shooters/third-person-shooter.md) |
+| Splinter Cell | 3D, behind the character | [Stealth](../games/action/stealth.md) |
+| Splitgate | 3D, through the eyes, with portals | [Arena shooter](../games/shooters/arena-shooter.md) |
+| Spyro the Dragon | 3D cartoon, behind the character | [Collect-a-thon](../games/action/collect-a-thon.md) |
+| Squad | 3D realistic, through the eyes | [Tactical shooter](../games/shooters/tactical-shooter.md) |
+| Star Fox 64 | 3D, behind the ship | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
+| Star Wars: Galaxy of Heroes | 3D, teams taking turns | [Hero collector](../games/role-playing/hero-collector.md) |
+| StarCraft | from above at an angle, space armies | [Real-time strategy](../games/strategy/real-time-strategy.md) |
+| Stardew Valley | 2D pixel art, from above | [Farming sim](../games/life-and-simulation/farming-sim.md) |
+| Steel Panthers | hex map, small units | [Wargame](../games/strategy/wargame.md) |
+| Stick Cricket | simple 2D batting | [Cricket, rugby and volleyball](../games/sport-and-fitness/cricket-rugby-and-volleyball.md) |
+| Street Fighter | 2D, from the side | [2D fighter](../games/action/2d-fighter.md) |
+| Streets of Rage | 2D, from the side | [Beat 'em up](../games/action/beat-em-up.md) |
+| Subway Surfers | 3D cartoon, behind the character | [Endless runner](../games/action/endless-runner.md) |
+| Super Auto Pets | 2D cartoon, from the side | [Auto-battler](../games/strategy/auto-battler.md) |
+| Super Mario 3D World | 3D, from above at an angle | [3D platformer](../games/action/3d-platformer.md) |
+| Super Mario Bros. | 2D, from the side | [2D platformer](../games/action/2d-platformer.md) |
+| Super Mario Maker | 2D, from the side, build levels | [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) and [2D platformer](../games/action/2d-platformer.md) |
+| Super Mario Odyssey | 3D, behind the character | [3D platformer](../games/action/3d-platformer.md) and [Collect-a-thon](../games/action/collect-a-thon.md) |
+| Super Mario Party Jamboree | 3D cartoon board | [Party board game](../games/cards-and-tabletop/party-board-game.md) |
+| Super Meat Boy | 2D, from the side | [Precision platformer](../games/action/precision-platformer.md) |
+| Super Smash Bros. | 2D, from the side | [Platform fighter](../games/action/platform-fighter.md) |
+| Supermarket Simulator | 3D, through the eyes | [Shop keeper](../games/building-and-management/shop-keeper.md) |
+| Surgeon Simulator | 3D, through the eyes, wobbly hand | [Medical sim](../games/life-and-simulation/medical-sim.md) |
+| Suzerain | text, portraits and a map | [Political / government sim](../games/strategy/political-government-sim.md) and [Visual novel](../games/story/visual-novel.md) |
+| The Sims | 3D, from above | [Life sim](../games/life-and-simulation/life-sim.md) |
