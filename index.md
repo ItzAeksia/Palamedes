@@ -1,6 +1,6 @@
 # Index
 
-46 of 184 game types are ready. Find the closest match, then open only that page.
+67 of 186 game types are ready. Find the closest match, then open only that page.
 
 If they named a game, use [known-games.md](known-games.md). If they described how it looks, such as "a side-scroller", use [views.md](views.md).
 
@@ -8,13 +8,24 @@ If they named a game, use [known-games.md](known-games.md). If they described ho
 
 - [2D fighter](games/action/2d-fighter.md): fighting game, 2D fighting game, versus fighting game, one-on-one fighter, traditional fighter
 - [2D platformer](games/action/2d-platformer.md): platform game, platformer, side-scrolling platformer, run and jump game, jump and run
+- [3D fighter](games/action/3d-fighter.md): 3D fighting game, 3D versus fighter, arena fighter (the free-roaming kind), anime arena fighter
 - [3D platformer](games/action/3d-platformer.md): 3D platform game, 3D jumping game, mascot platformer, 3D jump and run, obby (the Roblox obstacle-course kind)
 - [Action-adventure](games/action/action-adventure.md): action adventure, action/adventure game, Zelda-like, Zelda clone, adventure game (loosely)
+- [Arcade score-chaser](games/action/arcade-score-chaser.md): score attack game, high score game, arcade-style game, arcade game, score chaser, old-school arcade game, one more go game
 - [Beat 'em up](games/action/beat-em-up.md): brawler, scrolling beat 'em up, belt scroller, belt-scroll action, side-scrolling fighting game, beat 'em all, street fighting game
+- [Boss rush](games/action/boss-rush.md): boss rush game, boss game, boss-only game, boss fight game
+- [Brick breaker](games/action/brick-breaker.md): block breaker, Breakout clone, Breakout-style game, Arkanoid-style game, block kuzushi (Japan), bat and ball game, paddle and ball game
+- [Collect-a-thon](games/action/collect-a-thon.md): collectathon, collect-a-thon platformer, collectathon platformer, collection marathon
+- [Crowd battler](games/action/crowd-battler.md): musou, Warriors-like, musou-like, 1 vs 1000 action, crowd combat game
 - [Endless runner](games/action/endless-runner.md): infinite runner, runner, endless running game, auto-runner, lane runner, running game, one-button runner
 - [Hack and slash](games/action/hack-and-slash.md): hack 'n' slash, hack and slay, character action, stylish action, spectacle fighter, slash 'em up
+- [Maze game](games/action/maze-game.md): maze chase game, maze video game, labyrinth game, Pac-Man-like, dot-eating game (Japan), maze shooter
 - [Metroidvania](games/action/metroidvania.md): search action, exploration platformer, platform adventure, Metroid-like, Castleroid, Castletroid, exploraction
 - [Open-world action](games/action/open-world-action.md): open world game, GTA clone, GTA-like, free-roam game, crime sandbox, sandbox action game, open-world action-adventure
+- [Pinball](games/action/pinball.md): video pinball, digital pinball, virtual pinball, pinball simulator, flipper (the usual name in many languages)
+- [Platform fighter](games/action/platform-fighter.md): platform fighting game, Smash-like, Smash clone
+- [Precision platformer](games/action/precision-platformer.md): precision platform game, hardcore platformer, masocore platformer, rage platformer, kaizo (very hard fan-made style), platform hell
+- [Puzzle platformer](games/action/puzzle-platformer.md): puzzle platform game, platform puzzle game, puzzle-platform game
 - [Soulslike](games/action/soulslike.md): Souls-like, Souls like, Dark Souls-like, Soulsborne-like, soulslike RPG, soulslite (a gentler one)
 - [Stealth](games/action/stealth.md): stealth game, stealth action, sneaking game, sneak-'em-up, espionage game, infiltration game
 
@@ -46,24 +57,34 @@ If they named a game, use [known-games.md](known-games.md). If they described ho
 
 - [Action roguelite](games/role-playing/action-roguelite.md): action roguelike, rogue-lite, roguelike (used loosely), run-based action game, roguevania, permadeath action game
 - [Action RPG](games/role-playing/action-rpg.md): ARPG, action role-playing game, Diablo-like, Diablo clone, loot game, isometric action RPG, real-time RPG
+- [Classic computer RPG](games/role-playing/classic-computer-rpg.md): CRPG, computer role-playing game, classic RPG, old-school RPG, Western RPG, isometric RPG, real-time with pause RPG, Baldur's Gate-like
 - [Creature collector](games/role-playing/creature-collector.md): monster tamer, monster-taming game, monster catching game, monster collecting RPG, mon game, Pokémon-like, Pokémon clone
 - [MMO](games/role-playing/mmo.md): MMORPG, massively multiplayer online game, MMOG, massively multiplayer online role-playing game, online RPG, persistent online world, graphical MUD
+- [Open-world RPG](games/role-playing/open-world-rpg.md): open-world role-playing game, sandbox RPG, free-roaming RPG, Skyrim-like, exploration RPG
+- [Party-based RPG](games/role-playing/party-based-rpg.md): party RPG, party-based role-playing game, squad-based RPG, team RPG, companion RPG
 - [Side-scrolling action RPG](games/role-playing/side-scrolling-action-rpg.md): 2D action RPG, side-view RPG, online side-scroller
 - [Tactical RPG](games/role-playing/tactical-rpg.md): strategy RPG, SRPG, simulation RPG, tactics RPG, grid-based RPG, grid tactics, tactical JRPG, TRPG (in Japan this usually means a tabletop game, so ask)
 - [Turn-based RPG](games/role-playing/turn-based-rpg.md): turn-based role-playing game, JRPG, Japanese-style RPG, Eastern RPG, console RPG, menu-based RPG, command battle RPG, old-school RPG
 
 ## Shooters
 
+- [Arena shooter](games/shooters/arena-shooter.md): arena FPS, AFPS, deathmatch shooter, arena first-person shooter, twitch shooter, Quake-like
+- [Artillery game](games/shooters/artillery-game.md): artillery shooter, turn-based artillery, tank duel, tank game, Worms-like, angle and power game
 - [Battle royale](games/shooters/battle-royale.md): BR, last man standing shooter, last one standing game, survival shooter, chicken dinner game (slang)
 - [Bullet hell](games/shooters/bullet-hell.md): danmaku (Japanese for "bullet curtain"), manic shooter, curtain fire shooter, barrage shooter
+- [Extraction shooter](games/shooters/extraction-shooter.md): extraction looter shooter, extraction game, loot and extract game, PvPvE shooter, Tarkov-like
 - [First-person shooter](games/shooters/first-person-shooter.md): FPS, first-person shooting game, FPS game, first-person action game, FPP shooter, gun game, Doom clone (old term)
 - [Hero shooter](games/shooters/hero-shooter.md): hero-based shooter, class-based shooter, character-based shooter, team hero shooter
+- [Looter shooter](games/shooters/looter-shooter.md): loot shooter, shoot and loot game, role-playing shooter, shooter RPG, loot-driven shooter
+- [On-rails shooter](games/shooters/on-rails-shooter.md): rail shooter, on rails, light gun game, light gun shooter, arcade gun game, shooting gallery game
 - [Retro shooter](games/shooters/retro-shooter.md): boomer shooter, retro FPS, throwback shooter, 90s-style shooter, Doom-like, Doom clone (old term)
+- [Run and gun](games/shooters/run-and-gun.md): run 'n' gun, run-and-gun shooter, Contra-like, side-scrolling shooter, platform shooter, shooting platformer
 - [Shoot 'em up](games/shooters/shoot-em-up.md): shmup, scrolling shooter, space shooter, STG, shooting game, vertical shooter, horizontal shooter
 - [Survivors-like](games/shooters/survivors-like.md): bullet heaven, Vampire Survivors-like, survivor game, horde survivor, auto-shooter, reverse bullet hell, VS-like
 - [Tactical shooter](games/shooters/tactical-shooter.md): tac shooter, tactical FPS, realistic shooter, milsim (very realistic kind), squad shooter
 - [Third-person shooter](games/shooters/third-person-shooter.md): TPS, third-person shooting game, TPP shooter, over-the-shoulder shooter, behind-view shooter
 - [Top-down / twin-stick shooter](games/shooters/top-down-twin-stick-shooter.md): twin-stick shooter, top-down shooter, dual-stick shooter, multidirectional shooter, overhead shooter, dual-joystick shooter
+- [Vehicle and mech combat](games/shooters/vehicle-and-mech-combat.md): vehicular combat, car combat, mech game, mecha game, giant robot game, tank battle game, demolition derby, mech sim
 
 ## Social and party
 
@@ -91,4 +112,4 @@ If they named a game, use [known-games.md](known-games.md). If they described ho
 
 ## Not written yet
 
-There's no page for these, so say so: Precision platformer, Puzzle platformer, Collect-a-thon, Crowd battler, 3D fighter, Platform fighter, Boss rush, Arcade score-chaser, Maze game, Pinball, Brick breaker, Arena shooter, Looter shooter, Extraction shooter, Run and gun, On-rails shooter, Artillery game, Vehicle and mech combat, Classic computer RPG, Party-based RPG, Open-world RPG, Dungeon crawler, Traditional roguelike, Mystery dungeon, Hero collector, Text or chat-bot RPG, Real-time tactics, Turn-based strategy, Turn-based tactics, 4X, Grand strategy, Wargame, Auto-battler, God game, Political / government sim, Trading card game, Card battler, Solitaire, Mahjong, Board game, Dice game, Party board game, Virtual tabletop, Casino-style games, Colony sim, Factory / automation, Tycoon / business sim, Time management, Transport and logistics, Theme park / zoo builder, Base building, Virtual pet, Raising sim, Dating sim, Hobby sim, Job simulator, Medical sim, Dress-up / fashion game, Outbreak / ecosystem sim, Physics sandbox, Desktop companion, Cosy game, Open-world survival, Creative / building sandbox, User-made games platform, Kart racing, Sim racing, Combat racing, Flight sim, Combat flight, Space sim, Space trading and combat, Naval and sailing, Train sim, Truck and driving sim, Team sports, Football, Basketball, Cricket, rugby and volleyball, Golf, pool and bowling, Tennis and racket sports, Boxing and wrestling, Skateboarding and extreme sports, Sports manager, Fishing and hunting, Fitness game, Logic puzzle, Block-pushing puzzle, Falling blocks, Merge game, Physics puzzle, Hidden object, Escape room, Word game, Spelling and typing, Trivia and quiz, Jigsaw, sudoku and nonogram, Programming game, Hyper-casual, Io-style browser game, Text adventure, Choose-your-own-adventure, Point-and-click adventure, Interactive film, Walking simulator, Detective / mystery, Episodic story game, Psychological horror, Hide-and-escape horror, Co-op ghost or monster hunt, One hunter against many, Rhythm game, Dance game, Music-making game, Drawing and art game, Photography game, Party minigames, Co-op chaos game, Phone-as-controller game, Live-stream audience game, Educational game, Language learning, Children's game, Training and serious games, Health and therapy game, Brand / promotional game, Art game, Virtual reality, Augmented reality, Location-based game, Audio-only game, Smartwatch or tiny-screen game, Games played inside chat apps, Cinematic platformer, Immersive sim, Vertical jumper, Sorting puzzle, Bubble shooter.
+There's no page for these, so say so: Dungeon crawler, Traditional roguelike, Mystery dungeon, Hero collector, Text or chat-bot RPG, Real-time tactics, Turn-based strategy, Turn-based tactics, 4X, Grand strategy, Wargame, Auto-battler, God game, Political / government sim, Trading card game, Card battler, Solitaire, Mahjong, Board game, Dice game, Party board game, Virtual tabletop, Casino-style games, Colony sim, Factory / automation, Tycoon / business sim, Time management, Transport and logistics, Theme park / zoo builder, Base building, Virtual pet, Raising sim, Dating sim, Hobby sim, Job simulator, Medical sim, Dress-up / fashion game, Outbreak / ecosystem sim, Physics sandbox, Desktop companion, Cosy game, Open-world survival, Creative / building sandbox, User-made games platform, Kart racing, Sim racing, Combat racing, Flight sim, Combat flight, Space sim, Space trading and combat, Naval and sailing, Train sim, Truck and driving sim, Team sports, Football, Basketball, Cricket, rugby and volleyball, Golf, pool and bowling, Tennis and racket sports, Boxing and wrestling, Skateboarding and extreme sports, Sports manager, Fishing and hunting, Fitness game, Logic puzzle, Block-pushing puzzle, Falling blocks, Merge game, Physics puzzle, Hidden object, Escape room, Word game, Spelling and typing, Trivia and quiz, Jigsaw, sudoku and nonogram, Programming game, Hyper-casual, Io-style browser game, Text adventure, Choose-your-own-adventure, Point-and-click adventure, Interactive film, Walking simulator, Detective / mystery, Episodic story game, Psychological horror, Hide-and-escape horror, Co-op ghost or monster hunt, One hunter against many, Rhythm game, Dance game, Music-making game, Drawing and art game, Photography game, Party minigames, Co-op chaos game, Phone-as-controller game, Live-stream audience game, Educational game, Language learning, Children's game, Training and serious games, Health and therapy game, Brand / promotional game, Art game, Virtual reality, Augmented reality, Location-based game, Audio-only game, Smartwatch or tiny-screen game, Games played inside chat apps, Cinematic platformer, Immersive sim, Vertical jumper, Sorting puzzle, Bubble shooter, Rage game, First-person puzzle game.

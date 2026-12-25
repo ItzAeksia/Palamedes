@@ -734,5 +734,13 @@
 {
 "title": "Bubble shooter",
 "page": "games/puzzle-and-quick-games/bubble-shooter.md"
+},
+{
+"title": "Rage game",
+"page": "games/action/rage-game.md"
+},
+{
+"title": "First-person puzzle game",
+"page": "games/puzzle-and-quick-games/first-person-puzzle-game.md"
 }
 ]

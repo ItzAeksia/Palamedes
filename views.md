@@ -10,20 +10,20 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 
 | If you mostly... | It's probably a... |
 |---|---|
-| Jump through levels | [2D platformer](games/action/2d-platformer.md), or Precision platformer if it's very hard |
-| Solve rooms by jumping | Puzzle platformer |
+| Jump through levels | [2D platformer](games/action/2d-platformer.md), or [Precision platformer](games/action/precision-platformer.md) if it's very hard |
+| Solve rooms by jumping | [Puzzle platformer](games/action/puzzle-platformer.md) |
 | Move slowly and realistically, with a story | Cinematic platformer |
 | Explore one connected map and unlock new moves | [Metroidvania](games/action/metroidvania.md) |
 | Level up, with skills and gear | [Side-scrolling action RPG](games/role-playing/side-scrolling-action-rpg.md) |
 | Do that online with lots of people | [Side-scrolling action RPG](games/role-playing/side-scrolling-action-rpg.md) and [MMO](games/role-playing/mmo.md) |
 | Punch and kick through crowds | [Beat 'em up](games/action/beat-em-up.md) |
-| Run and shoot | Run and gun |
+| Run and shoot | [Run and gun](games/shooters/run-and-gun.md) |
 | Fly a ship and shoot | [Shoot 'em up](games/shooters/shoot-em-up.md) |
 | Fight one other person | [2D fighter](games/action/2d-fighter.md) |
-| Knock people off a stage | Platform fighter |
+| Knock people off a stage | [Platform fighter](games/action/platform-fighter.md) |
 | Run without stopping | [Endless runner](games/action/endless-runner.md) |
 | Dig, build and survive | [Survival crafting](games/survival-and-sandbox/survival-crafting.md) or [Block / voxel sandbox](games/survival-and-sandbox/block-voxel-sandbox.md) |
-| Take turns firing across the land | Artillery game |
+| Take turns firing across the land | [Artillery game](games/shooters/artillery-game.md) |
 | Make random runs and start again when you die | [Action roguelite](games/role-playing/action-roguelite.md) |
 | Sneak past guards | [Stealth](games/action/stealth.md) |
 | Move to the beat | Rhythm game |
@@ -53,7 +53,7 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | If you mostly... | It's probably a... |
 |---|---|
 | Fight crowds for loot | [Action RPG](games/role-playing/action-rpg.md) |
-| Talk, choose and explore a deep story | Classic computer RPG |
+| Talk, choose and explore a deep story | [Classic computer RPG](games/role-playing/classic-computer-rpg.md) |
 | Move a team on a grid | [Tactical RPG](games/role-playing/tactical-rpg.md) or Turn-based tactics |
 | Build and manage | [City builder](games/building-and-management/city-builder.md), Theme park / zoo builder or Tycoon / business sim |
 | Fight five against five | [MOBA](games/strategy/moba.md) |
