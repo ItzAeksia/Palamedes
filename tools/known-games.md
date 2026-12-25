@@ -84,7 +84,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Chex Quest | 3D first-person, cereal promotion | [Brand / promotional game](../games/learning-and-purpose/brand-promotional-game.md) and [Retro shooter](../games/shooters/retro-shooter.md) |
 | Chicory: A Colorful Tale | 2D, from above, black and white until you paint it | [Drawing and art game](../games/music-and-creative/drawing-and-art-game.md) and [Action-adventure](../games/action/action-adventure.md) |
 | Cities: Skylines | 3D, from above | [City builder](../games/building-and-management/city-builder.md) |
-| Civilization | Map from above | [4X](../games/strategy/4x.md) |
+| Civilization, Civ | Map from above | [4X](../games/strategy/4x.md) |
 | Clash of Clans | 3D cartoon, from above | [Base building](../games/building-and-management/base-building.md) and [Real-time strategy](../games/strategy/real-time-strategy.md), online |
 | Clash Royale | 3D cartoon, from above | [Card battler](../games/cards-and-tabletop/card-battler.md) with real-time fights |
 | Club Penguin | 2D cartoon rooms | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
@@ -346,7 +346,7 @@ Change this file, then run `python3 tools/check.py`, which rebuilds the letter p
 | Metal Gear Rising | 3D, behind the character | [Hack and slash](../games/action/hack-and-slash.md) |
 | Metal Gear Solid | 3D, behind or above | [Stealth](../games/action/stealth.md) |
 | Metal Slug | 2D cartoon, from the side | [Run and gun](../games/shooters/run-and-gun.md) |
-| Microsoft Flight Simulator | realistic 3D, from the cockpit or outside | [Flight sim](../games/vehicles/flight-sim.md) |
+| Microsoft Flight Simulator, Flight Simulator | realistic 3D, from the cockpit or outside | [Flight sim](../games/vehicles/flight-sim.md) |
 | Microsoft Hearts | 2D card table seen from above | [Classic card games](../games/cards-and-tabletop/classic-card-games.md) |
 | Minecraft | Blocky 3D | [Block / voxel sandbox](../games/survival-and-sandbox/block-voxel-sandbox.md) and [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) |
 | Minesweeper | 2D grid | [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) |

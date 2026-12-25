@@ -50,7 +50,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Chex Quest | 3D first-person, cereal promotion | [Brand / promotional game](../games/learning-and-purpose/brand-promotional-game.md) and [Retro shooter](../games/shooters/retro-shooter.md) |
 | Chicory: A Colorful Tale | 2D, from above, black and white until you paint it | [Drawing and art game](../games/music-and-creative/drawing-and-art-game.md) and [Action-adventure](../games/action/action-adventure.md) |
 | Cities: Skylines | 3D, from above | [City builder](../games/building-and-management/city-builder.md) |
-| Civilization | Map from above | [4X](../games/strategy/4x.md) |
+| Civilization, Civ | Map from above | [4X](../games/strategy/4x.md) |
 | Clash of Clans | 3D cartoon, from above | [Base building](../games/building-and-management/base-building.md) and [Real-time strategy](../games/strategy/real-time-strategy.md), online |
 | Clash Royale | 3D cartoon, from above | [Card battler](../games/cards-and-tabletop/card-battler.md) with real-time fights |
 | Club Penguin | 2D cartoon rooms | [Social hangout world](../games/social-and-party/social-hangout-world.md) |

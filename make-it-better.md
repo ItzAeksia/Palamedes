@@ -16,7 +16,7 @@ If they say "you choose" or "just do it", pick the first problem in the order be
 
 ### If you can't see the game
 
-Ask for one of these, whichever is easiest for them:
+If they haven't said what game it is, ask that first. Then ask for one of these, whichever is easiest for them:
 
 - **A screenshot**, for how it looks
 - **A screen recording of about 20 seconds**, for how it feels. Most phones have a recorder in the quick settings. If you can't watch videos, ask for three or four screenshots in a row

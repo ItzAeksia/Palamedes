@@ -109,4 +109,5 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | From Dust | 3D, shaping land and water | [God game](../games/strategy/god-game.md) |
 | Frostpunk | dark 3D, ring-shaped city in snow | [City builder](../games/building-and-management/city-builder.md) |
 | Furi | 3D, from above at an angle | [Boss rush](../games/action/boss-rush.md) |
+| Microsoft Flight Simulator, Flight Simulator | realistic 3D, from the cockpit or outside | [Flight sim](../games/vehicles/flight-sim.md) |
 | The Exit 8 | realistic 3D corridor, through the eyes | [Anomaly-spotting game](../games/horror/anomaly-spotting-game.md) |

@@ -40,7 +40,7 @@ Ask for the word **"multiplayer"** first, not "massively". A good ladder is: two
 
 The golden rule is **never trust the player's device**. It sends "I want to move left", and the server decides what happens. ([Gabriel Gambetta explains why](https://www.gabrielgambetta.com/client-server-game-architecture.html))
 
-**From a real game:** in 2005 a disease from one World of Warcraft boss was meant to stay in its area. Pets carried it into cities and it spread across the world. Blizzard tried quarantines and restarts before rolling the world back and patching pets. ([Wikipedia](https://en.wikipedia.org/wiki/Corrupted_Blood_incident))
+**From a real game:** in 2005 a disease from one World of Warcraft boss was meant to stay in its area. Pets carried it into cities and it spread beyond the raid group. Blizzard tried quarantines and restarts before rolling the world back and patching pets. ([Wikipedia](https://en.wikipedia.org/wiki/Corrupted_Blood_incident))
 
 ## Starting numbers
 

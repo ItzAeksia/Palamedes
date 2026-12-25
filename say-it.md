@@ -204,7 +204,7 @@ Find the line closest to what you mean. The middle column is the proper name. Th
 
 | What you might say | What it's called | Tell the AI |
 |---|---|---|
-| "It's laggy" | Profiling | Measure what is slow first, then fix the biggest cause. |
+| "It's laggy" | Profiling | Ask whether it stutters or reacts late. Measure what is slow first, then fix the biggest cause. |
 | "It stutters every few seconds" | Garbage collection, shader compiling | Stop creating things during play, and prepare effects while loading. |
 | "Lots of trees make it slow" | Instancing, batching | Draw all copies of the same thing in one go. |
 | "Big scenes are slow" | Culling, level of detail (LOD) | Don't draw what I can't see, and use simpler versions far away. |

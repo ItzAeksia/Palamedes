@@ -50,7 +50,7 @@ Made from [tools/known-games.md](../tools/known-games.md). Change that file, not
 | Metal Gear Rising | 3D, behind the character | [Hack and slash](../games/action/hack-and-slash.md) |
 | Metal Gear Solid | 3D, behind or above | [Stealth](../games/action/stealth.md) |
 | Metal Slug | 2D cartoon, from the side | [Run and gun](../games/shooters/run-and-gun.md) |
-| Microsoft Flight Simulator | realistic 3D, from the cockpit or outside | [Flight sim](../games/vehicles/flight-sim.md) |
+| Microsoft Flight Simulator, Flight Simulator | realistic 3D, from the cockpit or outside | [Flight sim](../games/vehicles/flight-sim.md) |
 | Microsoft Hearts | 2D card table seen from above | [Classic card games](../games/cards-and-tabletop/classic-card-games.md) |
 | Minecraft | Blocky 3D | [Block / voxel sandbox](../games/survival-and-sandbox/block-voxel-sandbox.md) and [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) |
 | Minesweeper | 2D grid | [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) |

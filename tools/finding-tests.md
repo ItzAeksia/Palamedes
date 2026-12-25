@@ -26,7 +26,7 @@ Messy requests, as real people type them, and where each should lead. After chan
 | run a cafe | Ask: make the food, or run the place? Cooking game or Shop keeper |
 | stardew valley | Farming sim |
 | minecraft | Block / voxel sandbox |
-| rust | Open-world survival |
+| rust | Open-world survival or Survival crafting |
 | sims | Life sim |
 | horse game for my daughter | Horse and riding game |
 | find whats different, like exit 8 | Anomaly-spotting game |
