@@ -83,6 +83,8 @@ This works for any type of game. Check these in order, and offer the first few t
 
 ## When someone says "I want..."
 
+This is for adding to a game they already have. If there's no game yet, ask whether it's the whole idea or one part of it. "I want pets" could mean a [virtual pet](games/life-and-simulation/virtual-pet.md) game, or a companion in another type.
+
 Before building, tell them in one or two sentences:
 
 - **what they'll see** when it's done;

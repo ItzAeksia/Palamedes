@@ -16,6 +16,8 @@ You shouldn't need to know what "coyote time" is to fix a jump that feels wrong.
 - *"Make it better."* The AI [finds the biggest problem and offers you choices](make-it-better.md).
 - *"My jump feels floaty."* Look it up in [everyday words](say-it.md) and get the proper term and the fix.
 - *"I want pets."* You're told how big a job that is before anything gets built.
+- *"I don't know what to make."* It [asks a few easy questions and offers three small ideas](building/find-an-idea.md).
+- *"I started one ages ago."* It [looks at what's there first](building/half-made-game.md), then suggests what to do next.
 
 ## How to use it
 
@@ -27,7 +29,17 @@ You shouldn't need to know what "coyote time" is to fix a jump that feels wrong.
 
 **If your AI supports skills**, add this folder as a skill. It starts at [SKILL.md](SKILL.md).
 
-## What's on each page
+## Help with the rest of the job
+
+Making a game is more than picking a type. [Building the game](building.md) covers:
+
+- finding an idea, and checking it isn't too big
+- picking up a half-made game, or rescuing a broken one
+- getting the most from your AI, and notes so it doesn't forget
+- making more levels, balancing, mixing two types and finishing
+- getting people to play it, and which rules might apply
+
+## What's on each game page
 
 - What the game type is, and what else people call it
 - How hard it is for one person

@@ -13,6 +13,10 @@ MUST = ["**In one sentence:**", "**How hard for one person:**", "## What the pla
         "## The smallest version worth making", "## Mixes well with", "## Copy and paste this", "## Sources"]
 
 
+GUIDE = ["> **Use this when:**", "> **You might say:**", "**In one sentence:**", "## What the AI should do",
+         "## What usually goes wrong", "## Copy and paste this", "## Sources"]
+
+
 def label(text, name):
     found = re.search(r"^> \*\*" + re.escape(name) + r":?\*\* ?(.+)$", text, re.M)
     return found.group(1).strip() if found else ""
@@ -83,6 +87,18 @@ def main():
             problems.append(f"{where}: needs at least 3 other names")
         groups.setdefault(page.parent.name, []).append(
             (title, where, label(text, LABELS[0]), label(text, LABELS[1]), label(text, LABELS[2])))
+
+    for page in sorted((ROOT / "building").glob("*.md")):
+        text, where = page.read_text(encoding="utf-8"), page.relative_to(ROOT).as_posix()
+        if page.stem.endswith("-template"):
+            continue
+        problems += [f"{where}: missing {m}" for m in GUIDE if m not in text]
+        if where not in (ROOT / "building.md").read_text(encoding="utf-8"):
+            problems.append(f"{where}: not listed in building.md")
+        if not 450 <= len(text.split()) <= 1100:
+            problems.append(f"{where}: {len(text.split())} words, aim for 550 to 1,000")
+        if text.split("## Sources")[-1].count("](http") < 2:
+            problems.append(f"{where}: needs at least 2 sources")
 
     total = sum(len(g) for g in groups.values())
     out = ["# Index", "", f"{total} types of game. Find the closest match, then open only that page.", "",

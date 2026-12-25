@@ -101,4 +101,4 @@ Trivia and quiz, Action roguelite, Arcade score-chaser, Choose-your-own-adventur
 - [Research paper on design challenges in audience participation games](https://joseph.seering.org/papers/Glickman_etal_2018_Design_Challenges.pdf)
 - [Wikipedia on Twitch Plays Pokémon](https://en.wikipedia.org/wiki/Twitch_Plays_Pok%C3%A9mon)
 - [Jackbox Games on safety when streaming](https://www.jackboxgames.com/blog/safety-and-moderation-streaming-jackbox-games)
-- [Xbox guideline on flashing and seizures](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/118)
+- [Xbox guideline on flashing and seizures](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-118-photosensitivity)

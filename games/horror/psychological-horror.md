@@ -88,7 +88,7 @@ Check these in order, and offer the first one that's weak:
 - **Cheap shocks.** [One NME writer argues](https://www.nme.com/gaming-features/a-case-against-the-most-overused-of-all-the-horror-game-tropes-the-jumpscare-2786966) jump scares are overused and easy to see coming.
 - **Wandering in the dark.** Add a brightness setting and clear landmarks.
 - **Too much harm.** Subjects such as death, abuse or self-harm can hurt players. Warn clearly, let them skip the worst, point to support where fitting, check age ratings and don't aim it at children.
-- **Flashing.** Avoid fast flashes. [Xbox's guidance](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/118) explains the risk for people whose seizures can be set off by light. Offer a setting that removes flashing and shaking, and still test.
+- **Flashing.** Avoid fast flashes. [Xbox's guidance](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-118-photosensitivity) explains the risk for people whose seizures can be set off by light. Offer a setting that removes flashing and shaking, and still test.
 
 ## Art, sound and technical needs
 
@@ -113,4 +113,4 @@ Walking simulator, Visual novel, Detective / mystery, Text adventure, Virtual re
 - [PC Gamer: designing SOMA's Safe Mode](https://www.pcgamer.com/frictional-on-designing-somas-new-monster-free-safe-mode)
 - [PC Gamer: Asylum Jam](https://www.pcgamer.com/asylum-jam-challenges-mental-health-stereotypes/)
 - [NME: a case against jump scares](https://www.nme.com/gaming-features/a-case-against-the-most-overused-of-all-the-horror-game-tropes-the-jumpscare-2786966)
-- [Xbox guideline on flashing](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/118)
+- [Xbox guideline on flashing](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-118-photosensitivity)

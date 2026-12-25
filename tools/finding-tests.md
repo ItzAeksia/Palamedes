@@ -54,3 +54,15 @@ Messy requests, as real people type them, and where each should lead. After chan
 | drive a train | Train sim |
 | a clue trail on real websites | Alternate reality game |
 | squishy slime thing to play with | Fidget and antistress toy |
+| i wanna make a game but dunno what | Find an idea |
+| i want crafting pets online guilds and a big story is that too much | Size check |
+| my mate made half a game can u finish it | I've already got a half-made game |
+| u keep breaking stuff every time u fix something | Rescuing a broken project |
+| it forgot everything we did yesterday | Project notes |
+| i keep running out of messages | Getting the most from your AI |
+| all my levels feel the same | From one good level to thirty |
+| everyone just uses the same sword cos its op | Balancing |
+| farming but also a dungeon | Mixing two types |
+| i cant be bothered with it anymore its never gonna be done | Getting it finished |
+| nobody is downloading my game | Getting people to play it |
+| can i put a drake song in it | Rules and safety checklist |
