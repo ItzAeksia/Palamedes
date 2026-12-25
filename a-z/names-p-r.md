@@ -1,14 +1,17 @@
 # Less common names: P-R
 
-Made from [names.md](../names.md). Change that file, not this one.
+Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 
 | If they say | They mean | Page |
 |---|---|---|
 | crazy golf, putt-putt | mini golf with obstacles | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
 | Hot seat, pass and play | Sharing one device and taking turns | [Board game](../games/cards-and-tabletop/board-game.md) or [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
+| Myst-like, puzzle adventure | explore a strange place and work out its machines | First-person puzzle game |
 | paddle | the bat you slide to hit the ball | [Brick breaker](../games/action/brick-breaker.md) |
+| paint by numbers | filling squares from number clues to make a picture | [Jigsaw, sudoku and nonogram](../games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md) |
 | park tycoon | building a park to make money | [Theme park / zoo builder](../games/building-and-management/theme-park-zoo-builder.md) |
 | parkour game | running and climbing over obstacles; ask what view | [3D platformer](../games/action/3d-platformer.md) |
+| parser game | you type commands and the game reads them | [Text adventure](../games/story/text-adventure.md) |
 | party | the team of characters you lead | [Party-based RPG](../games/role-playing/party-based-rpg.md) |
 | Party royale, battle royale without guns | Last one standing, with silly challenges | Party minigames |
 | patience | the British name for one-player card games | [Solitaire](../games/cards-and-tabletop/solitaire.md) |
@@ -17,11 +20,13 @@ Made from [names.md](../names.md). Change that file, not this one.
 | peeker's advantage | the one stepping out sees first, due to delay | [Tactical shooter](../games/shooters/tactical-shooter.md) |
 | peeking | looking round a corner before shooting | [Third-person shooter](../games/shooters/third-person-shooter.md) |
 | Permadeath | One character stays dead: Tactical RPG. The whole run ends: a roguelike | [Tactical RPG](../games/role-playing/tactical-rpg.md) or [Traditional roguelike](../games/role-playing/traditional-roguelike.md) |
+| personality quiz | "which character are you?", with no right answers | [Trivia and quiz](../games/puzzle-and-quick-games/trivia-and-quiz.md) |
 | phase | a stage of a boss fight where its attacks change | [Boss rush](../games/action/boss-rush.md) |
 | physics platformer | jumping where weight and pushing things solve puzzles | [Puzzle platformer](../games/action/puzzle-platformer.md) |
 | ping pong | table tennis | [Tennis and racket sports](../games/sport-and-fitness/tennis-and-racket-sports.md) |
 | Pirate game | sail a ship, fight and hunt treasure | [Naval and sailing](../games/vehicles/naval-and-sailing.md) |
 | pity | a promised rare after enough tries | [Hero collector](../games/role-playing/hero-collector.md) |
+| pixel hunting | searching a picture for a tiny clickable spot | [Point-and-click adventure](../games/story/point-and-click-adventure.md) |
 | plague game | grow something that spreads across a map | [Outbreak / ecosystem sim](../games/life-and-simulation/outbreak-ecosystem-sim.md) |
 | platform hell | platform levels full of cruel traps | [Precision platformer](../games/action/precision-platformer.md) |
 | platform-adventure | old term for a jumping game with exploring | [Action-adventure](../games/action/action-adventure.md) |
@@ -33,8 +38,10 @@ Made from [names.md](../names.md). Change that file, not this one.
 | powder game | tiny particles such as sand, water and fire | [Physics sandbox](../games/life-and-simulation/physics-sandbox.md) |
 | power creep | new things making old ones useless | [Hero collector](../games/role-playing/hero-collector.md) |
 | Prestige, rebirth, ascension | Starting over for a permanent bonus | [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
+| pub quiz | team quiz night, as in a pub | [Trivia and quiz](../games/puzzle-and-quick-games/trivia-and-quiz.md) |
 | pulls, summons | tries at getting a random character | [Hero collector](../games/role-playing/hero-collector.md) |
 | push your luck | risk points you have to get more | [Dice game](../games/cards-and-tabletop/dice-game.md) |
+| puzzle box game | turning and opening a mysterious box | [Escape room](../games/puzzle-and-quick-games/escape-room.md) |
 | PvP, PvE, co-op | Players against each other, players against the game, players together | |
 | ragdoll game | throw floppy figures about | [Physics sandbox](../games/life-and-simulation/physics-sandbox.md) |
 | rage game | so frustrating that people want to quit, on purpose | [Precision platformer](../games/action/precision-platformer.md) |
@@ -49,6 +56,7 @@ Made from [names.md](../names.md). Change that file, not this one.
 | riichi | Japanese four-player mahjong | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
 | RimWorld-like | look after colonists with moods and needs | [Colony sim](../games/building-and-management/colony-sim.md) |
 | ring-out | winning by knocking the other fighter out of the ring | [3D fighter](../games/action/3d-fighter.md) |
+| robot coding game | writing orders for a robot to follow | [Programming game](../games/puzzle-and-quick-games/programming-game.md) |
 | rocket jumping | using your own explosion to jump higher | [Arena shooter](../games/shooters/arena-shooter.md) |
 | Roguevania | Metroidvania-style action with random runs | [Action roguelite](../games/role-playing/action-roguelite.md) |
 | roll and move | roll a die and move that many spaces | [Board game](../games/cards-and-tabletop/board-game.md) |

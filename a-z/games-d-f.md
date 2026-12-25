@@ -1,6 +1,6 @@
 # Games people name: D-F
 
-Made from [known-games.md](../known-games.md). Change that file, not this one.
+Made from [tools/known-games.md](../tools/known-games.md). Change that file, not this one.
 
 | Game | Looks like | Plays as |
 |---|---|---|
@@ -35,10 +35,12 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Dota 2 | 3D from above at an angle | [MOBA](../games/strategy/moba.md) |
 | Dota Auto Chess | 3D board from above | [Auto-battler](../games/strategy/auto-battler.md) |
 | Downwell | 2D pixel art, falling down, from the side | [Arcade score-chaser](../games/action/arcade-score-chaser.md) and [Action roguelite](../games/role-playing/action-roguelite.md) |
+| Dr. Mario | 2D jar, two-colour pills drop onto germs | [Falling blocks](../games/puzzle-and-quick-games/falling-blocks.md) |
 | Dragon Age: Origins | 3D, behind or above the team | [Party-based RPG](../games/role-playing/party-based-rpg.md) |
 | Dragon Ball Xenoverse | 3D anime, behind the character | [3D fighter](../games/action/3d-fighter.md) |
 | Dragon Quest | 2D or 3D anime | [Turn-based RPG](../games/role-playing/turn-based-rpg.md) |
 | Dream Daddy | 2D cartoon pictures and text | [Dating sim](../games/life-and-simulation/dating-sim.md) and [Visual novel](../games/story/visual-novel.md) |
+| Dredge | 3D, a small boat seen from behind and above | [Fishing and hunting](../games/sport-and-fitness/fishing-and-hunting.md) |
 | Dress to Impress | 3D, online catwalk | [Dress-up / fashion game](../games/life-and-simulation/dress-up-fashion-game.md) and [Social hangout world](../games/social-and-party/social-hangout-world.md) |
 | Duke Nukem 3D | 2.5D, through the eyes | [Retro shooter](../games/shooters/retro-shooter.md) |
 | Dungeon Fighter Online | 2D, from the side | [Side-scrolling action RPG](../games/role-playing/side-scrolling-action-rpg.md) |
@@ -55,6 +57,7 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | EPIC RPG | chat messages in Discord | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
 | Equilinox | low-detail 3D, from above | [Outbreak / ecosystem sim](../games/life-and-simulation/outbreak-ecosystem-sim.md) |
 | Escape from Tarkov | 3D realistic, through the eyes | [Extraction shooter](../games/shooters/extraction-shooter.md) |
+| Escape Simulator | 3D rooms, through the eyes | [Escape room](../games/puzzle-and-quick-games/escape-room.md) |
 | Etrian Odyssey | through the eyes, you draw the map | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) and [Turn-based RPG](../games/role-playing/turn-based-rpg.md) |
 | Euro Truck Simulator 2 | 3D, from the cab or behind | [Truck and driving sim](../games/vehicles/truck-and-driving-sim.md) |
 | Europa Universalis | world map from above | [Grand strategy](../games/strategy/grand-strategy.md) |
@@ -67,6 +70,7 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Farkle | dice on a table | [Dice game](../games/cards-and-tabletop/dice-game.md) |
 | Fez | 2D pixel art that turns in 3D | [Puzzle platformer](../games/action/puzzle-platformer.md) |
 | Fight Night | realistic 3D, from the side of the ring | [Boxing and wrestling](../games/sport-and-fitness/boxing-and-wrestling.md) |
+| Fighting Fantasy | books with choices and dice | [Choose-your-own-adventure](../games/story/choose-your-own-adventure.md) |
 | Final Fantasy | 2D or 3D anime | [Turn-based RPG](../games/role-playing/turn-based-rpg.md) in the older ones, [Action RPG](../games/role-playing/action-rpg.md) in newer ones |
 | Final Fantasy Tactics | 2D characters on a 3D grid, from above at an angle | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
 | Final Fantasy XII | 3D, behind the leader | [Party-based RPG](../games/role-playing/party-based-rpg.md) |
@@ -74,8 +78,9 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Fire Emblem Heroes | 2D anime, small grid | [Hero collector](../games/role-playing/hero-collector.md) and [Tactical RPG](../games/role-playing/tactical-rpg.md) |
 | Fire Emblem Warriors | 3D, behind the character | [Crowd battler](../games/action/crowd-battler.md) |
 | Fireboy and Watergirl | 2D, from the side, two characters | [Puzzle platformer](../games/action/puzzle-platformer.md) |
+| Firewatch | 3D, through the character's eyes | [Walking simulator](../games/story/walking-simulator.md) |
 | Five Nights at Freddy's | Fixed cameras | Hide-and-escape horror |
-| Flappy Bird | 2D, from the side | Hyper-casual |
+| Flappy Bird | 2D, from the side | [Hyper-casual](../games/puzzle-and-quick-games/hyper-casual.md) |
 | Football Manager | menus, tables and a simple match view | [Sports manager](../games/sport-and-fitness/sports-manager.md) |
 | Fortnite | 3D cartoon, behind the character | [Battle royale](../games/shooters/battle-royale.md), third-person shooter |
 | Fortnite Creative | 3D, behind the character, player-made islands | [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |

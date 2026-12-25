@@ -1,6 +1,6 @@
 # Less common names: D-F
 
-Made from [names.md](../names.md). Change that file, not this one.
+Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 
 | If they say | They mean | Page |
 |---|---|---|
@@ -12,6 +12,7 @@ Made from [names.md](../names.md). Change that file, not this one.
 | daughter-raising sim | bringing up a child to a future job | [Raising sim](../games/life-and-simulation/raising-sim.md) |
 | DayZ-like | scavenge a big map where players can rob you | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |
 | deathmatch, free for all | everyone against everyone, most knockouts wins | [Arena shooter](../games/shooters/arena-shooter.md) |
+| deer hunting game | sneaking up on deer and other wild game | [Fishing and hunting](../games/sport-and-fitness/fishing-and-hunting.md) |
 | defusal | stopping the planted bomb | [Tactical shooter](../games/shooters/tactical-shooter.md) |
 | Delta-v | how much change of speed your fuel can give | [Space sim](../games/vehicles/space-sim.md) |
 | destructible terrain | ground that shots blow holes in | [Artillery game](../games/shooters/artillery-game.md) |
@@ -31,10 +32,13 @@ Made from [names.md](../names.md). Change that file, not this one.
 | Elite-like | a game in the style of Elite | [Space trading and combat](../games/vehicles/space-trading-and-combat.md) |
 | elixir | energy that refills and pays for cards | [Card battler](../games/cards-and-tabletop/card-battler.md) |
 | Emote | a character action such as waving | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
+| empathy game | a game mainly about understanding someone's life or feelings | [Walking simulator](../games/story/walking-simulator.md) |
 | Endless jumper | Bounce upwards for as long as you can | Vertical jumper |
+| escape the room | locked in and must solve your way out | [Escape room](../games/puzzle-and-quick-games/escape-room.md) |
 | eurogame | resource and building board game with little luck | [Board game](../games/cards-and-tabletop/board-game.md) |
 | euroshmup | European style, often with health bars and shops | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
 | evolution sim | creatures change over generations | [Outbreak / ecosystem sim](../games/life-and-simulation/outbreak-ecosystem-sim.md) |
+| exergame | a game you play by exercising | [Fitness game](../games/sport-and-fitness/fitness-game.md) |
 | extract, exfil | getting out of the map alive with your loot | [Extraction shooter](../games/shooters/extraction-shooter.md) |
 | Extraction | Get in, grab loot, get out | [Extraction shooter](../games/shooters/extraction-shooter.md) |
 | F2P, IAP | Free to play, in-app purchase | |
@@ -46,6 +50,7 @@ Made from [names.md](../names.md). Change that file, not this one.
 | Five-a-side | small football with five on each team | [Football](../games/sport-and-fitness/football.md) |
 | fixed shooter | ship moves along the bottom of one screen | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
 | flipper | what many languages call pinball | [Pinball](../games/action/pinball.md) |
+| FMV game | a game made from filmed video clips | [Interactive film](../games/story/interactive-film.md) |
 | focus mode | hold a button to move slowly and see the weak spot | [Bullet hell](../games/shooters/bullet-hell.md) |
 | Fog of war | unseen parts of the map | [Real-time strategy](../games/strategy/real-time-strategy.md) |
 | Fog of war tool | hide parts of the map from players | [Virtual tabletop](../games/cards-and-tabletop/virtual-tabletop.md) |

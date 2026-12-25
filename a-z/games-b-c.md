@@ -1,9 +1,10 @@
 # Games people name: B-C
 
-Made from [known-games.md](../known-games.md). Change that file, not this one.
+Made from [tools/known-games.md](../tools/known-games.md). Change that file, not this one.
 
 | Game | Looks like | Plays as |
 |---|---|---|
+| Baba Is You | simple 2D, from above, words as blocks | [Block-pushing puzzle](../games/puzzle-and-quick-games/block-pushing-puzzle.md) |
 | Backpack Battles | 2D bag of items | [Auto-battler](../games/strategy/auto-battler.md) |
 | Balatro | 2D cards | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | Baldur's Gate 3 | Detailed 3D, from above | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
@@ -13,10 +14,13 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Berzerk | 2D maze, from above, shooting | [Maze game](../games/action/maze-game.md) |
 | BitLife | 2D text and buttons | [Life sim](../games/life-and-simulation/life-sim.md), choice-based |
 | Black & White | 3D, a hand over the land | [God game](../games/strategy/god-game.md) |
+| Black Mirror: Bandersnatch | filmed with real actors | [Interactive film](../games/story/interactive-film.md) |
 | Blazing Chrome | 2D pixel art, from the side | [Run and gun](../games/shooters/run-and-gun.md) |
+| Block Blast | flat 2D grid, coloured blocks | Block-placing puzzle |
 | Bloodborne | 3D, behind the character | [Soulslike](../games/action/soulslike.md) |
 | Bloons TD | 2D, from above | [Tower defence](../games/strategy/tower-defence.md) |
 | Blue Archive | 3D anime squads | [Hero collector](../games/role-playing/hero-collector.md) |
+| Boggle | grid of letter dice | [Word game](../games/puzzle-and-quick-games/word-game.md) |
 | BonziBuddy | a talking purple gorilla on the desktop | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
 | Borderlands | 3D cartoon-outlined, through the eyes | [Looter shooter](../games/shooters/looter-shooter.md) and [First-person shooter](../games/shooters/first-person-shooter.md) |
 | Boyfriend Dungeon | 3D fighting from above, 2D portraits | [Dating sim](../games/life-and-simulation/dating-sim.md) and [Action RPG](../games/role-playing/action-rpg.md) |
@@ -25,6 +29,7 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Brawlhalla | 2D, from the side | [Platform fighter](../games/action/platform-fighter.md) |
 | Breakout | 2D, single screen | [Brick breaker](../games/action/brick-breaker.md) |
 | Brogue | coloured letters, from above | [Traditional roguelike](../games/role-playing/traditional-roguelike.md) |
+| Broken Sword | 2D cartoon, from the side | [Point-and-click adventure](../games/story/point-and-click-adventure.md) |
 | Burnout | fast 3D with crashes, from behind | [Arcade racing](../games/vehicles/arcade-racing.md) |
 | Call of Duty | Realistic 3D, through the eyes | [First-person shooter](../games/shooters/first-person-shooter.md) |
 | Call of Duty: Warzone | 3D realistic, through the eyes | [Battle royale](../games/shooters/battle-royale.md) and [First-person shooter](../games/shooters/first-person-shooter.md) |
@@ -38,6 +43,7 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Clash of Clans | 3D cartoon, from above | [Base building](../games/building-and-management/base-building.md) and [Real-time strategy](../games/strategy/real-time-strategy.md), online |
 | Clash Royale | 3D cartoon, from above | [Card battler](../games/cards-and-tabletop/card-battler.md) with real-time fights |
 | Club Penguin | 2D cartoon rooms | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
+| Colossal Cave Adventure | words only, exploring a cave | [Text adventure](../games/story/text-adventure.md) |
 | Combat Mission | 3D battlefield, turns | [Wargame](../games/strategy/wargame.md) |
 | Command & Conquer | from above, modern war | [Real-time strategy](../games/strategy/real-time-strategy.md) |
 | Commandos | 2D, from above at an angle | [Real-time tactics](../games/strategy/real-time-tactics.md) and [Stealth](../games/action/stealth.md) |
@@ -49,7 +55,10 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Crash Bandicoot | 3D, behind the character | [3D platformer](../games/action/3d-platformer.md) |
 | Crash Team Racing | 3D cartoon, behind the kart | [Kart racing](../games/vehicles/kart-racing.md) |
 | Crazy Taxi | 3D city, from behind the car | [Arcade racing](../games/vehicles/arcade-racing.md) and [Arcade score-chaser](../games/action/arcade-score-chaser.md) |
+| Crossy Road | blocky 3D, from above at an angle, hopping across roads | [Hyper-casual](../games/puzzle-and-quick-games/hyper-casual.md) |
 | Crusader Kings | map from above, characters and families | [Grand strategy](../games/strategy/grand-strategy.md) |
 | Cuphead | 2D cartoon, from the side | [Run and gun](../games/shooters/run-and-gun.md) and [Boss rush](../games/action/boss-rush.md) |
+| Cut the Rope | 2D cartoon, from the side | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | The Battle for Wesnoth | 2D hex map from above | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
 | The Binding of Isaac | 2D, from above | [Action roguelite](../games/role-playing/action-roguelite.md) |
+| The Case of the Golden Idol | 2D painted still scenes | [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) and Detective / mystery |

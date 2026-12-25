@@ -1,6 +1,6 @@
 # Games people name: G-K
 
-Made from [known-games.md](../known-games.md). Change that file, not this one.
+Made from [tools/known-games.md](../tools/known-games.md). Change that file, not this one.
 
 | Game | Looks like | Plays as |
 |---|---|---|
@@ -17,6 +17,7 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | God of War | 3D, behind the character | [Action-adventure](../games/action/action-adventure.md) and [Hack and slash](../games/action/hack-and-slash.md) |
 | Going Medieval | 3D medieval village from above | [Colony sim](../games/building-and-management/colony-sim.md) |
 | Golf With Your Friends | 3D cartoon, behind the ball | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
+| Gone Home | 3D, through the character's eyes | [Walking simulator](../games/story/walking-simulator.md) |
 | Good Pizza, Great Pizza | 2D cartoon | [Cooking game](../games/life-and-simulation/cooking-game.md) |
 | Gradius | 2D, from the side | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
 | Gran Turismo | realistic 3D, from the car or behind | [Sim racing](../games/vehicles/sim-racing.md) |
@@ -30,11 +31,14 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Hearthstone | 2D and 3D cards on a board | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | Hearthstone Battlegrounds | cards on a board | [Auto-battler](../games/strategy/auto-battler.md) and [Card battler](../games/cards-and-tabletop/card-battler.md) |
 | Hearts of Iron | world map, Second World War | [Grand strategy](../games/strategy/grand-strategy.md) and [Wargame](../games/strategy/wargame.md) |
+| Helix Jump | simple 3D, a ball falling down a tower | [Hyper-casual](../games/puzzle-and-quick-games/hyper-casual.md) |
 | Heroes of Might and Magic | map from above, battles on a grid | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
+| Hidden Folks | 2D hand-drawn, black and white, from above | [Hidden object](../games/puzzle-and-quick-games/hidden-object.md) |
 | Hitman | 3D, behind the character | [Stealth](../games/action/stealth.md) |
 | Hollow Knight | 2D, from the side | [Metroidvania](../games/action/metroidvania.md), not a level-by-level platformer |
 | Honor of Kings | 3D from above, on phones | [MOBA](../games/strategy/moba.md) |
 | House Flipper | 3D, through your eyes, doing up homes | [Job simulator](../games/life-and-simulation/job-simulator.md) |
+| Human Resource Machine | 2D office, command blocks at the side | [Programming game](../games/puzzle-and-quick-games/programming-game.md) |
 | Hunt: Showdown | 3D, through the eyes | [Extraction shooter](../games/shooters/extraction-shooter.md) |
 | Hyrule Warriors | 3D, behind the character | [Crowd battler](../games/action/crowd-battler.md) |
 | I Wanna Be the Guy | 2D pixel art, from the side | [Precision platformer](../games/action/precision-platformer.md) |
@@ -46,6 +50,7 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Into the Breach | pixel art, small grid, at an angle | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
 | Jagged Alliance 3 | 3D, from above at an angle | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
 | Job Simulator | cartoon virtual reality | [Job simulator](../games/life-and-simulation/job-simulator.md) and Virtual reality |
+| June's Journey | 2D painted scenes | [Hidden object](../games/puzzle-and-quick-games/hidden-object.md) |
 | Just Cause | 3D, behind the character | [Open-world action](../games/action/open-world-action.md) |
 | Kerbal Space Program | 3D rockets and planets | [Space sim](../games/vehicles/space-sim.md) |
 | Klondike | 2D cards in columns | [Solitaire](../games/cards-and-tabletop/solitaire.md) |

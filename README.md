@@ -7,7 +7,7 @@ You shouldn't need to know what "coyote time" is to fix a jump that feels wrong.
 > *"I walked off the edge and pressed jump, but I just fell."*
 > That's **coyote time**: let the player still jump for about 0.1 seconds after leaving a ledge.
 
-**Work in progress.** 130 of 189 game types are ready. See the [index](index.md) for the list.
+**Work in progress.** 151 of 190 game types are ready. See the [index](index.md) for the list.
 
 **You can be vague.** These all work:
 

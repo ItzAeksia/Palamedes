@@ -1,6 +1,6 @@
 # Games people name: P-R
 
-Made from [known-games.md](../known-games.md). Change that file, not this one.
+Made from [tools/known-games.md](../tools/known-games.md). Change that file, not this one.
 
 | Game | Looks like | Plays as |
 |---|---|---|
@@ -14,6 +14,7 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Path of Exile | Dark 3D, from above | [Action RPG](../games/role-playing/action-rpg.md) |
 | PC Building Simulator | 3D, through your eyes at a workbench | [Hobby sim](../games/life-and-simulation/hobby-sim.md) |
 | People Playground | 2D, from the side, floppy figures | [Physics sandbox](../games/life-and-simulation/physics-sandbox.md) |
+| Picross | 2D grid with number clues | [Jigsaw, sudoku and nonogram](../games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md) |
 | Pillars of Eternity | painted scenery, from above at an angle | [Classic computer RPG](../games/role-playing/classic-computer-rpg.md) |
 | Pinball FX | 3D tables, from above at an angle | [Pinball](../games/action/pinball.md) |
 | Plague Inc. | flat world map | [Outbreak / ecosystem sim](../games/life-and-simulation/outbreak-ecosystem-sim.md) |
@@ -26,9 +27,10 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Pokémon Mystery Dungeon | from above, grid, creatures | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |
 | Pokémon Snap | 3D, through the eyes, moves by itself | Photography game and [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | Pokémon Unite | bright 3D from above | [MOBA](../games/strategy/moba.md) |
+| Poly Bridge | simple 3D bridge seen from the side | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | Pong | 2D, two bats and a ball | [Tennis and racket sports](../games/sport-and-fitness/tennis-and-racket-sports.md) |
 | Populous | pixel art, from above at an angle | [God game](../games/strategy/god-game.md) |
-| Portal | 3D, through the eyes | Physics puzzle, not a shooter |
+| Portal | 3D, through the eyes | First-person puzzle game |
 | Power Stone | 3D, from above at an angle | [3D fighter](../games/action/3d-fighter.md) |
 | PowerWash Simulator | 3D, through your eyes | [Job simulator](../games/life-and-simulation/job-simulator.md) |
 | Princess Maker | 2D anime pictures and menus | [Raising sim](../games/life-and-simulation/raising-sim.md) |
@@ -36,6 +38,7 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | PUBG: Battlegrounds | 3D realistic, behind or through the eyes | [Battle royale](../games/shooters/battle-royale.md) |
 | Pummel Party | 3D board with minigames | [Party board game](../games/cards-and-tabletop/party-board-game.md) |
 | Punch-Out!! | from behind the boxer | [Boss rush](../games/action/boss-rush.md) and [Boxing and wrestling](../games/sport-and-fitness/boxing-and-wrestling.md) |
+| Puyo Puyo | 2D board, pairs of coloured blobs drop | [Falling blocks](../games/puzzle-and-quick-games/falling-blocks.md) |
 | Quake | 3D, through the eyes | [Retro shooter](../games/shooters/retro-shooter.md) and [Arena shooter](../games/shooters/arena-shooter.md) |
 | Quake III Arena | 3D, through the eyes | [Arena shooter](../games/shooters/arena-shooter.md) |
 | R-Type | 2D, from the side | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
@@ -46,8 +49,10 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Reigns | flat cards, swipe left or right | [Political / government sim](../games/strategy/political-government-sim.md) |
 | Rematch | 3D, behind your own player | [Football](../games/sport-and-fitness/football.md) |
 | Resident Evil | Realistic 3D | [Survival horror](../games/horror/survival-horror.md) |
+| Return of the Obra Dinn | black and white 3D, through your eyes | [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) and Detective / mystery |
 | Ridge Racer | 3D, behind or from the car | [Arcade racing](../games/vehicles/arcade-racing.md) |
 | RimWorld | 2D, from above | [Colony sim](../games/building-and-management/colony-sim.md) |
+| Ring Fit Adventure | 3D cartoon, you move a ring and your legs | [Fitness game](../games/sport-and-fitness/fitness-game.md) |
 | Rivals of Aether | 2D pixel art, from the side | [Platform fighter](../games/action/platform-fighter.md) |
 | Road Rash | motorbikes from behind, with punches and kicks | [Combat racing](../games/vehicles/combat-racing.md) |
 | Roblox | Blocky 3D | It is a platform, so ask. To copy one game on it, ask which. To let people build and share their own, [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |
@@ -58,3 +63,5 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Royal Match | 2D board | [Match-3 and tile matching](../games/puzzle-and-quick-games/match-3-and-tile-matching.md) |
 | Rust | Realistic 3D, through the eyes | [Survival crafting](../games/survival-and-sandbox/survival-crafting.md), online |
 | Rusty's Retirement | 2D strip along the bottom of the screen | [Desktop companion](../games/life-and-simulation/desktop-companion.md) and [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
+| The Room | 3D puzzle box, close up | [Escape room](../games/puzzle-and-quick-games/escape-room.md) |
+| Zombies, Run! | a story you hear while running | [Fitness game](../games/sport-and-fitness/fitness-game.md) and Location-based game |

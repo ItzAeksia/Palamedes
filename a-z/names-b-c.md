@@ -1,6 +1,6 @@
 # Less common names: B-C
 
-Made from [names.md](../names.md). Change that file, not this one.
+Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 
 | If they say | They mean | Page |
 |---|---|---|
@@ -24,6 +24,9 @@ Made from [names.md](../names.md). Change that file, not this one.
 | Boomer shooter, movement shooter | Fast, old-style shooting | [Retro shooter](../games/shooters/retro-shooter.md) |
 | booster pack | a sealed random bundle of cards | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | boss game | a game that is almost all boss fights | [Boss rush](../games/action/boss-rush.md) |
+| box-pushing game | a puzzle where you shove crates into spots | [Block-pushing puzzle](../games/puzzle-and-quick-games/block-pushing-puzzle.md) |
+| branching story | the plot splits depending on what you pick | [Choose-your-own-adventure](../games/story/choose-your-own-adventure.md) |
+| bridge building game | design a bridge and test if it holds | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | Broadside | firing every cannon on one side | [Naval and sailing](../games/vehicles/naval-and-sailing.md) |
 | build engine game | 90s style like Duke Nukem 3D | [Retro shooter](../games/shooters/retro-shooter.md) |
 | Bullet heaven | Your weapons fill the screen | [Survivors-like](../games/shooters/survivors-like.md) |
@@ -62,6 +65,7 @@ Made from [names.md](../names.md). Change that file, not this one.
 | cuhrayzee | fan slang for very stylish combo games | [Hack and slash](../games/action/hack-and-slash.md) |
 | cute 'em up | bright, silly-looking shmup | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
 | cyber pet | old word for a pet on a screen or keyring | [Virtual pet](../games/life-and-simulation/virtual-pet.md) |
+| CYOA | short for choose your own adventure | [Choose-your-own-adventure](../games/story/choose-your-own-adventure.md) |
 | darts, carrom | aiming at a board, turn by turn. This is the closest match | [Golf, pool and bowling](../games/sport-and-fitness/golf-pool-and-bowling.md) |
 | Party royale, battle royale without guns | Last one standing, with silly challenges | Party minigames |
 | PvP, PvE, co-op | Players against each other, players against the game, players together | |

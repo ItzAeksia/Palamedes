@@ -1,9 +1,10 @@
 # Games people name: L-O
 
-Made from [known-games.md](../known-games.md). Change that file, not this one.
+Made from [tools/known-games.md](../tools/known-games.md). Change that file, not this one.
 
 | Game | Looks like | Plays as |
 |---|---|---|
+| Late Shift | filmed with real actors | [Interactive film](../games/story/interactive-film.md) |
 | League of Legends | 3D, from above | [MOBA](../games/strategy/moba.md) |
 | Legend of Grimrock | 3D, through the eyes, square steps | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
 | Legend of the Red Dragon | text on a bulletin board | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
@@ -29,13 +30,16 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Marvel's Spider-Man | 3D, behind the character | [Open-world action](../games/action/open-world-action.md) |
 | Mass Effect | 3D, over the shoulder | [Party-based RPG](../games/role-playing/party-based-rpg.md) and [Third-person shooter](../games/shooters/third-person-shooter.md) |
 | Master of Orion | space map, turns | [4X](../games/strategy/4x.md) |
+| Mavis Beacon Teaches Typing | lessons and minigames on a computer | [Spelling and typing](../games/puzzle-and-quick-games/spelling-and-typing.md) |
 | Max Payne | 3D, behind the character | [Third-person shooter](../games/shooters/third-person-shooter.md) |
 | MechWarrior | 3D, from the cockpit | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
+| Merge Mansion | 2D board of items, from above | [Merge game](../games/puzzle-and-quick-games/merge-game.md) |
 | Metal Gear Rising | 3D, behind the character | [Hack and slash](../games/action/hack-and-slash.md) |
 | Metal Gear Solid | 3D, behind or above | [Stealth](../games/action/stealth.md) |
 | Metal Slug | 2D cartoon, from the side | [Run and gun](../games/shooters/run-and-gun.md) |
 | Microsoft Flight Simulator | realistic 3D, from the cockpit or outside | [Flight sim](../games/vehicles/flight-sim.md) |
 | Minecraft | Blocky 3D | [Block / voxel sandbox](../games/survival-and-sandbox/block-voxel-sandbox.md) and [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) |
+| Minesweeper | 2D grid | [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) |
 | Mini Metro | flat subway map from above | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) |
 | Monopoly | 2D or 3D board | [Board game](../games/cards-and-tabletop/board-game.md) and [Party board game](../games/cards-and-tabletop/party-board-game.md) |
 | Monopoly Go, Ludo King | 2D or 3D board | [Party board game](../games/cards-and-tabletop/party-board-game.md) |
@@ -46,7 +50,9 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Ms. Pac-Man | 2D maze, from above | [Maze game](../games/action/maze-game.md) |
 | MUD1 | text only, shared world | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
 | MultiVersus | 3D art, played from the side | [Platform fighter](../games/action/platform-fighter.md) |
+| Murder by Numbers | picture grid puzzles with a detective story | [Jigsaw, sudoku and nonogram](../games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md) and Detective / mystery |
 | Mushihimesama | 2D, from above | [Bullet hell](../games/shooters/bullet-hell.md) |
+| Mystery Case Files | 2D busy pictures | [Hidden object](../games/puzzle-and-quick-games/hidden-object.md) |
 | Myth: The Fallen Lords | 3D ground, sprite soldiers | [Real-time tactics](../games/strategy/real-time-tactics.md) |
 | N++ | 2D simple shapes, from the side | [Precision platformer](../games/action/precision-platformer.md) |
 | NBA 2K | realistic 3D, from the side or behind | [Basketball](../games/sport-and-fitness/basketball.md) |
@@ -58,6 +64,7 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Ninja Gaiden | 3D, behind, or 2D from the side in older ones | [Hack and slash](../games/action/hack-and-slash.md) |
 | Nintendogs | 3D, close up in front of the dog | [Virtual pet](../games/life-and-simulation/virtual-pet.md) |
 | Nioh | 3D, behind the character | [Soulslike](../games/action/soulslike.md) |
+| Nitro Type | typing race with cars, from the side | [Spelling and typing](../games/puzzle-and-quick-games/spelling-and-typing.md) |
 | Okami | 3D, behind the character | [Action-adventure](../games/action/action-adventure.md) |
 | Old School RuneScape | Simple 3D, from above | [MMO](../games/role-playing/mmo.md) |
 | OlliOlli | 2D, from the side | [Skateboarding and extreme sports](../games/sport-and-fitness/skateboarding-and-extreme-sports.md) |

@@ -1,6 +1,6 @@
 # Less common names: S
 
-Made from [names.md](../names.md). Change that file, not this one.
+Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 
 | If they say | They mean | Page |
 |---|---|---|
@@ -16,6 +16,7 @@ Made from [names.md](../names.md). Change that file, not this one.
 | screenmate | old word for a desktop pet | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
 | search action | another name for a Metroidvania | [Metroidvania](../games/action/metroidvania.md) |
 | search and destroy | one team plants a bomb, one stops it, no respawns | [Tactical shooter](../games/shooters/tactical-shooter.md) |
+| seek and find | searching a picture for things | [Hidden object](../games/puzzle-and-quick-games/hidden-object.md) |
 | set piece | a big staged event in a level | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | Shanghai | old name for pair-matching mahjong | [Mahjong](../games/cards-and-tabletop/mahjong.md) |
 | shimeji | little character that climbs about your screen | [Desktop companion](../games/life-and-simulation/desktop-companion.md) |
@@ -26,6 +27,8 @@ Made from [names.md](../names.md). Change that file, not this one.
 | Simulation RPG | Japanese name for tactical RPG | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
 | Smash clone | a game like Super Smash Bros. | [Platform fighter](../games/action/platform-fighter.md) |
 | Smash-like | friendlier form of Smash clone | [Platform fighter](../games/action/platform-fighter.md) |
+| snackable game | something you play for a minute at a time | [Hyper-casual](../games/puzzle-and-quick-games/hyper-casual.md) |
+| snake io, snake game online | grow a snake among other players and make them crash into you | [Io-style browser game](../games/puzzle-and-quick-games/io-style-browser-game.md) |
 | snap | doubling the stakes mid-match | [Card battler](../games/cards-and-tabletop/card-battler.md) |
 | snapping | pieces jumping neatly into line | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) |
 | sneak-'em-up | stealth game | [Stealth](../games/action/stealth.md) |
@@ -33,6 +36,7 @@ Made from [names.md](../names.md). Change that file, not this one.
 | Social casino | casino games played with pretend chips | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |
 | social stealth | hiding by blending into crowds or in disguise | [Stealth](../games/action/stealth.md) |
 | Software toy | a play thing with no set way to win | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md). If it's a town, [City builder](../games/building-and-management/city-builder.md) |
+| Sokoban-like | push boxes around a grid to their places | [Block-pushing puzzle](../games/puzzle-and-quick-games/block-pushing-puzzle.md) |
 | Souls clone | a game copying Dark Souls | [Soulslike](../games/action/soulslike.md) |
 | Soulsborne | FromSoftware's Souls games and close relatives | [Soulslike](../games/action/soulslike.md) |
 | soulslite | a gentler soulslike | [Soulslike](../games/action/soulslike.md) |
@@ -40,6 +44,7 @@ Made from [names.md](../names.md). Change that file, not this one.
 | Sound novel | A story led by sound and text | [Visual novel](../games/story/visual-novel.md) |
 | Space trader | fly, buy low and sell high | [Space trading and combat](../games/vehicles/space-trading-and-combat.md) |
 | Spectacle fighter, character action | Stylish combos in 3D | [Hack and slash](../games/action/hack-and-slash.md) |
+| spelling bee | spelling words said aloud, contest style | [Spelling and typing](../games/puzzle-and-quick-games/spelling-and-typing.md) |
 | Spire-like | a game in the style of Slay the Spire | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
 | split screen | two players sharing one screen | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
 | squads, duos, solos | team sizes of about four, two or one | [Battle royale](../games/shooters/battle-royale.md) |

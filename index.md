@@ -1,6 +1,6 @@
 # Index
 
-130 of 189 game types are ready. Find the closest match, then open only that page.
+151 of 190 game types are ready. Find the closest match, then open only that page.
 
 If they named a game, look it up in [known-games.md](known-games.md). If they described how it looks, such as "a side-scroller", use [views.md](views.md).
 
@@ -77,8 +77,22 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 
 ## Puzzle and quick games
 
+- [Block-pushing puzzle](games/puzzle-and-quick-games/block-pushing-puzzle.md): Sokoban, Sokoban-like, box-pushing puzzle, crate-pushing puzzle, push puzzle, warehouse puzzle
+- [Escape room](games/puzzle-and-quick-games/escape-room.md): escape game, room escape, escape the room, escape room video game, digital escape room
+- [Falling blocks](games/puzzle-and-quick-games/falling-blocks.md): falling block puzzle, Tetris-like, Tetris clone, block stacker, stacking puzzle, falling-piece puzzle, drop puzzle
+- [Hidden object](games/puzzle-and-quick-games/hidden-object.md): hidden object game, HOG, hidden object puzzle adventure, HOPA, hidden picture game, seek and find
+- [Hyper-casual](games/puzzle-and-quick-games/hyper-casual.md): hypercasual game, one-tap game, one-button game, one-thumb game, instant game, snackable game, time-killer
 - [Idle / clicker](games/puzzle-and-quick-games/idle-clicker.md): idle game, clicker game, incremental game, idle clicker, tapper, tapping game, AFK game, "number go up" game
+- [Io-style browser game](games/puzzle-and-quick-games/io-style-browser-game.md): .io game, io game, browser multiplayer game, web arena game, grow-and-eat game
+- [Jigsaw, sudoku and nonogram](games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md): jigsaw puzzle, sudoku, nonogram, Picross, griddlers, hanjie, paint by numbers, picture cross, number puzzle, number place
+- [Logic puzzle](games/puzzle-and-quick-games/logic-puzzle.md): logic game, deduction puzzle, deduction game, brain teaser, logic grid puzzle, pencil puzzle, thinky game, brain game
 - [Match-3 and tile matching](games/puzzle-and-quick-games/match-3-and-tile-matching.md): match-three, match 3, tile-matching puzzle, swap puzzle, gem matching game, tap-to-blast or collapse game, triple tile game
+- [Merge game](games/puzzle-and-quick-games/merge-game.md): merge puzzle, merging game, merger game, merge-2, merge-3, fusion game, combine game, 2048-like, watermelon game
+- [Physics puzzle](games/puzzle-and-quick-games/physics-puzzle.md): physics-based puzzle game, physics game, gravity puzzle, bridge-building puzzle, rope-cutting puzzle, demolition puzzle, draw-to-solve game
+- [Programming game](games/puzzle-and-quick-games/programming-game.md): coding game, programming puzzle game, Zachlike, automation puzzle, learn to code game, code battle game, bot programming game
+- [Spelling and typing](games/puzzle-and-quick-games/spelling-and-typing.md): typing game, spelling game, type to kill game, typing tutor, touch typing game, type 'em up, spelling bee game, keyboarding game
+- [Trivia and quiz](games/puzzle-and-quick-games/trivia-and-quiz.md): quiz game, trivia game, general knowledge quiz, quiz show game, game show game, pub quiz game
+- [Word game](games/puzzle-and-quick-games/word-game.md): word puzzle, word puzzle game, letter game, vocabulary game, anagram game, word search, daily word game
 
 ## Role playing
 
@@ -128,6 +142,8 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 - [Basketball](games/sport-and-fitness/basketball.md): basketball game, hoops game, arcade basketball, basketball sim, streetball game, b-ball game
 - [Boxing and wrestling](games/sport-and-fitness/boxing-and-wrestling.md): boxing game, wrestling game, pro wrestling game, MMA game, combat sports game, fight sim, grappling game
 - [Cricket, rugby and volleyball](games/sport-and-fitness/cricket-rugby-and-volleyball.md): cricket game, rugby game, volleyball game, rugby league, rugby union, beach volleyball, batting game, hand cricket, gully cricket
+- [Fishing and hunting](games/sport-and-fitness/fishing-and-hunting.md): fishing game, hunting game, angling game, fishing sim, hunting sim, fishing simulator, hunting simulator, bass fishing game, deer hunting game
+- [Fitness game](games/sport-and-fitness/fitness-game.md): exercise game, exergame, workout game, active video game, keep-fit game, movement game
 - [Football](games/sport-and-fitness/football.md): soccer game, football game, footy game, football sim, arcade football, five-a-side game, street football, futsal game (indoor football), penalty shootout game, free kick game
 - [Golf, pool and bowling](games/sport-and-fitness/golf-pool-and-bowling.md): golf game, pool game, billiards, bowling game, mini golf, crazy golf, putt-putt, snooker, ten-pin bowling, cue sports
 - [Skateboarding and extreme sports](games/sport-and-fitness/skateboarding-and-extreme-sports.md): skateboarding game, skating game, skate game, snowboarding game, extreme sports game, action sports game, trick game, BMX game, surfing game, skiing game
@@ -137,7 +153,12 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 
 ## Story
 
+- [Choose-your-own-adventure](games/story/choose-your-own-adventure.md): CYOA, choice-based story, gamebook, interactive story, branching story, choice game, pick-a-path, interactive novel
+- [Interactive film](games/story/interactive-film.md): interactive movie, FMV game (full-motion video, meaning filmed clips), interactive drama, movie game, choose-your-path film
+- [Point-and-click adventure](games/story/point-and-click-adventure.md): point and click game, graphic adventure, adventure game, classic adventure, point-and-tap adventure, inventory puzzle game
+- [Text adventure](games/story/text-adventure.md): interactive fiction (IF), text-based adventure, parser game, parser interactive fiction, text-only adventure
 - [Visual novel](games/story/visual-novel.md): VN, novel game, sound novel, kinetic novel (no choices), otome game, bishojo game, nakige (tear-jerker)
+- [Walking simulator](games/story/walking-simulator.md): walking sim, exploration game, narrative exploration game, narrative game, first-person exploration game, environmental narrative game
 
 ## Strategy
 
@@ -178,4 +199,4 @@ If they named a game, look it up in [known-games.md](known-games.md). If they de
 
 ## Not written yet
 
-There's no page for these, so say so: Fishing and hunting, Fitness game, Logic puzzle, Block-pushing puzzle, Falling blocks, Merge game, Physics puzzle, Hidden object, Escape room, Word game, Spelling and typing, Trivia and quiz, Jigsaw, sudoku and nonogram, Programming game, Hyper-casual, Io-style browser game, Text adventure, Choose-your-own-adventure, Point-and-click adventure, Interactive film, Walking simulator, Detective / mystery, Episodic story game, Psychological horror, Hide-and-escape horror, Co-op ghost or monster hunt, One hunter against many, Rhythm game, Dance game, Music-making game, Drawing and art game, Photography game, Party minigames, Co-op chaos game, Phone-as-controller game, Live-stream audience game, Educational game, Language learning, Children's game, Training and serious games, Health and therapy game, Brand / promotional game, Art game, Virtual reality, Augmented reality, Location-based game, Audio-only game, Smartwatch or tiny-screen game, Games played inside chat apps, Cinematic platformer, Immersive sim, Vertical jumper, Sorting puzzle, Bubble shooter, Rage game, First-person puzzle game, Alliance strategy, Tidying and decorating game, Athletics and multi-sport.
+There's no page for these, so say so: Detective / mystery, Episodic story game, Psychological horror, Hide-and-escape horror, Co-op ghost or monster hunt, One hunter against many, Rhythm game, Dance game, Music-making game, Drawing and art game, Photography game, Party minigames, Co-op chaos game, Phone-as-controller game, Live-stream audience game, Educational game, Language learning, Children's game, Training and serious games, Health and therapy game, Brand / promotional game, Art game, Virtual reality, Augmented reality, Location-based game, Audio-only game, Smartwatch or tiny-screen game, Games played inside chat apps, Cinematic platformer, Immersive sim, Vertical jumper, Sorting puzzle, Bubble shooter, Rage game, First-person puzzle game, Alliance strategy, Tidying and decorating game, Athletics and multi-sport, Block-placing puzzle.

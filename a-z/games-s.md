@@ -1,6 +1,6 @@
 # Games people name: S
 
-Made from [known-games.md](../known-games.md). Change that file, not this one.
+Made from [tools/known-games.md](../tools/known-games.md). Change that file, not this one.
 
 | Game | Looks like | Plays as |
 |---|---|---|
@@ -11,6 +11,7 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Samurai Warriors | 3D, behind the character | [Crowd battler](../games/action/crowd-battler.md) |
 | Satisfactory | 3D through the character's eyes | [Factory / automation](../games/building-and-management/factory-automation.md) |
 | Scorched Earth | 2D, from the side | [Artillery game](../games/shooters/artillery-game.md) |
+| Scrabble | letter tiles on a board, from above | [Word game](../games/puzzle-and-quick-games/word-game.md) and [Board game](../games/cards-and-tabletop/board-game.md) |
 | Sea of Thieves | 3D cartoon, through the eyes | [Naval and sailing](../games/vehicles/naval-and-sailing.md) |
 | Second Life | 3D, from behind the character | [Social hangout world](../games/social-and-party/social-hangout-world.md) and [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |
 | Sekiro | 3D, behind the character | [Soulslike](../games/action/soulslike.md) |
@@ -28,10 +29,13 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Sky Force | 3D art, from above, scrolling upwards | [Shoot 'em up](../games/shooters/shoot-em-up.md) |
 | Skyrim | 3D, through the eyes or behind | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
 | Slay the Spire | 2D cards | [Roguelike deck-builder](../games/cards-and-tabletop/roguelike-deck-builder.md) |
+| Slither.io | 2D, from above | [Io-style browser game](../games/puzzle-and-quick-games/io-style-browser-game.md) |
 | Smite | 3D from behind the character | [MOBA](../games/strategy/moba.md) |
 | SnowRunner | 3D trucks in mud, from behind | [Truck and driving sim](../games/vehicles/truck-and-driving-sim.md) |
+| Sokoban | 2D grid, from above | [Block-pushing puzzle](../games/puzzle-and-quick-games/block-pushing-puzzle.md) |
 | Sonic the Hedgehog | 2D or 3D | [2D platformer](../games/action/2d-platformer.md) or [3D platformer](../games/action/3d-platformer.md) |
 | Soulcalibur | 3D with weapons, watched from the side | [3D fighter](../games/action/3d-fighter.md) |
+| SpaceChem | 2D grid of paths and atoms, from above | [Programming game](../games/puzzle-and-quick-games/programming-game.md) |
 | Spaceflight Simulator | 2D rockets, from the side | [Space sim](../games/vehicles/space-sim.md) |
 | Spider Solitaire | 2D cards in ten columns | [Solitaire](../games/cards-and-tabletop/solitaire.md) |
 | Splatoon | 3D cartoon, behind the character | [Third-person shooter](../games/shooters/third-person-shooter.md) |
@@ -48,6 +52,7 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Street Fighter | 2D, from the side | [2D fighter](../games/action/2d-fighter.md) |
 | Streets of Rage | 2D, from the side | [Beat 'em up](../games/action/beat-em-up.md) |
 | Subway Surfers | 3D cartoon, behind the character | [Endless runner](../games/action/endless-runner.md) |
+| Suika Game | 2D jar of round fruit, from the side | [Merge game](../games/puzzle-and-quick-games/merge-game.md) and [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | Super Auto Pets | 2D cartoon, from the side | [Auto-battler](../games/strategy/auto-battler.md) |
 | Super Mario 3D World | 3D, from above at an angle | [3D platformer](../games/action/3d-platformer.md) |
 | Super Mario Bros. | 2D, from the side | [2D platformer](../games/action/2d-platformer.md) |
@@ -59,4 +64,5 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Supermarket Simulator | 3D, through the eyes | [Shop keeper](../games/building-and-management/shop-keeper.md) |
 | Surgeon Simulator | 3D, through the eyes, wobbly hand | [Medical sim](../games/life-and-simulation/medical-sim.md) |
 | Suzerain | text, portraits and a map | [Political / government sim](../games/strategy/political-government-sim.md) and [Visual novel](../games/story/visual-novel.md) |
+| The Secret of Monkey Island | 2D cartoon, from the side | [Point-and-click adventure](../games/story/point-and-click-adventure.md) |
 | The Sims | 3D, from above | [Life sim](../games/life-and-simulation/life-sim.md) |

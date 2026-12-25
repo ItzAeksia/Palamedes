@@ -43,19 +43,19 @@ def split_by_letter(source, kind, heading, head_row):
     """Write one short page per range of letters, so nobody has to open the full list."""
     folder, parts = ROOT / "a-z", [[] for _ in PARTS]
     folder.mkdir(exist_ok=True)
-    for line in (ROOT / source).read_text(encoding="utf-8").split("\n"):
+    for line in (ROOT / "tools" / source).read_text(encoding="utf-8").split("\n"):
         cells = line.split("|")
         if not line.startswith("| ") or cells[1].strip() in ("If they say", "Game", "Letters"):
             continue
         if len(cells) == 4:  # the "letters" table has no page column
             line = line + " |"
         for i in {part_of(c) for c in starts(cells[1])}:
-            parts[i].append(line.replace("](games/", "](../games/"))
+            parts[i].append(line)
     for name, rows in zip(PARTS, parts):
         slug = name.lower().replace(" and ", "-").replace(" ", "-")
         rows.sort(key=lambda r: r.split("|")[1].strip().lower())
         (folder / f"{kind}-{slug}.md").write_text(
-            f"# {heading}: {name}\n\nMade from [{source}](../{source}). Change that file, not this one.\n\n"
+            f"# {heading}: {name}\n\nMade from [tools/{source}](../tools/{source}). Change that file, not this one.\n\n"
             + head_row + "\n|---|---|---|\n" + "\n".join(rows) + "\n", encoding="utf-8")
 
 
@@ -100,13 +100,13 @@ def main():
     # In the lookup pages, turn the name of every finished type into a link.
     ready = sorted((n for n, p in names.items() if (ROOT / p).exists()), key=len, reverse=True)
     pattern = re.compile(r"\[[^\]]*\]\([^)]*\)|(?<![\w-])(" + "|".join(map(re.escape, ready)) + r")(?![\w-])")
-    for lookup in ("known-games.md", "views.md", "names.md"):
-        path, lines = ROOT / lookup, []
+    for lookup in ("tools/known-games.md", "views.md", "tools/names.md"):
+        path, lines, up = ROOT / lookup, [], "../" * lookup.count("/")
         for line in path.read_text(encoding="utf-8").split("\n"):
             cells = line.split("|")
             if line.startswith("| ") and len(cells) > 3:
                 cells[-2] = pattern.sub(
-                    lambda m: f"[{m.group(1)}]({names[m.group(1)]})" if m.group(1) else m.group(0), cells[-2])
+                    lambda m: f"[{m.group(1)}]({up}{names[m.group(1)]})" if m.group(1) else m.group(0), cells[-2])
                 line = "|".join(cells)
             lines.append(line)
         if "--no-index" not in sys.argv:

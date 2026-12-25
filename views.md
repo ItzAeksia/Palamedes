@@ -65,10 +65,10 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | If you mostly... | It's probably a... |
 |---|---|
 | Shoot | [First-person shooter](games/shooters/first-person-shooter.md) |
-| Walk, look and listen to a story | Walking simulator |
+| Walk, look and listen to a story | [Walking simulator](games/story/walking-simulator.md) |
 | Hide from something | Hide-and-escape horror |
 | Gather, build and survive | [Survival crafting](games/survival-and-sandbox/survival-crafting.md) |
-| Solve puzzles | Physics puzzle or Escape room |
+| Solve puzzles | [Physics puzzle](games/puzzle-and-quick-games/physics-puzzle.md) or [Escape room](games/puzzle-and-quick-games/escape-room.md) |
 | Do a job | [Job simulator](games/life-and-simulation/job-simulator.md) |
 
 ## From behind the character
@@ -94,7 +94,7 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | "Single screen" or "flip-screen" | The whole room fits on screen, then changes to the next | What you do |
 | "Auto-scroller" | The screen moves by itself | Whether you shoot, run or jump |
 | "Open world" | You can go anywhere early on | What you do there |
-| "Text-based" | Words instead of pictures | Text adventure, Choose-your-own-adventure, or [Text or chat-bot RPG](games/role-playing/text-or-chat-bot-rpg.md) |
+| "Text-based" | Words instead of pictures | [Text adventure](games/story/text-adventure.md), [Choose-your-own-adventure](games/story/choose-your-own-adventure.md), or [Text or chat-bot RPG](games/role-playing/text-or-chat-bot-rpg.md) |
 
 ## Choosing a view for a new game
 

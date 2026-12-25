@@ -1,6 +1,6 @@
 # Games people name: T-Z
 
-Made from [known-games.md](../known-games.md). Change that file, not this one.
+Made from [tools/known-games.md](../tools/known-games.md). Change that file, not this one.
 
 | Game | Looks like | Plays as |
 |---|---|---|
@@ -12,20 +12,27 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Tekken | 3D, watched from the side | [3D fighter](../games/action/3d-fighter.md) |
 | Temple Run | 3D, behind the character | [Endless runner](../games/action/endless-runner.md) |
 | Terraria | 2D, from the side, like a platformer | [Block / voxel sandbox](../games/survival-and-sandbox/block-voxel-sandbox.md) and [Survival crafting](../games/survival-and-sandbox/survival-crafting.md) |
-| Tetris | 2D blocks | Falling blocks |
-| Tetris 99 | 2D falling blocks | Falling blocks and [Battle royale](../games/shooters/battle-royale.md) |
+| Tetris | 2D blocks | [Falling blocks](../games/puzzle-and-quick-games/falling-blocks.md) |
+| Tetris 99 | 2D falling blocks | [Falling blocks](../games/puzzle-and-quick-games/falling-blocks.md) and [Battle royale](../games/shooters/battle-royale.md) |
 | The Battle for Wesnoth | 2D hex map from above | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
 | The Binding of Isaac | 2D, from above | [Action roguelite](../games/role-playing/action-roguelite.md) |
+| The Case of the Golden Idol | 2D painted still scenes | [Logic puzzle](../games/puzzle-and-quick-games/logic-puzzle.md) and Detective / mystery |
 | The House of the Dead | 3D, through the eyes, moves by itself | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | The Legend of Zelda | 3D, behind the character | [Action-adventure](../games/action/action-adventure.md) |
 | The Long Dark | painted-look 3D, snowy, through the eyes | [Open-world survival](../games/survival-and-sandbox/open-world-survival.md) |
+| The Room | 3D puzzle box, close up | [Escape room](../games/puzzle-and-quick-games/escape-room.md) |
+| The Secret of Monkey Island | 2D cartoon, from the side | [Point-and-click adventure](../games/story/point-and-click-adventure.md) |
 | The Sims | 3D, from above | [Life sim](../games/life-and-simulation/life-sim.md) |
+| The Typing of the Dead | 3D horror shooter, through the eyes | [Spelling and typing](../games/puzzle-and-quick-games/spelling-and-typing.md) |
+| The Walking Dead (Telltale) | 3D drawn like a comic, told in episodes | Episodic story game |
 | The Witcher 3 | 3D, behind the character | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
+| theHunter: Call of the Wild | realistic 3D, through your eyes | [Fishing and hunting](../games/sport-and-fitness/fishing-and-hunting.md) |
 | Theme Hospital | 2D, tilted view from above | [Medical sim](../games/life-and-simulation/medical-sim.md) and [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
 | They Are Billions | 2D-looking, from above at an angle | [Base building](../games/building-and-management/base-building.md) and [Real-time strategy](../games/strategy/real-time-strategy.md) |
 | Thief | 3D, through the eyes | [Stealth](../games/action/stealth.md) and Immersive sim |
 | Time Crisis | 3D, through the eyes, moves by itself | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
 | Tiny Glade | soft 3D, free camera, castles and cottages | [Creative / building sandbox](../games/survival-and-sandbox/creative-building-sandbox.md) |
+| TIS-100 | text code on a retro computer screen | [Programming game](../games/puzzle-and-quick-games/programming-game.md) |
 | Titan Souls | 2D pixel art, from above | [Boss rush](../games/action/boss-rush.md) |
 | Titanfall | 3D, through the eyes | [First-person shooter](../games/shooters/first-person-shooter.md) and [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
 | Tom Clancy's The Division | 3D, behind the character | [Looter shooter](../games/shooters/looter-shooter.md) and [Third-person shooter](../games/shooters/third-person-shooter.md) |
@@ -38,6 +45,8 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Transport Fever 2 | 3D landscape from above | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) and [Tycoon / business sim](../games/building-and-management/tycoon-business-sim.md) |
 | Triangle Strategy | pixel art in 3D scenery, at an angle | [Tactical RPG](../games/role-playing/tactical-rpg.md) |
 | Triple Triad | 2D cards on a three by three grid | [Card battler](../games/cards-and-tabletop/card-battler.md) |
+| Trivia Crack | 2D menus and question cards, against friends | [Trivia and quiz](../games/puzzle-and-quick-games/trivia-and-quiz.md) |
+| Trivial Pursuit | board from above with question cards | [Trivia and quiz](../games/puzzle-and-quick-games/trivia-and-quiz.md) and [Board game](../games/cards-and-tabletop/board-game.md) |
 | Tropico | 3D island from above | [Political / government sim](../games/strategy/political-government-sim.md) and [City builder](../games/building-and-management/city-builder.md) |
 | Tunic | 3D, from above at an angle | [Action-adventure](../games/action/action-adventure.md) and [Soulslike](../games/action/soulslike.md) |
 | Twisted Metal | 3D, behind the car | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
@@ -56,10 +65,15 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Warcraft III | 3D fantasy from above | [Real-time strategy](../games/strategy/real-time-strategy.md) |
 | Warframe | 3D, behind the character | [Third-person shooter](../games/shooters/third-person-shooter.md) and [Looter shooter](../games/shooters/looter-shooter.md) |
 | Wargroove | 2D pixel art, grid from above | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
+| Who Wants to Be a Millionaire? | one question at a time, climbing prizes | [Trivia and quiz](../games/puzzle-and-quick-games/trivia-and-quiz.md) |
+| Wii Fit | simple 3D, you stand on a balance board | [Fitness game](../games/sport-and-fitness/fitness-game.md) |
 | Wii Sports | simple 3D, one sport at a time | Athletics and multi-sport |
+| Wilmot Works It Out | 2D picture pieces, from above | [Jigsaw, sudoku and nonogram](../games/puzzle-and-quick-games/jigsaw-sudoku-and-nonogram.md) |
 | Wipeout | 3D futuristic craft, from behind | [Combat racing](../games/vehicles/combat-racing.md) |
 | Wizardry | maze through the eyes, team as one | [Dungeon crawler](../games/role-playing/dungeon-crawler.md) |
-| Wordle | 2D letters | Word game |
+| Wordle | 2D letters | [Word game](../games/puzzle-and-quick-games/word-game.md) |
+| Wordscapes | letter circle and crossword grid | [Word game](../games/puzzle-and-quick-games/word-game.md) |
+| World of Goo | 2D, from the side, build with goo balls | [Physics puzzle](../games/puzzle-and-quick-games/physics-puzzle.md) |
 | World of Tanks | 3D, behind the tank | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
 | World of Warcraft | 3D cartoon, behind the character | [MMO](../games/role-playing/mmo.md) |
 | World of Warships | 3D, behind the ship | [Naval and sailing](../games/vehicles/naval-and-sailing.md) and [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
@@ -72,5 +86,7 @@ Made from [known-games.md](../known-games.md). Change that file, not this one.
 | Yahtzee | dice and a score sheet | [Dice game](../games/cards-and-tabletop/dice-game.md) |
 | Yoku's Island Express | 2D, from the side | [Pinball](../games/action/pinball.md) and [Metroidvania](../games/action/metroidvania.md) |
 | Yu-Gi-Oh! | 2D cards with animated monsters | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
+| Zombies, Run! | a story you hear while running | [Fitness game](../games/sport-and-fitness/fitness-game.md) and Location-based game |
 | Zoo Tycoon | 2D or 3D, from above | [Theme park / zoo builder](../games/building-and-management/theme-park-zoo-builder.md) |
+| Zork | words only, typed commands | [Text adventure](../games/story/text-adventure.md) |
 | Zynga Poker | 2D card table seen from above | [Casino-style games](../games/cards-and-tabletop/casino-style-games.md) |

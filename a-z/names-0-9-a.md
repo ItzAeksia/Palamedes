@@ -1,6 +1,6 @@
 # Less common names: 0-9 and A
 
-Made from [names.md](../names.md). Change that file, not this one.
+Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 
 | If they say | They mean | Page |
 |---|---|---|
@@ -15,11 +15,14 @@ Made from [names.md](../names.md). Change that file, not this one.
 | Advance Wars-like | small grid battles with units and capturing towns | [Turn-based strategy](../games/strategy/turn-based-strategy.md) |
 | alts | extra accounts owned by one person | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
 | American football, NFL | throwing and running plays with helmets and pads, not soccer | [Team sports](../games/sport-and-fitness/team-sports.md) |
+| anagram | rearranging jumbled letters into words | [Word game](../games/puzzle-and-quick-games/word-game.md) |
+| angling game | a game about fishing with a rod | [Fishing and hunting](../games/sport-and-fitness/fishing-and-hunting.md) |
 | anime fighter, air dasher | fast, one-on-one anime-style fighting with mid-air dashes. If they want teams or levelling up, ask first | [2D fighter](../games/action/2d-fighter.md) |
 | Ant farm game | watch little workers live and give them jobs | [Colony sim](../games/building-and-management/colony-sim.md) |
 | anti-gravity combat racer | floating craft racing with weapons | [Combat racing](../games/vehicles/combat-racing.md) |
 | Anti-gravity racer | hovering futuristic racing craft | [Arcade racing](../games/vehicles/arcade-racing.md) |
 | approval rating | how many people back you | [Political / government sim](../games/strategy/political-government-sim.md) |
+| arcade idle | walk about collecting and building while money piles up | [Idle / clicker](../games/puzzle-and-quick-games/idle-clicker.md) |
 | Arcade sports | quick, exaggerated sport with few rules | [Team sports](../games/sport-and-fitness/team-sports.md) |
 | arena fighter | free-moving 3D fighter, often anime | [3D fighter](../games/action/3d-fighter.md) |
 | ARTS | another name for MOBA | [MOBA](../games/strategy/moba.md) |

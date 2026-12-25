@@ -1,6 +1,6 @@
 # Less common names: L-O
 
-Made from [names.md](../names.md). Change that file, not this one.
+Made from [tools/names.md](../tools/names.md). Change that file, not this one.
 
 | If they say | They mean | Page |
 |---|---|---|
@@ -13,6 +13,7 @@ Made from [names.md](../names.md). Change that file, not this one.
 | level editor, level maker | a tool for building your own stages | [User-made games platform](../games/survival-and-sandbox/user-made-games-platform.md) |
 | level scaling | enemies growing as you do | [Open-world RPG](../games/role-playing/open-world-rpg.md) |
 | light gun game | shooting by pointing a toy gun at the screen | [On-rails shooter](../games/shooters/on-rails-shooter.md) |
+| liminal horror, like The Exit 8 | wandering eerie empty corridors and rooms | [Walking simulator](../games/story/walking-simulator.md) |
 | Line drawing game | draw transit lines to carry passengers | [Transport and logistics](../games/building-and-management/transport-and-logistics.md) |
 | living card game | cards sold in fixed groups, no random packs | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | location test | trying an arcade machine on real players before release | [Run and gun](../games/shooters/run-and-gun.md) |
@@ -34,6 +35,7 @@ Made from [names.md](../names.md). Change that file, not this one.
 | Maze TD | Tower defence where you build the maze | [Tower defence](../games/strategy/tower-defence.md) |
 | mech sim | slow, detailed robot piloting | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
 | mecha | giant piloted robots | [Vehicle and mech combat](../games/shooters/vehicle-and-mech-combat.md) |
+| merge-2 | join two the same on a board to upgrade | [Merge game](../games/puzzle-and-quick-games/merge-game.md) |
 | Metaverse | a loose word for shared online worlds | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
 | Micro and macro | controlling units finely, and running the economy | [Real-time strategy](../games/strategy/real-time-strategy.md) |
 | Milsim | Very realistic military shooting | [Tactical shooter](../games/shooters/tactical-shooter.md) |
@@ -43,6 +45,7 @@ Made from [names.md](../names.md). Change that file, not this one.
 | model building game | putting together and painting little kits | [Hobby sim](../games/life-and-simulation/hobby-sim.md) |
 | Mon game, monster tamer | Catch and train creatures | [Creature collector](../games/role-playing/creature-collector.md) |
 | monster house | a room suddenly packed with monsters | [Mystery dungeon](../games/role-playing/mystery-dungeon.md) |
+| moon logic | a puzzle whose answer makes no sense | [Point-and-click adventure](../games/story/point-and-click-adventure.md) |
 | morale | whether troops keep fighting or run | [Real-time tactics](../games/strategy/real-time-tactics.md) |
 | MUD | Online world made of text | [Text or chat-bot RPG](../games/role-playing/text-or-chat-bot-rpg.md) |
 | Mud game | driving heavy vehicles through rough ground | [Truck and driving sim](../games/vehicles/truck-and-driving-sim.md) |
@@ -51,6 +54,7 @@ Made from [names.md](../names.md). Change that file, not this one.
 | MUSH | text world built for chat and role play | [Social hangout world](../games/social-and-party/social-hangout-world.md) |
 | musou move | the charged special attack that wipes out nearby enemies | [Crowd battler](../games/action/crowd-battler.md) |
 | Musou, Warriors-like, 1 vs 1000 | One hero against huge crowds | [Crowd battler](../games/action/crowd-battler.md) |
+| Myst-like, puzzle adventure | explore a strange place and work out its machines | First-person puzzle game |
 | netdecking | copying a strong deck from the internet | [Trading card game](../games/cards-and-tabletop/trading-card-game.md) |
 | NPC | A character the computer controls | |
 | obby | obstacle course game, common on Roblox | [3D platformer](../games/action/3d-platformer.md) |
@@ -63,4 +67,5 @@ Made from [names.md](../names.md). Change that file, not this one.
 | Orbital mechanics | how gravity bends a path round a planet | [Space sim](../games/vehicles/space-sim.md) |
 | Otome game | Romance story aimed at women, usually with a female lead | [Visual novel](../games/story/visual-novel.md) or [Dating sim](../games/life-and-simulation/dating-sim.md) |
 | overwatch | a fighter waits and shoots whoever moves | [Turn-based tactics](../games/strategy/turn-based-tactics.md) |
+| territory game, like Paper.io | draw loops to claim land while others try to cut you off | [Io-style browser game](../games/puzzle-and-quick-games/io-style-browser-game.md) |
 | XP, HP, MP | Experience, health, magic points | |
