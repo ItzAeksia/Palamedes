@@ -1,6 +1,6 @@
 # Index
 
-88 of 187 game types are ready. Find the closest match, then open only that page.
+109 of 188 game types are ready. Find the closest match, then open only that page.
 
 If they named a game, use [known-games.md](known-games.md). If they described how it looks, such as "a side-scroller", use [views.md](views.md).
 
@@ -31,19 +31,28 @@ If they named a game, use [known-games.md](known-games.md). If they described ho
 
 ## Building and management
 
+- [Base building](games/building-and-management/base-building.md): base builder, base-building game, base defence, build and defend game, fort building game, village raiding game, dungeon building game
 - [City builder](games/building-and-management/city-builder.md): city-building game, town builder, village builder, settlement builder, city sim, city management game, construction and management sim (a wider family)
+- [Colony sim](games/building-and-management/colony-sim.md): colony simulator, colony management game, colony builder, colony survival game, settler management sim, RimWorld-like, Dwarf Fortress-like
+- [Factory / automation](games/building-and-management/factory-automation.md): factory game, automation game, factory builder, factory-building game, factory sim, Factorio-like, conveyor belt game, automation sim
 - [Shop keeper](games/building-and-management/shop-keeper.md): shop sim, shopkeeping game, store simulator, shop simulator, item shop game, retail sim, supermarket sim, restaurant management game, café sim, merchant game
+- [Theme park / zoo builder](games/building-and-management/theme-park-zoo-builder.md): theme park sim, theme park tycoon, amusement park game, park builder, zoo tycoon, zoo sim, coaster builder, rollercoaster game, park management game, funfair game
+- [Time management](games/building-and-management/time-management.md): time management game, serving game, restaurant rush game, diner game, Diner Dash-like, "Dash" game, time management sim
+- [Transport and logistics](games/building-and-management/transport-and-logistics.md): transport game, transport tycoon, transport sim, transport management game, logistics game, supply chain game, route-building game, network builder
+- [Tycoon / business sim](games/building-and-management/tycoon-business-sim.md): tycoon game, business sim, business simulation, management sim, management game, economic sim, company management game, construction and management sim (a wider family)
 
 ## Cards and tabletop
 
 - [Board game](games/cards-and-tabletop/board-game.md): digital board game, tabletop game, online board game, board game adaptation, strategy board game, abstract strategy game, eurogame, race game
 - [Card battler](games/cards-and-tabletop/card-battler.md): card battle game, card battling game, card strategy game, lane battler, lane card game, deck battler, card fighting game
+- [Casino-style games](games/cards-and-tabletop/casino-style-games.md): social casino games, pretend-chip games, play-money casino games, free casino games, play-money poker, simulated gambling games, free slots
 - [Dice game](games/cards-and-tabletop/dice-game.md): dice-rolling game, dice roller game, push-your-luck game, roll-and-write, roll and keep, dice poker, collectible dice game, Yacht or Yatzy style game
 - [Mahjong](games/cards-and-tabletop/mahjong.md): mah-jong, mah-jongg, mah jongg, riichi mahjong, Japanese mahjong, Hong Kong mahjong, American mahjong, mahjong solitaire, Shanghai, Taipei
 - [Party board game](games/cards-and-tabletop/party-board-game.md): board game with minigames, party game, virtual board game party, Mario Party-style game, Mario Party-like, party board
 - [Roguelike deck-builder](games/cards-and-tabletop/roguelike-deck-builder.md): deck-building roguelike, roguelike deckbuilder, roguelite deck-builder, deck-building roguelite, card roguelike, Spire-like
 - [Solitaire](games/cards-and-tabletop/solitaire.md): patience, card solitaire, one-player card game, solitaire card game, kabal or kabale (Danish and Norwegian)
 - [Trading card game](games/cards-and-tabletop/trading-card-game.md): TCG, collectible card game, CCG, customisable card game, digital collectible card game, DCCG, living card game, LCG, expandable card game
+- [Virtual tabletop](games/cards-and-tabletop/virtual-tabletop.md): VTT, tabletop simulator, online tabletop, digital tabletop, virtual game table, virtual battle mat, online battle map, tabletop sandbox
 
 ## Horror
 
@@ -52,8 +61,19 @@ If they named a game, use [known-games.md](known-games.md). If they described ho
 ## Life and simulation
 
 - [Cooking game](games/life-and-simulation/cooking-game.md): cooking sim, cooking simulator, chef game, kitchen game, food-making game, cooking time management game, restaurant cooking game
+- [Cosy game](games/life-and-simulation/cosy-game.md): cozy game, cosy gaming, wholesome game, relaxing game, chill game, comfort game
+- [Dating sim](games/life-and-simulation/dating-sim.md): dating simulator, romance sim, romance game, dating game, love sim, otome game, bishojo game, galge, boys' love game, girls' love game
+- [Desktop companion](games/life-and-simulation/desktop-companion.md): desktop pet, desktop buddy, screen pet, screenmate, shimeji, taskbar pet, taskbar game, bottom-of-the-screen game, virtual desktop assistant
+- [Dress-up / fashion game](games/life-and-simulation/dress-up-fashion-game.md): dress-up game, fashion game, dress up, styling game, makeover game, avatar maker, doll maker, paper doll game, dollmaker
 - [Farming sim](games/life-and-simulation/farming-sim.md): farm game, farm life game, cosy farming game
+- [Hobby sim](games/life-and-simulation/hobby-sim.md): hobby simulator, pastime sim, hobby game, craft sim, making sim, tinkering game, collection and display game
+- [Job simulator](games/life-and-simulation/job-simulator.md): job sim, work sim, work simulator, working game, career game, chore game, occupation sim
 - [Life sim](games/life-and-simulation/life-sim.md): life simulator, life simulation game, social sim, people sim, virtual life game, virtual dollhouse, Sims-like
+- [Medical sim](games/life-and-simulation/medical-sim.md): medical simulator, medical game, doctor game, surgery simulator, hospital sim, operation game, surgery game, hospital management game
+- [Outbreak / ecosystem sim](games/life-and-simulation/outbreak-ecosystem-sim.md): ecosystem sim, outbreak game, plague game, pandemic game, ecology game, nature sim, evolution sim, food chain game, artificial life
+- [Physics sandbox](games/life-and-simulation/physics-sandbox.md): sandbox physics game, physics playground, physics toy, ragdoll sandbox, falling sand game, powder game, particle sandbox, destruction sandbox
+- [Raising sim](games/life-and-simulation/raising-sim.md): raising game, raising simulation, parenting sim, daughter-raising sim, child-raising game, monster-raising sim, nurture sim, stat raiser
+- [Virtual pet](games/life-and-simulation/virtual-pet.md): digital pet, pet sim, pet game, artificial pet, cyber pet, pet-raising game, Tamagotchi-like, adoptables
 
 ## Puzzle and quick games
 
@@ -125,6 +145,7 @@ If they named a game, use [known-games.md](known-games.md). If they described ho
 ## Survival and sandbox
 
 - [Block / voxel sandbox](games/survival-and-sandbox/block-voxel-sandbox.md): voxel sandbox, block building game, Minecraft-like, Minecraft clone, mining and building game, voxel game, 2D block sandbox
+- [Open-world survival](games/survival-and-sandbox/open-world-survival.md): open-world survival game, wilderness survival game, survival sim, hardcore survival, survival sandbox, DayZ-like
 - [Survival crafting](games/survival-and-sandbox/survival-crafting.md): survival craft, open world survival craft, crafting survival game, survival sandbox, survival game, base-building survival
 
 ## Vehicles
@@ -133,4 +154,4 @@ If they named a game, use [known-games.md](known-games.md). If they described ho
 
 ## Not written yet
 
-There's no page for these, so say so: Virtual tabletop, Casino-style games, Colony sim, Factory / automation, Tycoon / business sim, Time management, Transport and logistics, Theme park / zoo builder, Base building, Virtual pet, Raising sim, Dating sim, Hobby sim, Job simulator, Medical sim, Dress-up / fashion game, Outbreak / ecosystem sim, Physics sandbox, Desktop companion, Cosy game, Open-world survival, Creative / building sandbox, User-made games platform, Kart racing, Sim racing, Combat racing, Flight sim, Combat flight, Space sim, Space trading and combat, Naval and sailing, Train sim, Truck and driving sim, Team sports, Football, Basketball, Cricket, rugby and volleyball, Golf, pool and bowling, Tennis and racket sports, Boxing and wrestling, Skateboarding and extreme sports, Sports manager, Fishing and hunting, Fitness game, Logic puzzle, Block-pushing puzzle, Falling blocks, Merge game, Physics puzzle, Hidden object, Escape room, Word game, Spelling and typing, Trivia and quiz, Jigsaw, sudoku and nonogram, Programming game, Hyper-casual, Io-style browser game, Text adventure, Choose-your-own-adventure, Point-and-click adventure, Interactive film, Walking simulator, Detective / mystery, Episodic story game, Psychological horror, Hide-and-escape horror, Co-op ghost or monster hunt, One hunter against many, Rhythm game, Dance game, Music-making game, Drawing and art game, Photography game, Party minigames, Co-op chaos game, Phone-as-controller game, Live-stream audience game, Educational game, Language learning, Children's game, Training and serious games, Health and therapy game, Brand / promotional game, Art game, Virtual reality, Augmented reality, Location-based game, Audio-only game, Smartwatch or tiny-screen game, Games played inside chat apps, Cinematic platformer, Immersive sim, Vertical jumper, Sorting puzzle, Bubble shooter, Rage game, First-person puzzle game, Alliance strategy.
+There's no page for these, so say so: Creative / building sandbox, User-made games platform, Kart racing, Sim racing, Combat racing, Flight sim, Combat flight, Space sim, Space trading and combat, Naval and sailing, Train sim, Truck and driving sim, Team sports, Football, Basketball, Cricket, rugby and volleyball, Golf, pool and bowling, Tennis and racket sports, Boxing and wrestling, Skateboarding and extreme sports, Sports manager, Fishing and hunting, Fitness game, Logic puzzle, Block-pushing puzzle, Falling blocks, Merge game, Physics puzzle, Hidden object, Escape room, Word game, Spelling and typing, Trivia and quiz, Jigsaw, sudoku and nonogram, Programming game, Hyper-casual, Io-style browser game, Text adventure, Choose-your-own-adventure, Point-and-click adventure, Interactive film, Walking simulator, Detective / mystery, Episodic story game, Psychological horror, Hide-and-escape horror, Co-op ghost or monster hunt, One hunter against many, Rhythm game, Dance game, Music-making game, Drawing and art game, Photography game, Party minigames, Co-op chaos game, Phone-as-controller game, Live-stream audience game, Educational game, Language learning, Children's game, Training and serious games, Health and therapy game, Brand / promotional game, Art game, Virtual reality, Augmented reality, Location-based game, Audio-only game, Smartwatch or tiny-screen game, Games played inside chat apps, Cinematic platformer, Immersive sim, Vertical jumper, Sorting puzzle, Bubble shooter, Rage game, First-person puzzle game, Alliance strategy, Tidying and decorating game.

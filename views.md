@@ -43,8 +43,8 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | Farm and make friends | [Farming sim](games/life-and-simulation/farming-sim.md) |
 | Place towers to stop enemies | [Tower defence](games/strategy/tower-defence.md) |
 | Command an army | [Real-time strategy](games/strategy/real-time-strategy.md) |
-| Run a town or business | [City builder](games/building-and-management/city-builder.md) or Tycoon / business sim |
-| Look after a group of people | Colony sim |
+| Run a town or business | [City builder](games/building-and-management/city-builder.md) or [Tycoon / business sim](games/building-and-management/tycoon-business-sim.md) |
+| Look after a group of people | [Colony sim](games/building-and-management/colony-sim.md) |
 
 ## Seen from above at an angle
 
@@ -55,7 +55,7 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | Fight crowds for loot | [Action RPG](games/role-playing/action-rpg.md) |
 | Talk, choose and explore a deep story | [Classic computer RPG](games/role-playing/classic-computer-rpg.md) |
 | Move a team on a grid | [Tactical RPG](games/role-playing/tactical-rpg.md) or [Turn-based tactics](games/strategy/turn-based-tactics.md) |
-| Build and manage | [City builder](games/building-and-management/city-builder.md), Theme park / zoo builder or Tycoon / business sim |
+| Build and manage | [City builder](games/building-and-management/city-builder.md), [Theme park / zoo builder](games/building-and-management/theme-park-zoo-builder.md) or [Tycoon / business sim](games/building-and-management/tycoon-business-sim.md) |
 | Fight five against five | [MOBA](games/strategy/moba.md) |
 
 ## Through the character's eyes
@@ -69,7 +69,7 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | Hide from something | Hide-and-escape horror |
 | Gather, build and survive | [Survival crafting](games/survival-and-sandbox/survival-crafting.md) |
 | Solve puzzles | Physics puzzle or Escape room |
-| Do a job | Job simulator |
+| Do a job | [Job simulator](games/life-and-simulation/job-simulator.md) |
 
 ## From behind the character
 
