@@ -1,6 +1,6 @@
 # Action roguelite
 
-> **Also called:** action roguelike, rogue-lite, roguelike (used loosely), run-based action game, roguevania, permadeath action game
+> **Also called:** action roguelike, rogue-lite, run-based action game, roguevania, permadeath action game
 > **You might say:** "a game like Hades", "when you die you start again but keep something", "the rooms are different every time and you fight your way through"
 > **Games like this:** Hades, Dead Cells, The Binding of Isaac, Enter the Gungeon
 > **Not quite this?** Turn by turn, losing nearly everything on death: *Traditional roguelike*. Cards instead of reflexes: *Roguelike deck-builder*. Weapons fire by themselves against crowds: *Survivors-like*. A fixed map that opens up: *Metroidvania*.

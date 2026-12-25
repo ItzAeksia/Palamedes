@@ -54,7 +54,7 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 |---|---|
 | Fight crowds for loot | [Action RPG](games/role-playing/action-rpg.md) |
 | Talk, choose and explore a deep story | [Classic computer RPG](games/role-playing/classic-computer-rpg.md) |
-| Move a team on a grid | [Tactical RPG](games/role-playing/tactical-rpg.md) or Turn-based tactics |
+| Move a team on a grid | [Tactical RPG](games/role-playing/tactical-rpg.md) or [Turn-based tactics](games/strategy/turn-based-tactics.md) |
 | Build and manage | [City builder](games/building-and-management/city-builder.md), Theme park / zoo builder or Tycoon / business sim |
 | Fight five against five | [MOBA](games/strategy/moba.md) |
 
@@ -94,7 +94,7 @@ Words like **side-scroller**, **top-down** and **first-person** describe **where
 | "Single screen" or "flip-screen" | The whole room fits on screen, then changes to the next | What you do |
 | "Auto-scroller" | The screen moves by itself | Whether you shoot, run or jump |
 | "Open world" | You can go anywhere early on | What you do there |
-| "Text-based" | Words instead of pictures | Text adventure, Choose-your-own-adventure, or Text or chat-bot RPG |
+| "Text-based" | Words instead of pictures | Text adventure, Choose-your-own-adventure, or [Text or chat-bot RPG](games/role-playing/text-or-chat-bot-rpg.md) |
 
 ## Choosing a view for a new game
 

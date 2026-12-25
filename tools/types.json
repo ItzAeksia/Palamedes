@@ -742,5 +742,9 @@
 {
 "title": "First-person puzzle game",
 "page": "games/puzzle-and-quick-games/first-person-puzzle-game.md"
+},
+{
+"title": "Alliance strategy",
+"page": "games/strategy/alliance-strategy.md"
 }
 ]

@@ -1,6 +1,6 @@
 # Index
 
-67 of 186 game types are ready. Find the closest match, then open only that page.
+88 of 187 game types are ready. Find the closest match, then open only that page.
 
 If they named a game, use [known-games.md](known-games.md). If they described how it looks, such as "a side-scroller", use [views.md](views.md).
 
@@ -36,7 +36,14 @@ If they named a game, use [known-games.md](known-games.md). If they described ho
 
 ## Cards and tabletop
 
+- [Board game](games/cards-and-tabletop/board-game.md): digital board game, tabletop game, online board game, board game adaptation, strategy board game, abstract strategy game, eurogame, race game
+- [Card battler](games/cards-and-tabletop/card-battler.md): card battle game, card battling game, card strategy game, lane battler, lane card game, deck battler, card fighting game
+- [Dice game](games/cards-and-tabletop/dice-game.md): dice-rolling game, dice roller game, push-your-luck game, roll-and-write, roll and keep, dice poker, collectible dice game, Yacht or Yatzy style game
+- [Mahjong](games/cards-and-tabletop/mahjong.md): mah-jong, mah-jongg, mah jongg, riichi mahjong, Japanese mahjong, Hong Kong mahjong, American mahjong, mahjong solitaire, Shanghai, Taipei
+- [Party board game](games/cards-and-tabletop/party-board-game.md): board game with minigames, party game, virtual board game party, Mario Party-style game, Mario Party-like, party board
 - [Roguelike deck-builder](games/cards-and-tabletop/roguelike-deck-builder.md): deck-building roguelike, roguelike deckbuilder, roguelite deck-builder, deck-building roguelite, card roguelike, Spire-like
+- [Solitaire](games/cards-and-tabletop/solitaire.md): patience, card solitaire, one-player card game, solitaire card game, kabal or kabale (Danish and Norwegian)
+- [Trading card game](games/cards-and-tabletop/trading-card-game.md): TCG, collectible card game, CCG, customisable card game, digital collectible card game, DCCG, living card game, LCG, expandable card game
 
 ## Horror
 
@@ -55,15 +62,20 @@ If they named a game, use [known-games.md](known-games.md). If they described ho
 
 ## Role playing
 
-- [Action roguelite](games/role-playing/action-roguelite.md): action roguelike, rogue-lite, roguelike (used loosely), run-based action game, roguevania, permadeath action game
+- [Action roguelite](games/role-playing/action-roguelite.md): action roguelike, rogue-lite, run-based action game, roguevania, permadeath action game
 - [Action RPG](games/role-playing/action-rpg.md): ARPG, action role-playing game, Diablo-like, Diablo clone, loot game, isometric action RPG, real-time RPG
 - [Classic computer RPG](games/role-playing/classic-computer-rpg.md): CRPG, computer role-playing game, classic RPG, old-school RPG, Western RPG, isometric RPG, real-time with pause RPG, Baldur's Gate-like
 - [Creature collector](games/role-playing/creature-collector.md): monster tamer, monster-taming game, monster catching game, monster collecting RPG, mon game, Pokémon-like, Pokémon clone
+- [Dungeon crawler](games/role-playing/dungeon-crawler.md): dungeon crawl, dungeon RPG, DRPG, blobber, first-person party dungeon crawler, grid-based dungeon crawler, step-by-step dungeon game, maze RPG
+- [Hero collector](games/role-playing/hero-collector.md): gacha game, gacha RPG, character collector, character collection RPG, collection RPG, squad collector, waifu or husbando collector (slang for collecting favourite characters)
 - [MMO](games/role-playing/mmo.md): MMORPG, massively multiplayer online game, MMOG, massively multiplayer online role-playing game, online RPG, persistent online world, graphical MUD
+- [Mystery dungeon](games/role-playing/mystery-dungeon.md): Mystery Dungeon game, Fushigi no Dungeon (its Japanese name), Mystery Dungeon-style game, Shiren-like, Japanese roguelike, partner dungeon RPG
 - [Open-world RPG](games/role-playing/open-world-rpg.md): open-world role-playing game, sandbox RPG, free-roaming RPG, Skyrim-like, exploration RPG
 - [Party-based RPG](games/role-playing/party-based-rpg.md): party RPG, party-based role-playing game, squad-based RPG, team RPG, companion RPG
 - [Side-scrolling action RPG](games/role-playing/side-scrolling-action-rpg.md): 2D action RPG, side-view RPG, online side-scroller
 - [Tactical RPG](games/role-playing/tactical-rpg.md): strategy RPG, SRPG, simulation RPG, tactics RPG, grid-based RPG, grid tactics, tactical JRPG, TRPG (in Japan this usually means a tabletop game, so ask)
+- [Text or chat-bot RPG](games/role-playing/text-or-chat-bot-rpg.md): text RPG, text-based RPG, chat-bot RPG, Discord RPG bot, Telegram RPG bot, MUD (multi-user dungeon), online text RPG, BBS door game (an old name), command-based RPG
+- [Traditional roguelike](games/role-playing/traditional-roguelike.md): roguelike, classic roguelike, true roguelike, turn-based roguelike, ASCII roguelike, coffee break roguelike (a short one)
 - [Turn-based RPG](games/role-playing/turn-based-rpg.md): turn-based role-playing game, JRPG, Japanese-style RPG, Eastern RPG, console RPG, menu-based RPG, command battle RPG, old-school RPG
 
 ## Shooters
@@ -97,9 +109,18 @@ If they named a game, use [known-games.md](known-games.md). If they described ho
 
 ## Strategy
 
+- [4X](games/strategy/4x.md): 4X strategy, explore expand exploit exterminate, empire builder, empire-building strategy, civ-like, civilisation game, space 4X, fantasy 4X, world conquest game
+- [Auto-battler](games/strategy/auto-battler.md): auto chess, autochess, autobattler, draft-and-watch strategy, team-building battler, backpack battler (the bag-packing kind)
+- [God game](games/strategy/god-game.md): god sim, god simulator, playing-god game, deity game, god sandbox
+- [Grand strategy](games/strategy/grand-strategy.md): grand strategy game, GSG, grand strategy wargame, map game, map painter, nation sim, Paradox-style strategy, world conquest game
 - [MOBA](games/strategy/moba.md): multiplayer online battle arena, ARTS, action real-time strategy, hero brawler, team brawler, lane pusher, DotA-like
+- [Political / government sim](games/strategy/political-government-sim.md): government simulator, political strategy game, president simulator, country simulator, election game, nation sim, kingdom management game, polsim (the forum role-play kind)
 - [Real-time strategy](games/strategy/real-time-strategy.md): RTS, real-time strategy game, base-building strategy, army-building strategy, build-and-battle strategy, classic RTS
+- [Real-time tactics](games/strategy/real-time-tactics.md): RTT, real-time tactical game, squad tactics game, real-time tactical simulation, stealth tactics (when sneaking is the focus)
 - [Tower defence](games/strategy/tower-defence.md): tower defense, TD, TD game, base defence, lane defence, maze TD
+- [Turn-based strategy](games/strategy/turn-based-strategy.md): TBS, turn-based strategy game, turn-based war game, army strategy game, take-turns strategy
+- [Turn-based tactics](games/strategy/turn-based-tactics.md): TBT, tactics game, squad tactics, turn-based squad game, tactical combat game, XCOM-like, skirmish game, turn-based tactical game
+- [Wargame](games/strategy/wargame.md): war game, computer wargame, strategy wargame, hex-and-counter game, consim (conflict simulation), operational wargame, tactical wargame, historical war sim
 
 ## Survival and sandbox
 
@@ -112,4 +133,4 @@ If they named a game, use [known-games.md](known-games.md). If they described ho
 
 ## Not written yet
 
-There's no page for these, so say so: Dungeon crawler, Traditional roguelike, Mystery dungeon, Hero collector, Text or chat-bot RPG, Real-time tactics, Turn-based strategy, Turn-based tactics, 4X, Grand strategy, Wargame, Auto-battler, God game, Political / government sim, Trading card game, Card battler, Solitaire, Mahjong, Board game, Dice game, Party board game, Virtual tabletop, Casino-style games, Colony sim, Factory / automation, Tycoon / business sim, Time management, Transport and logistics, Theme park / zoo builder, Base building, Virtual pet, Raising sim, Dating sim, Hobby sim, Job simulator, Medical sim, Dress-up / fashion game, Outbreak / ecosystem sim, Physics sandbox, Desktop companion, Cosy game, Open-world survival, Creative / building sandbox, User-made games platform, Kart racing, Sim racing, Combat racing, Flight sim, Combat flight, Space sim, Space trading and combat, Naval and sailing, Train sim, Truck and driving sim, Team sports, Football, Basketball, Cricket, rugby and volleyball, Golf, pool and bowling, Tennis and racket sports, Boxing and wrestling, Skateboarding and extreme sports, Sports manager, Fishing and hunting, Fitness game, Logic puzzle, Block-pushing puzzle, Falling blocks, Merge game, Physics puzzle, Hidden object, Escape room, Word game, Spelling and typing, Trivia and quiz, Jigsaw, sudoku and nonogram, Programming game, Hyper-casual, Io-style browser game, Text adventure, Choose-your-own-adventure, Point-and-click adventure, Interactive film, Walking simulator, Detective / mystery, Episodic story game, Psychological horror, Hide-and-escape horror, Co-op ghost or monster hunt, One hunter against many, Rhythm game, Dance game, Music-making game, Drawing and art game, Photography game, Party minigames, Co-op chaos game, Phone-as-controller game, Live-stream audience game, Educational game, Language learning, Children's game, Training and serious games, Health and therapy game, Brand / promotional game, Art game, Virtual reality, Augmented reality, Location-based game, Audio-only game, Smartwatch or tiny-screen game, Games played inside chat apps, Cinematic platformer, Immersive sim, Vertical jumper, Sorting puzzle, Bubble shooter, Rage game, First-person puzzle game.
+There's no page for these, so say so: Virtual tabletop, Casino-style games, Colony sim, Factory / automation, Tycoon / business sim, Time management, Transport and logistics, Theme park / zoo builder, Base building, Virtual pet, Raising sim, Dating sim, Hobby sim, Job simulator, Medical sim, Dress-up / fashion game, Outbreak / ecosystem sim, Physics sandbox, Desktop companion, Cosy game, Open-world survival, Creative / building sandbox, User-made games platform, Kart racing, Sim racing, Combat racing, Flight sim, Combat flight, Space sim, Space trading and combat, Naval and sailing, Train sim, Truck and driving sim, Team sports, Football, Basketball, Cricket, rugby and volleyball, Golf, pool and bowling, Tennis and racket sports, Boxing and wrestling, Skateboarding and extreme sports, Sports manager, Fishing and hunting, Fitness game, Logic puzzle, Block-pushing puzzle, Falling blocks, Merge game, Physics puzzle, Hidden object, Escape room, Word game, Spelling and typing, Trivia and quiz, Jigsaw, sudoku and nonogram, Programming game, Hyper-casual, Io-style browser game, Text adventure, Choose-your-own-adventure, Point-and-click adventure, Interactive film, Walking simulator, Detective / mystery, Episodic story game, Psychological horror, Hide-and-escape horror, Co-op ghost or monster hunt, One hunter against many, Rhythm game, Dance game, Music-making game, Drawing and art game, Photography game, Party minigames, Co-op chaos game, Phone-as-controller game, Live-stream audience game, Educational game, Language learning, Children's game, Training and serious games, Health and therapy game, Brand / promotional game, Art game, Virtual reality, Augmented reality, Location-based game, Audio-only game, Smartwatch or tiny-screen game, Games played inside chat apps, Cinematic platformer, Immersive sim, Vertical jumper, Sorting puzzle, Bubble shooter, Rage game, First-person puzzle game, Alliance strategy.
